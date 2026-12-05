@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "knowledge_version": "member2-2026-12-03-v1",
+  "core_and_knowledge_tests": {
+    "passed": 46,
+    "failed": 0
+  },
+  "http_test": {
+    "status": "blocked",
+    "error": "listen EPERM: operation not permitted 127.0.0.1",
+    "note": "当前执行环境禁止监听本地端口；未完成HTTP端到端验证。"
+  },
+  "browser_visual_test": "not_run",
+  "official_originals_verified": 0,
+  "model_connected": false,
+  "mcp": {
+    "status": "ok",
+    "resource_count": 4,
+    "rules_read": 47,
+    "client_research_records": 36,
+    "initialize_and_call": true
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "version": "member-demo-1.1.0",
+    "snapshot_at": "2026-12-03T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "data_mode": "simulated",
+    "description": "完全虚构的课堂数据；不代表华住真实会员、房价或营销规则"
+  },
+  "members": [
+    {
+      "member_id": "SIM-M001",
+      "display_name": "模拟会员01",
+      "scenario": "过去活跃；120天无已完成入住；上海商务及全季偏好",
+      "membership_tier": "金会员",
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "granted"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 300,
+          "max": 450,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M002",
+      "display_name": "模拟会员02",
+      "scenario": "近期活跃的商务会员",
+      "membership_tier": "铂金会员",
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "granted"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 400,
+          "max": 650,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M003",
+      "display_name": "模拟会员03",
+      "scenario": "新注册；无入住；偏好未知",
+      "membership_tier": null,
+      "points_balance": null,
+      "registered_on": "2026-11-30",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "granted"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": null
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M004",
+      "display_name": "模拟会员04",
+      "scenario": "休闲出游；用户明确偏好优先于历史",
+      "membership_tier": "银会员",
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "granted"
+      },
+      "declared_preferences": {
+        "cities": [
+          "成都"
+        ],
+        "brands": [
+          "桔子"
+        ],
+        "travel_purpose": "leisure",
+        "budget_range": {
+          "min": 350,
+          "max": 500,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M005",
+      "display_name": "模拟会员05",
+      "scenario": "120天无入住；明确拒绝营销",
+      "membership_tier": "金会员",
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "denied"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 300,
+          "max": 450,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M006",
+      "display_name": "模拟会员06",
+      "scenario": "授权未知；不得视为已同意",
+      "membership_tier": null,
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "unknown",
+        "marketing": "unknown"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": null
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M007",
+      "display_name": "模拟会员07",
+      "scenario": "120天无已完成入住；但已有未来订单",
+      "membership_tier": "金会员",
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "granted"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 300,
+          "max": 450,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    },
+    {
+      "member_id": "SIM-M008",
+      "display_name": "模拟会员08",
+      "scenario": "存在未解决服务问题；已撤回营销授权",
+      "membership_tier": "金会员",
+      "points_balance": null,
+      "registered_on": "2025-10-29",
+      "snapshot_at": "2026-12-03T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "consent": {
+        "personalization": "granted",
+        "marketing": "withdrawn"
+      },
+      "declared_preferences": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 250,
+          "max": 400,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "is_simulated": true,
+      "source": "classroom_fixture",
+      "version": "member-demo-1.1.0"
+    }
+  ]
+}

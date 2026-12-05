@@ -1,0 +1,13 @@
+{
+  "node": "24.22.3",
+  "python": "3.12.16",
+  "model_credentials_present": false,
+  "existing_backend": false,
+  "mcp_sdk_available": true,
+  "mcp_stdio_test": "passed",
+  "browser_access_to_localhost": "ERR_CONNECTION_REFUSED",
+  "official_network_dns": "hworld.com lookup failed",
+  "ui_test_status": "unverified",
+  "data_mode": "simulated or constrained historical_observation",
+  "official_verified_rules": 0
+}

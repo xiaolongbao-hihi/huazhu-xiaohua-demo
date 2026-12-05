@@ -1,0 +1,1 @@
+{"status": "ok", "resource_count": 3, "tools": ["get_data_manifest"], "rules_read": 47, "hotels_read": 5, "initialize_and_call": true}

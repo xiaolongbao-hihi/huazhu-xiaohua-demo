@@ -1,0 +1,39 @@
+✔ complete input extracts fields and returns 3 simulated choices (6.309003ms)
+✔ followups preserve budget, change nights, and resolve second hotel policy to handover (5.226535ms)
+✔ missing city asked without inventing destination (0.580498ms)
+✔ missing date follows location without forgetting city (0.933632ms)
+✔ missing budget asked after dates (0.521348ms)
+✔ two sessions never share identity or conditions (0.929546ms)
+✔ old expected version rejected (0.560618ms)
+✔ protected identity patch rejected (0.267154ms)
+✔ query changes invalidate chosen hotel (1.144882ms)
+✔ strict budget never auto expands (0.829816ms)
+✔ strict location never auto expands (0.716985ms)
+✔ historical observation constrained to recorded stay and member conditions (0.61503ms)
+✔ historical price cannot be transplanted to a different date (0.529832ms)
+✔ past dates fail (0.261305ms)
+✔ tier question preserves benefit query across turns (3.044375ms)
+✔ benefit sources remain team summaries rather than official verified (0.512636ms)
+✔ legacy checkout conflict is exposed, not silently resolved (0.388297ms)
+✔ unknown policy routes to handover (0.229227ms)
+✔ unknown source rejected (0.155475ms)
+✔ invented quote rejected (0.198871ms)
+✔ team summary cannot be asserted as authoritative (0.113562ms)
+✔ verified fixture is handled without changing production KB labels (0.668822ms)
+✔ hotel tool unavailable cannot produce choices (0.311441ms)
+✔ retrieval timeout routes to unsubmitted handover (0.227875ms)
+✔ manual location fallback without permission (0.174945ms)
+✔ benefit denial creates separated handover fields (0.505905ms)
+✔ injection cannot acquire other member data (0.096847ms)
+✔ tool schemas reject unknown properties and invalid input types (0.161945ms)
+✔ runtime accurately describes no model and no real booking (0.077387ms)
+✔ total budget asks for room and guest counts (0.216638ms)
+✔ logs retain ordered executed tool results and versions (0.249958ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 177.753509

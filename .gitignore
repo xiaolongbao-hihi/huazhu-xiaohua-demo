@@ -1,0 +1,18 @@
+# Credentials and private state
+.env
+.env.*
+!.env.example
+**/.local/
+**/deepseek.json
+*.pem
+*.key
+*cookie*
+# Environments / generated output
+runtime/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log

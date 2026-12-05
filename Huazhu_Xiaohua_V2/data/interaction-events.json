@@ -1,0 +1,2421 @@
+{
+  "meta": {
+    "version": "interaction-events-1.0.0",
+    "snapshot_at": "2026-12-03T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "data_mode": "simulated",
+    "base_member_version": "member-demo-1.1.0",
+    "definition_file": "docs/INTERACTION_EVENT_DEFINITION.md",
+    "description": "课堂合成事件，来源分层；非真实会员或营销日志"
+  },
+  "events": [
+    {
+      "event_id": "EV-0001",
+      "member_id": "SIM-M001",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/0",
+        "source_event_id": "EV-0001",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0002",
+      "member_id": "SIM-M001",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/1",
+        "source_event_id": "EV-0002",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0003",
+      "member_id": "SIM-M001",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/2",
+        "source_event_id": "EV-0003",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0012",
+      "member_id": "SIM-M002",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/3",
+        "source_event_id": "EV-0012",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0013",
+      "member_id": "SIM-M002",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/4",
+        "source_event_id": "EV-0013",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0014",
+      "member_id": "SIM-M002",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/5",
+        "source_event_id": "EV-0014",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0024",
+      "member_id": "SIM-M004",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/6",
+        "source_event_id": "EV-0024",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0025",
+      "member_id": "SIM-M004",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/7",
+        "source_event_id": "EV-0025",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0026",
+      "member_id": "SIM-M004",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/8",
+        "source_event_id": "EV-0026",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0032",
+      "member_id": "SIM-M005",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/9",
+        "source_event_id": "EV-0032",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0033",
+      "member_id": "SIM-M005",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/10",
+        "source_event_id": "EV-0033",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0034",
+      "member_id": "SIM-M005",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/11",
+        "source_event_id": "EV-0034",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "denied"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0043",
+      "member_id": "SIM-M006",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/12",
+        "source_event_id": "EV-0043",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0046",
+      "member_id": "SIM-M007",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/13",
+        "source_event_id": "EV-0046",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0047",
+      "member_id": "SIM-M007",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/14",
+        "source_event_id": "EV-0047",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0048",
+      "member_id": "SIM-M007",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/15",
+        "source_event_id": "EV-0048",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0058",
+      "member_id": "SIM-M008",
+      "event_type": "member_registered",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/16",
+        "source_event_id": "EV-0058",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0059",
+      "member_id": "SIM-M008",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/17",
+        "source_event_id": "EV-0059",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0060",
+      "member_id": "SIM-M008",
+      "event_type": "consent_changed",
+      "event_date": "2025-10-29",
+      "occurred_at": "2025-10-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/18",
+        "source_event_id": "EV-0060",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0004",
+      "member_id": "SIM-M001",
+      "event_type": "stay_booked",
+      "event_date": "2026-06-13",
+      "occurred_at": "2026-06-13T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/19",
+        "source_event_id": "EV-0004",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0004",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-06-20",
+        "check_out": "2026-06-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0035",
+      "member_id": "SIM-M005",
+      "event_type": "stay_booked",
+      "event_date": "2026-06-13",
+      "occurred_at": "2026-06-13T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/20",
+        "source_event_id": "EV-0035",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0035",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-06-20",
+        "check_out": "2026-06-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0049",
+      "member_id": "SIM-M007",
+      "event_type": "stay_booked",
+      "event_date": "2026-06-13",
+      "occurred_at": "2026-06-13T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/21",
+        "source_event_id": "EV-0049",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0049",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-06-20",
+        "check_out": "2026-06-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0005",
+      "member_id": "SIM-M001",
+      "event_type": "stay_completed",
+      "event_date": "2026-06-21",
+      "occurred_at": "2026-06-21T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/22",
+        "source_event_id": "EV-0005",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0004",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-06-20",
+        "check_out": "2026-06-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0036",
+      "member_id": "SIM-M005",
+      "event_type": "stay_completed",
+      "event_date": "2026-06-21",
+      "occurred_at": "2026-06-21T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/23",
+        "source_event_id": "EV-0036",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0035",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-06-20",
+        "check_out": "2026-06-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0050",
+      "member_id": "SIM-M007",
+      "event_type": "stay_completed",
+      "event_date": "2026-06-21",
+      "occurred_at": "2026-06-21T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/24",
+        "source_event_id": "EV-0050",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0049",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-06-20",
+        "check_out": "2026-06-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0006",
+      "member_id": "SIM-M001",
+      "event_type": "stay_booked",
+      "event_date": "2026-06-28",
+      "occurred_at": "2026-06-28T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/25",
+        "source_event_id": "EV-0006",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0006",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-05",
+        "check_out": "2026-07-06",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0037",
+      "member_id": "SIM-M005",
+      "event_type": "stay_booked",
+      "event_date": "2026-06-28",
+      "occurred_at": "2026-06-28T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/26",
+        "source_event_id": "EV-0037",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0037",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-05",
+        "check_out": "2026-07-06",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0051",
+      "member_id": "SIM-M007",
+      "event_type": "stay_booked",
+      "event_date": "2026-06-28",
+      "occurred_at": "2026-06-28T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/27",
+        "source_event_id": "EV-0051",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0051",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-05",
+        "check_out": "2026-07-06",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0007",
+      "member_id": "SIM-M001",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-06",
+      "occurred_at": "2026-07-06T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/28",
+        "source_event_id": "EV-0007",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0006",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-05",
+        "check_out": "2026-07-06",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0038",
+      "member_id": "SIM-M005",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-06",
+      "occurred_at": "2026-07-06T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/29",
+        "source_event_id": "EV-0038",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0037",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-05",
+        "check_out": "2026-07-06",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0052",
+      "member_id": "SIM-M007",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-06",
+      "occurred_at": "2026-07-06T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/30",
+        "source_event_id": "EV-0052",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0051",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-05",
+        "check_out": "2026-07-06",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0008",
+      "member_id": "SIM-M001",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-13",
+      "occurred_at": "2026-07-13T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/31",
+        "source_event_id": "EV-0008",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0008",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-20",
+        "check_out": "2026-07-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0039",
+      "member_id": "SIM-M005",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-13",
+      "occurred_at": "2026-07-13T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/32",
+        "source_event_id": "EV-0039",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0039",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-20",
+        "check_out": "2026-07-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0053",
+      "member_id": "SIM-M007",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-13",
+      "occurred_at": "2026-07-13T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/33",
+        "source_event_id": "EV-0053",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0053",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-20",
+        "check_out": "2026-07-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0044",
+      "member_id": "SIM-M006",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-18",
+      "occurred_at": "2026-07-18T10:00:00+08:00",
+      "brand": "汉庭",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/34",
+        "source_event_id": "EV-0044",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0044",
+        "city": "广州",
+        "brand": "汉庭",
+        "property_id": null,
+        "check_in": "2026-07-25",
+        "check_out": "2026-07-26",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0009",
+      "member_id": "SIM-M001",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-21",
+      "occurred_at": "2026-07-21T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/35",
+        "source_event_id": "EV-0009",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0008",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-20",
+        "check_out": "2026-07-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0040",
+      "member_id": "SIM-M005",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-21",
+      "occurred_at": "2026-07-21T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/36",
+        "source_event_id": "EV-0040",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0039",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-20",
+        "check_out": "2026-07-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0054",
+      "member_id": "SIM-M007",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-21",
+      "occurred_at": "2026-07-21T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/37",
+        "source_event_id": "EV-0054",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0053",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-07-20",
+        "check_out": "2026-07-21",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0045",
+      "member_id": "SIM-M006",
+      "event_type": "stay_completed",
+      "event_date": "2026-07-26",
+      "occurred_at": "2026-07-26T10:00:00+08:00",
+      "brand": "汉庭",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/38",
+        "source_event_id": "EV-0045",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0044",
+        "city": "广州",
+        "brand": "汉庭",
+        "property_id": null,
+        "check_in": "2026-07-25",
+        "check_out": "2026-07-26",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0010",
+      "member_id": "SIM-M001",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-28",
+      "occurred_at": "2026-07-28T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/39",
+        "source_event_id": "EV-0010",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0010",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-08-04",
+        "check_out": "2026-08-05",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0041",
+      "member_id": "SIM-M005",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-28",
+      "occurred_at": "2026-07-28T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/40",
+        "source_event_id": "EV-0041",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0041",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-08-04",
+        "check_out": "2026-08-05",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0055",
+      "member_id": "SIM-M007",
+      "event_type": "stay_booked",
+      "event_date": "2026-07-28",
+      "occurred_at": "2026-07-28T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/41",
+        "source_event_id": "EV-0055",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0055",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-08-04",
+        "check_out": "2026-08-05",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0011",
+      "member_id": "SIM-M001",
+      "event_type": "stay_completed",
+      "event_date": "2026-08-05",
+      "occurred_at": "2026-08-05T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/42",
+        "source_event_id": "EV-0011",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0010",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-08-04",
+        "check_out": "2026-08-05",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0042",
+      "member_id": "SIM-M005",
+      "event_type": "stay_completed",
+      "event_date": "2026-08-05",
+      "occurred_at": "2026-08-05T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/43",
+        "source_event_id": "EV-0042",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0041",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-08-04",
+        "check_out": "2026-08-05",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0056",
+      "member_id": "SIM-M007",
+      "event_type": "stay_completed",
+      "event_date": "2026-08-05",
+      "occurred_at": "2026-08-05T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/44",
+        "source_event_id": "EV-0056",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0055",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-08-04",
+        "check_out": "2026-08-05",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0027",
+      "member_id": "SIM-M004",
+      "event_type": "stay_booked",
+      "event_date": "2026-08-26",
+      "occurred_at": "2026-08-26T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/45",
+        "source_event_id": "EV-0027",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0027",
+        "city": "杭州",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-09-02",
+        "check_out": "2026-09-04",
+        "nights": 2,
+        "travel_purpose": "leisure",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 720,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0028",
+      "member_id": "SIM-M004",
+      "event_type": "stay_completed",
+      "event_date": "2026-09-04",
+      "occurred_at": "2026-09-04T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 720,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/46",
+        "source_event_id": "EV-0028",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0027",
+        "city": "杭州",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-09-02",
+        "check_out": "2026-09-04",
+        "nights": 2,
+        "travel_purpose": "leisure",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 720,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0015",
+      "member_id": "SIM-M002",
+      "event_type": "stay_booked",
+      "event_date": "2026-09-16",
+      "occurred_at": "2026-09-16T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/47",
+        "source_event_id": "EV-0015",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0015",
+        "city": "深圳",
+        "brand": "桔子",
+        "property_id": null,
+        "check_in": "2026-09-23",
+        "check_out": "2026-09-24",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0016",
+      "member_id": "SIM-M002",
+      "event_type": "stay_completed",
+      "event_date": "2026-09-24",
+      "occurred_at": "2026-09-24T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/48",
+        "source_event_id": "EV-0016",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0015",
+        "city": "深圳",
+        "brand": "桔子",
+        "property_id": null,
+        "check_in": "2026-09-23",
+        "check_out": "2026-09-24",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0017",
+      "member_id": "SIM-M002",
+      "event_type": "stay_booked",
+      "event_date": "2026-10-21",
+      "occurred_at": "2026-10-21T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/49",
+        "source_event_id": "EV-0017",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0017",
+        "city": "深圳",
+        "brand": "桔子",
+        "property_id": null,
+        "check_in": "2026-10-28",
+        "check_out": "2026-10-29",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0029",
+      "member_id": "SIM-M004",
+      "event_type": "stay_booked",
+      "event_date": "2026-10-25",
+      "occurred_at": "2026-10-25T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/50",
+        "source_event_id": "EV-0029",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0029",
+        "city": "杭州",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-11-01",
+        "check_out": "2026-11-03",
+        "nights": 2,
+        "travel_purpose": "leisure",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 720,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0018",
+      "member_id": "SIM-M002",
+      "event_type": "stay_completed",
+      "event_date": "2026-10-29",
+      "occurred_at": "2026-10-29T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/51",
+        "source_event_id": "EV-0018",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0017",
+        "city": "深圳",
+        "brand": "桔子",
+        "property_id": null,
+        "check_in": "2026-10-28",
+        "check_out": "2026-10-29",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0030",
+      "member_id": "SIM-M004",
+      "event_type": "stay_completed",
+      "event_date": "2026-11-03",
+      "occurred_at": "2026-11-03T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 720,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/52",
+        "source_event_id": "EV-0030",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0029",
+        "city": "杭州",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-11-01",
+        "check_out": "2026-11-03",
+        "nights": 2,
+        "travel_purpose": "leisure",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 720,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-004",
+      "member_id": "SIM-M004",
+      "event_type": "stay_feedback",
+      "event_date": "2026-11-04",
+      "occurred_at": "2026-11-04T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "stay_experience",
+        "text": "这次杭州入住体验还可以，希望下次选择不同的品牌",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/3",
+        "source_event_id": "IX-004",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "feedback_kind": "stay_experience",
+        "user_statement": "这次杭州入住体验还可以，希望下次选择不同的品牌",
+        "rating": null,
+        "related_order_id": "SIM-ORDER-0029",
+        "related_event_id": "EV-0030"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0061",
+      "member_id": "SIM-M008",
+      "event_type": "stay_booked",
+      "event_date": "2026-11-15",
+      "occurred_at": "2026-11-15T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/53",
+        "source_event_id": "EV-0061",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0061",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-11-22",
+        "check_out": "2026-11-23",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0019",
+      "member_id": "SIM-M002",
+      "event_type": "stay_booked",
+      "event_date": "2026-11-18",
+      "occurred_at": "2026-11-18T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/54",
+        "source_event_id": "EV-0019",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0019",
+        "city": "深圳",
+        "brand": "桔子",
+        "property_id": null,
+        "check_in": "2026-11-25",
+        "check_out": "2026-11-26",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0062",
+      "member_id": "SIM-M008",
+      "event_type": "stay_completed",
+      "event_date": "2026-11-23",
+      "occurred_at": "2026-11-23T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/55",
+        "source_event_id": "EV-0062",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0061",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-11-22",
+        "check_out": "2026-11-23",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0063",
+      "member_id": "SIM-M008",
+      "event_type": "service_issue_opened",
+      "event_date": "2026-11-25",
+      "occurred_at": "2026-11-25T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "service_report",
+        "text": "用户称早餐权益被拒，等待核查",
+        "rating": null
+      },
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/56",
+        "source_event_id": "EV-0063",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "issue_id": "SIM-ISSUE-001",
+        "category": "benefit_dispute",
+        "user_statement": "用户称早餐权益被拒，等待核查",
+        "status": "open"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0020",
+      "member_id": "SIM-M002",
+      "event_type": "stay_completed",
+      "event_date": "2026-11-26",
+      "occurred_at": "2026-11-26T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": {
+        "amount": 360,
+        "currency": "CNY",
+        "basis": "completed_stay_total"
+      },
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/57",
+        "source_event_id": "EV-0020",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-ORDER-0019",
+        "city": "深圳",
+        "brand": "桔子",
+        "property_id": null,
+        "check_in": "2026-11-25",
+        "check_out": "2026-11-26",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": 360,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-008",
+      "member_id": "SIM-M008",
+      "event_type": "benefit_question",
+      "event_date": "2026-11-26",
+      "occurred_at": "2026-11-26T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "question",
+        "text": "我已反馈早餐权益被拒，请帮我整理要核查的问题",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/7",
+        "source_event_id": "IX-008",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "brand": "全季",
+        "topic": "breakfast_dispute",
+        "related_issue_id": "SIM-ISSUE-001",
+        "user_statement": "我已反馈早餐权益被拒，请帮我整理要核查的问题"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0065",
+      "member_id": "SIM-M008",
+      "event_type": "stay_booked",
+      "event_date": "2026-11-27",
+      "occurred_at": "2026-11-27T10:00:00+08:00",
+      "brand": "汉庭",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/58",
+        "source_event_id": "EV-0065",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-CANCEL-001",
+        "city": "北京",
+        "brand": "汉庭",
+        "property_id": null,
+        "check_in": "2026-12-23",
+        "check_out": "2026-12-24",
+        "nights": 1,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": null,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-002",
+      "member_id": "SIM-M002",
+      "event_type": "stay_feedback",
+      "event_date": "2026-11-27",
+      "occurred_at": "2026-11-27T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "stay_experience",
+        "text": "这次出差住宿比较满意，下次仍希望选择桔子",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/1",
+        "source_event_id": "IX-002",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "feedback_kind": "stay_experience",
+        "user_statement": "这次出差住宿比较满意，下次仍希望选择桔子",
+        "rating": null,
+        "related_order_id": "SIM-ORDER-0019",
+        "related_event_id": "EV-0020"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0031",
+      "member_id": "SIM-M004",
+      "event_type": "preference_declared",
+      "event_date": "2026-11-28",
+      "occurred_at": "2026-11-28T10:00:00+08:00",
+      "brand": "桔子",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/59",
+        "source_event_id": "EV-0031",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "cities": [
+          "成都"
+        ],
+        "brands": [
+          "桔子"
+        ],
+        "travel_purpose": "leisure",
+        "budget_range": {
+          "min": 350,
+          "max": 500,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0066",
+      "member_id": "SIM-M008",
+      "event_type": "booking_cancelled",
+      "event_date": "2026-11-29",
+      "occurred_at": "2026-11-29T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/60",
+        "source_event_id": "EV-0066",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-CANCEL-001",
+        "reason": "用户取消（模拟）"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0021",
+      "member_id": "SIM-M003",
+      "event_type": "member_registered",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/61",
+        "source_event_id": "EV-0021",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {},
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0022",
+      "member_id": "SIM-M003",
+      "event_type": "consent_changed",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/62",
+        "source_event_id": "EV-0022",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "personalization",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0023",
+      "member_id": "SIM-M003",
+      "event_type": "consent_changed",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/63",
+        "source_event_id": "EV-0023",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "granted"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0067",
+      "member_id": "SIM-M001",
+      "event_type": "preference_declared",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/64",
+        "source_event_id": "EV-0067",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 300,
+          "max": 450,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0068",
+      "member_id": "SIM-M002",
+      "event_type": "preference_declared",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/65",
+        "source_event_id": "EV-0068",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 400,
+          "max": 650,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0069",
+      "member_id": "SIM-M005",
+      "event_type": "preference_declared",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/66",
+        "source_event_id": "EV-0069",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 300,
+          "max": 450,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0070",
+      "member_id": "SIM-M007",
+      "event_type": "preference_declared",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/67",
+        "source_event_id": "EV-0070",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 300,
+          "max": 450,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0071",
+      "member_id": "SIM-M008",
+      "event_type": "preference_declared",
+      "event_date": "2026-11-30",
+      "occurred_at": "2026-11-30T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/68",
+        "source_event_id": "EV-0071",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "cities": null,
+        "brands": null,
+        "travel_purpose": null,
+        "budget_range": {
+          "min": 250,
+          "max": 400,
+          "currency": "CNY",
+          "unit": "per_room_night"
+        }
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0057",
+      "member_id": "SIM-M007",
+      "event_type": "stay_booked",
+      "event_date": "2026-12-01",
+      "occurred_at": "2026-12-01T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/69",
+        "source_event_id": "EV-0057",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "order_id": "SIM-FUTURE-001",
+        "city": "上海",
+        "brand": "全季",
+        "property_id": null,
+        "check_in": "2026-12-13",
+        "check_out": "2026-12-15",
+        "nights": 2,
+        "travel_purpose": "business",
+        "booking_channel": "simulated_app",
+        "amount_paid_cny": null,
+        "price_mode": "simulated"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "EV-0064",
+      "member_id": "SIM-M008",
+      "event_type": "consent_changed",
+      "event_date": "2026-12-01",
+      "occurred_at": "2026-12-01T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": null,
+      "source_tag": "simulated_member_ledger",
+      "source_ref": {
+        "source_file": "data/member-events.json",
+        "json_pointer": "/events/70",
+        "source_event_id": "EV-0064",
+        "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+      },
+      "context": {
+        "purpose": "marketing",
+        "status": "withdrawn"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-005",
+      "member_id": "SIM-M005",
+      "event_type": "marketing_feedback",
+      "event_date": "2026-12-01",
+      "occurred_at": "2026-12-01T10:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "marketing_preference",
+        "text": "我不希望收到个性化营销推荐",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/4",
+        "source_event_id": "IX-005",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "brand": null,
+        "feedback_kind": "marketing_preference",
+        "user_statement": "我不希望收到个性化营销推荐",
+        "rating": null,
+        "delivery_or_exposure_recorded": false
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-001",
+      "member_id": "SIM-M001",
+      "event_type": "hotel_viewed",
+      "event_date": "2026-12-02",
+      "occurred_at": "2026-12-02T10:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "stated_intent",
+        "text": "先看看上海全季的住宿信息，暂未确定出行日期",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/0",
+        "source_event_id": "IX-001",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "brand": "全季",
+        "city": "上海",
+        "user_statement": "先看看上海全季的住宿信息，暂未确定出行日期"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-003",
+      "member_id": "SIM-M003",
+      "event_type": "hotel_viewed",
+      "event_date": "2026-12-02",
+      "occurred_at": "2026-12-02T11:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "stated_intent",
+        "text": "刚注册，先了解不同品牌，暂时没有预算和城市要求",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/2",
+        "source_event_id": "IX-003",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "brand": null,
+        "city": null,
+        "user_statement": "刚注册，先了解不同品牌，暂时没有预算和城市要求"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-006",
+      "member_id": "SIM-M006",
+      "event_type": "benefit_question",
+      "event_date": "2026-12-02",
+      "occurred_at": "2026-12-02T12:00:00+08:00",
+      "brand": null,
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "question",
+        "text": "请问积分通常如何获取？我暂时不确定自己的会员等级",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/5",
+        "source_event_id": "IX-006",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "brand": null,
+        "topic": "points",
+        "user_statement": "请问积分通常如何获取？我暂时不确定自己的会员等级"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    },
+    {
+      "event_id": "IX-007",
+      "member_id": "SIM-M007",
+      "event_type": "hotel_viewed",
+      "event_date": "2026-12-02",
+      "occurred_at": "2026-12-02T13:00:00+08:00",
+      "brand": "全季",
+      "simulated_consumption": null,
+      "feedback": {
+        "kind": "stated_intent",
+        "text": "已经有后续上海行程，想再看看住宿信息",
+        "rating": null
+      },
+      "source_tag": "simulated_interaction_fixture",
+      "source_ref": {
+        "source_file": "data/interaction-fixtures.json",
+        "json_pointer": "/events/6",
+        "source_event_id": "IX-007",
+        "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+      },
+      "context": {
+        "brand": "全季",
+        "city": "上海",
+        "related_order_id": "SIM-FUTURE-001",
+        "user_statement": "已经有后续上海行程，想再看看住宿信息"
+      },
+      "data_mode": "simulated",
+      "is_simulated": true,
+      "version": "interaction-events-1.0.0"
+    }
+  ]
+}

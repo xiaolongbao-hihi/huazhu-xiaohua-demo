@@ -1,0 +1,14 @@
+{
+  "version": "care-policy-1.0.0",
+  "scope": "classroom_simulation_only",
+  "description": "Member 6课堂演示触发规则，不是华住官方会员召回或流失定义",
+  "inactivity_days_min": 120,
+  "past_activity_window_days": 60,
+  "past_activity_min_completed_stays": 3,
+  "requires_personalization_consent": true,
+  "requires_marketing_consent_for_home": true,
+  "suppress_with_upcoming_or_ongoing_booking": true,
+  "suppress_with_unresolved_issue": true,
+  "date_basis": "fixed_member_snapshot",
+  "dismissal_scope": "current_demo_session"
+}

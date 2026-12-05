@@ -1,0 +1,126 @@
+{
+  "release_version": "classroom-2026-12-03-deepseek-v1.1",
+  "generated_at": "2026-12-03T13:38:27.285911+08:00",
+  "storage_type": "local_json_files",
+  "production_database": false,
+  "model_connected": false,
+  "model_status_scope": "offline_static_build",
+  "service_model_status_endpoint": "/api/model-status",
+  "deepseek_backend": "implemented_credentials_external",
+  "datasets": [
+    {
+      "dataset_id": "benefit_rules",
+      "path": "data/kb.json",
+      "record_count": 47,
+      "version": "member2-2026-12-03-v1",
+      "data_mode": "team_research_summary",
+      "integration_status": "connected_to_demo",
+      "builder": "build_knowledge.py",
+      "sha256": "9b5ac07dec01f401cf1d5eaa41a8228f62fd4cc030436e31a214eea62e0808f0",
+      "notes": "包含新版摘要与历史规则，官方原件已核验数为0"
+    },
+    {
+      "dataset_id": "client_research",
+      "path": "data/client-knowledge.json",
+      "record_count": 36,
+      "version": "member2-2026-12-03-v1",
+      "data_mode": "team_research_summary",
+      "integration_status": "connected_to_demo",
+      "builder": "build_knowledge.py",
+      "sha256": "161a4d8a0d076b894c7839606c41f3788e3f94fe09ef73a6d214b9b9431e351c",
+      "notes": "品牌、服务及触点知识；保留原文与来源"
+    },
+    {
+      "dataset_id": "demo_hotel_search",
+      "path": "data/hotels.json",
+      "record_count": 5,
+      "version": "2.0.0",
+      "data_mode": "mixed_simulated_and_historical",
+      "integration_status": "connected_to_demo",
+      "builder": null,
+      "sha256": "4cb458b6507d632cf93092608897277afe55eade8db24894f2e011b0b20795a6",
+      "notes": "当前搜索专用旧目录：3个模拟样本、2个历史样本；不得冒充实时目录；不可用完整重建命令覆盖成新目录"
+    },
+    {
+      "dataset_id": "member_profiles",
+      "path": "data/members.json",
+      "record_count": 8,
+      "version": "member-demo-1.1.0",
+      "data_mode": "simulated",
+      "integration_status": "connected_to_demo",
+      "builder": "build_member_data.py",
+      "sha256": "518b9a36178736d88e0380054b326198d3347c1174c1b21c907ec17e8df6dabf",
+      "notes": "含预算区间；member-context.cjs 可读取，由应用身份绑定聊天会话，授权检查后采用偏好"
+    },
+    {
+      "dataset_id": "member_ledger",
+      "path": "data/member-events.json",
+      "record_count": 71,
+      "version": "member-demo-1.1.0",
+      "data_mode": "simulated",
+      "integration_status": "connected_to_demo",
+      "builder": "build_member_data.py",
+      "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3",
+      "notes": "会员事实计算用原台账，不与标准化互动投影重复累计"
+    },
+    {
+      "dataset_id": "member2_catalogue",
+      "path": "data/member2-catalogue.json",
+      "record_count": {
+        "brands": 19,
+        "hotels": 4,
+        "price_observations": 5,
+        "search_observations": 1,
+        "conflicts": 3
+      },
+      "version": "member2-catalogue-1.0.0",
+      "data_mode": "historical_observation",
+      "integration_status": "connected_to_demo",
+      "builder": "build_member2_catalogue.py",
+      "sha256": "ad7e2328c829dbe9decff617e2fc145f9c62620539446f6185264b048f511ddd",
+      "notes": "19品牌/4样本/5历史价格；有来源，原件待核验；已接入资料查询及资料目录模式；不提供实时报价"
+    },
+    {
+      "dataset_id": "interaction_events",
+      "path": "data/interaction-events.json",
+      "record_count": 79,
+      "version": "interaction-events-1.0.0",
+      "data_mode": "simulated",
+      "integration_status": "connected_to_demo",
+      "builder": "build_interaction_events.py",
+      "sha256": "40dca97a836f5bb110a3e0590c2dfb0ac87612efa791ad60d53136daea12ab6d",
+      "notes": "71原台账投影+8新增互动，不是另外79次交易；已接入当前会员的聊天查询"
+    },
+    {
+      "dataset_id": "interaction_fixtures",
+      "path": "data/interaction-fixtures.json",
+      "record_count": 8,
+      "version": "interaction-events-1.0.0",
+      "data_mode": "simulated",
+      "integration_status": "source_fixture",
+      "builder": null,
+      "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe",
+      "notes": "8条新增互动来源，维护该文件后重建标准化数据"
+    },
+    {
+      "dataset_id": "care_policy",
+      "path": "data/care-policy.json",
+      "record_count": 1,
+      "version": "care-policy-1.0.0",
+      "data_mode": "simulated",
+      "integration_status": "connected_to_demo",
+      "builder": null,
+      "sha256": "51ba3908e2d31ce3e5658cd6599bc665dcdbaad4159a8caee6fe011436bc12c5",
+      "notes": "首页主动关怀与顾客主动建议的课堂规则，不是华住官方营销政策"
+    }
+  ],
+  "supporting_files": [
+    "data/member-data.schema.json",
+    "data/interaction-events.schema.json",
+    "data/materials.json",
+    "data/source-extracts.json",
+    "data/tool-schemas.json",
+    "knowledge/sources/member2-extracts.json"
+  ],
+  "readme": "data/README.md"
+}

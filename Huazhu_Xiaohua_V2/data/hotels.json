@@ -1,0 +1,112 @@
+[
+  {
+    "hotel_id": "hist-huazhong",
+    "title": "汉庭 · 深圳华中公园店",
+    "city": "深圳",
+    "district": "福田",
+    "price": 308,
+    "price_type": "提前购价",
+    "data_mode": "historical_observation",
+    "check_in": "2026-12-11",
+    "check_out": "2026-12-12",
+    "membership_tier": "星会员",
+    "observed_at": "2026-11-29",
+    "features": [],
+    "source_ids": [
+      "M2-V2-HOTEL"
+    ],
+    "source_locator": "Member 2 v2 §2.2 results / Member 5 §4.3",
+    "verification_status": "team_summary_pending_original",
+    "cancel_policy": null
+  },
+  {
+    "hotel_id": "hist-huaqiangbei",
+    "title": "汉庭 · 深圳华强北店",
+    "city": "深圳",
+    "district": "福田",
+    "price": 361.62,
+    "price_type": "星会员价",
+    "data_mode": "historical_observation",
+    "check_in": "2026-12-11",
+    "check_out": "2026-12-12",
+    "membership_tier": "星会员",
+    "observed_at": "2026-11-29",
+    "features": [
+      "自助洗衣",
+      "行李寄存",
+      "停车"
+    ],
+    "source_ids": [
+      "M2-V2-HOTEL"
+    ],
+    "source_locator": "Member 2 v2 §2.2、§2.6",
+    "verification_status": "team_summary_pending_original",
+    "cancel_policy": null
+  },
+  {
+    "hotel_id": "sim-0",
+    "title": "全季 · 地铁便捷型",
+    "city": "深圳",
+    "district": "福田",
+    "price": 328,
+    "price_type": "模拟每间每晚价",
+    "data_mode": "simulated",
+    "check_in": null,
+    "check_out": null,
+    "membership_tier": null,
+    "observed_at": null,
+    "features": [
+      "地铁步行约5分钟（模拟）"
+    ],
+    "source_ids": [
+      "SIM-CATALOGUE-V2"
+    ],
+    "source_locator": "data/hotels.json / sim-0",
+    "verification_status": "simulated",
+    "cancel_policy": null
+  },
+  {
+    "hotel_id": "sim-1",
+    "title": "汉庭 · 餐饮便利型",
+    "city": "深圳",
+    "district": "福田",
+    "price": 298,
+    "price_type": "模拟每间每晚价",
+    "data_mode": "simulated",
+    "check_in": null,
+    "check_out": null,
+    "membership_tier": null,
+    "observed_at": null,
+    "features": [
+      "周边餐饮集中（模拟）"
+    ],
+    "source_ids": [
+      "SIM-CATALOGUE-V2"
+    ],
+    "source_locator": "data/hotels.json / sim-1",
+    "verification_status": "simulated",
+    "cancel_policy": null
+  },
+  {
+    "hotel_id": "sim-2",
+    "title": "桔子 · 公园休闲型",
+    "city": "深圳",
+    "district": "福田",
+    "price": 348,
+    "price_type": "模拟每间每晚价",
+    "data_mode": "simulated",
+    "check_in": null,
+    "check_out": null,
+    "membership_tier": null,
+    "observed_at": null,
+    "features": [
+      "公园步行约8分钟（模拟）"
+    ],
+    "source_ids": [
+      "SIM-CATALOGUE-V2"
+    ],
+    "source_locator": "data/hotels.json / sim-2",
+    "verification_status": "simulated",
+    "cancel_policy": null
+  }
+]

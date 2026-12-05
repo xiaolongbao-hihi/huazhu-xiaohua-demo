@@ -1,0 +1,15 @@
+{
+  "version": "interaction-events-1.0.0",
+  "data_mode": "simulated",
+  "description": "本轮新增的课堂虚构互动，不是成员2研究、真实用户日志或已发送营销记录",
+  "events": [
+    {"event_id":"IX-001","member_id":"SIM-M001","event_type":"hotel_viewed","occurred_at":"2026-12-02T10:00:00+08:00","details":{"brand":"全季","city":"上海","user_statement":"先看看上海全季的住宿信息，暂未确定出行日期"}},
+    {"event_id":"IX-002","member_id":"SIM-M002","event_type":"stay_feedback","occurred_at":"2026-11-27T10:00:00+08:00","details":{"related_completed_member_id":"SIM-M002","select_completed_stay":"latest","feedback_kind":"stay_experience","user_statement":"这次出差住宿比较满意，下次仍希望选择桔子","rating":null}},
+    {"event_id":"IX-003","member_id":"SIM-M003","event_type":"hotel_viewed","occurred_at":"2026-12-02T11:00:00+08:00","details":{"brand":null,"city":null,"user_statement":"刚注册，先了解不同品牌，暂时没有预算和城市要求"}},
+    {"event_id":"IX-004","member_id":"SIM-M004","event_type":"stay_feedback","occurred_at":"2026-11-04T10:00:00+08:00","details":{"related_completed_member_id":"SIM-M004","select_completed_stay":"latest","feedback_kind":"stay_experience","user_statement":"这次杭州入住体验还可以，希望下次选择不同的品牌","rating":null}},
+    {"event_id":"IX-005","member_id":"SIM-M005","event_type":"marketing_feedback","occurred_at":"2026-12-01T10:00:00+08:00","details":{"brand":null,"feedback_kind":"marketing_preference","user_statement":"我不希望收到个性化营销推荐","rating":null,"delivery_or_exposure_recorded":false}},
+    {"event_id":"IX-006","member_id":"SIM-M006","event_type":"benefit_question","occurred_at":"2026-12-02T12:00:00+08:00","details":{"brand":null,"topic":"points","user_statement":"请问积分通常如何获取？我暂时不确定自己的会员等级"}},
+    {"event_id":"IX-007","member_id":"SIM-M007","event_type":"hotel_viewed","occurred_at":"2026-12-02T13:00:00+08:00","details":{"brand":"全季","city":"上海","related_order_id":"SIM-FUTURE-001","user_statement":"已经有后续上海行程，想再看看住宿信息"}},
+    {"event_id":"IX-008","member_id":"SIM-M008","event_type":"benefit_question","occurred_at":"2026-11-26T10:00:00+08:00","details":{"brand":"全季","topic":"breakfast_dispute","related_issue_id":"SIM-ISSUE-001","user_statement":"我已反馈早餐权益被拒，请帮我整理要核查的问题"}}
+  ]
+}

@@ -1,0 +1,1326 @@
+{
+  "source": {
+    "doc_id": "M2-V2",
+    "title": "Member 2 — A. Client Research / Plan-v2",
+    "file": "knowledge/sources/Member2_Plan_v2.docx",
+    "sha256": "dee0186e4e0f3e2b1eebe032406d0c9360d50e7e3e736f6617b482cb199b17e6",
+    "source_type": "team_research_summary",
+    "official_original_verified": false,
+    "library_attachment": "libfile_984c2b23c9d081918a37c403124cc929",
+    "attachment_note": "附件已全文读取；下载未成功。构建字节来自项目内完整Plan-v2副本，哈希仅对应本地副本；不声称与附件字节相同。",
+    "indexed_at": "2026-12-03",
+    "upstream_url": null
+  },
+  "blocks": [
+    {
+      "section": "2.1",
+      "locator": "body block 55 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.1 Company Background and Positioning"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 56 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Awareness | Public Information (Evidence: E01–E03, E16, E17)"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 57 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use official company pages, brand pages and public reports to identify brand levels, hotel service categories and travel situations. Deliverable: Company, brand and customer-context map."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 58 (zero-based)",
+      "kind": "paragraph",
+      "text": "Company & Scale Overview"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 59 (zero-based)",
+      "kind": "paragraph",
+      "text": "Corporate Profile: Founded in China in 2005; a multi-brand, mostly asset-light group: 14,026 hotels and 1,381,324 rooms in 21 countries (as of 30 Sep 2026); 94% of rooms are manachised or franchised."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 60 (zero-based)",
+      "kind": "paragraph",
+      "text": "Hotel Service Categories: Accommodation, online reservation, membership and loyalty (H Rewards / 华住会), and in-hotel digital services (self check-in kiosks, delivery robots)."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 61 (zero-based)",
+      "kind": "paragraph",
+      "text": "Loyalty Scale: 300M+ members (claimed in the 华住会 app listing, as of 31 Mar 2026); 71M room nights booked by members in Q3 2026 (+6.3% year on year)."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 62 (zero-based)",
+      "kind": "paragraph",
+      "text": "Brand Portfolio & Customer-Context Map"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 63 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Segment",
+          "Hotels (Share)",
+          "Main Brands (Hotels)",
+          "Likely Travel Situation (Team Interpretation)"
+        ],
+        [
+          "Economy (国民)",
+          "6,448 (46%)",
+          "HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179)",
+          "Price-sensitive business and transit stays"
+        ],
+        [
+          "Midscale (中档)",
+          "5,989 (43%)",
+          "JI (4,003), Orange (1,178), Starway (723)",
+          "Regular business and city leisure trips"
+        ],
+        [
+          "Upper Midscale (精选)",
+          "1,402 (10%)",
+          "Crystal Orange, Mercure, Madison, IntercityHotel, Manxin",
+          "Comfort-seeking business and leisure guests"
+        ],
+        [
+          "Upscale, Luxury (高档, 奢华)",
+          "184 (1%)",
+          "Blossom House, Steigenberger, Joya, Song Hotels",
+          "Destination, resort and high-end stays"
+        ],
+        [
+          "Apartments (旅居)",
+          "Not split out (3 other hotels omitted)",
+          "CJIA, Suisse Place, Citadines",
+          "Longer stays"
+        ]
+      ]
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 64 (zero-based)",
+      "kind": "paragraph",
+      "text": "CRM Implication: Economy and midscale represent 89% of hotels, so choosing between similar brands is a frequent customer decision task."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 65 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.2 Website and Booking Touchpoints"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 66 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Consideration & Booking | Observed Information (Screenshots: S01–S06, S02e–g, S04S05a, S10; Evidence: E18, E19, E26–E29, E32, E33)"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 67 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use one consistent simulated search condition to record search, filtering, hotel details, member prompts and booking entry points with screenshots and dates. Deliverable: Booking path and issue list."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 68 (zero-based)",
+      "kind": "paragraph",
+      "text": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350)."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 69 (zero-based)",
+      "kind": "paragraph",
+      "text": "Observed Booking Path (Mini-Program & Website)"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 70 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Step",
+          "Observed in the Mini-Program & Website (29 Nov 2026)"
+        ],
+        [
+          "1. Search",
+          "City, district, dates, brand/price filter; no guest-number field seen on screen (S01)."
+        ],
+        [
+          "2. Filter",
+          "Price bands; brands grouped by tier, brand differences not explained (S02)."
+        ],
+        [
+          "3. Results",
+          "4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g)."
+        ],
+        [
+          "4. Hotel Details",
+          "HanTing Huaqiangbei: 9,663 reviews, free cancellation until 18:00 (S03)."
+        ],
+        [
+          "5. Member Prompts",
+          "Star price ¥361.62 vs. ¥369 rack; paid Silver ¥49, Gold from ¥99 (S04, S04S05a)."
+        ],
+        [
+          "6. Booking Entry",
+          "No coupon or points usable on this test booking; 4 taps after search criteria (tester report)."
+        ]
+      ]
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 71 (zero-based)",
+      "kind": "paragraph",
+      "text": "Identified Booking Touchpoint Issues"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 72 (zero-based)",
+      "kind": "paragraph",
+      "text": "I1 (Login Wall): Phone login and consent to terms are required before accessing full booking flows (S10)."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 73 (zero-based)",
+      "kind": "paragraph",
+      "text": "I2 (Price Filter Behavior): A ¥320–380 filter also returned ¥297 and ¥308 advance-purchase rates."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 74 (zero-based)",
+      "kind": "paragraph",
+      "text": "I3 (Missing Policy Detail): Hotel page gives no check-out time, redirecting users to 'see member handbook'."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 75 (zero-based)",
+      "kind": "paragraph",
+      "text": "I4 (Location Leakage): Out-of-district hotels follow immediately after the matched district results."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 76 (zero-based)",
+      "kind": "paragraph",
+      "text": "I5 (Web Funnel Friction): Official website (hworld.com) 'Book hotel' tab displays an app QR code with no web search form (S06)."
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 77 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.3 Official Account and Mini-Program"
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 78 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Consideration to Retention | Observed and Public Information (Observed 29–30 Nov 2026; Screenshots: S01–S05, S07, S08, S10, S10a–c, S11–S11b, S13; Evidence: E19–E24, E38, E42)"
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 79 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Review brand information, booking, points, coupons, member centre and online consultation; record discoverability and step counts. Deliverable: Feature checklist and screenshots."
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 80 (zero-based)",
+      "kind": "paragraph",
+      "text": "WeChat Official Account & Mini-Program Feature Checklist (Observed 29–30 Nov 2026)"
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 81 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Function",
+          "Observed Content & Behavior",
+          "Official Account",
+          "Mini-Program"
+        ],
+        [
+          "Brand Information",
+          "OA profile: 30+ brands, '13,000+' hotels; brand tiers listed inside membership terms.",
+          "Found",
+          "1–3 taps"
+        ],
+        [
+          "Booking",
+          "Phone login, search, filter, rates, order page (S01–S05).",
+          "4 taps",
+          "1–3 taps (4 taps after search criteria)"
+        ],
+        [
+          "Points",
+          "Balance, daily check-in, tasks, redemption for coupons and goods.",
+          "4 taps",
+          "1–3 taps"
+        ],
+        [
+          "Coupons",
+          "Monthly coupons on the 1st; timed, limited grabs, several sold out.",
+          "4 taps",
+          "1–3 taps"
+        ],
+        [
+          "Member Centre",
+          "Tier benefits, nights to next tier, prompt to complete ID verification.",
+          "2 taps",
+          "1–3 taps"
+        ],
+        [
+          "Online Consultation",
+          "AI assistant 华小二: a Gold breakfast question returned suggested topics, not a direct answer (S13).",
+          "3 taps",
+          "1–3 taps"
+        ]
+      ]
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 82 (zero-based)",
+      "kind": "paragraph",
+      "text": "Team Reading & CRM Gap: All six functions were found across both channels. The Official Account requires 4 taps for booking, points, and coupons versus 1–3 taps in the mini-program (tester reports). Getting a direct rule answer remains the main UX gap."
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 83 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.4 Social Media and Creator Touchpoints"
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 84 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Awareness | Public Information (Screenshots S14–S16 received 30 Nov 2026; Evidence: E07–E09, E39–E41)"
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 85 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Select public Xiaohongshu, Douyin or Weibo cases; record account type, topic, interaction and conversion entry. Deliverable: Representative cases and awareness-stage analysis."
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 86 (zero-based)",
+      "kind": "paragraph",
+      "text": "Representative Social Media & Creator Cases"
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 87 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Case",
+          "Account Type",
+          "Topic",
+          "Interaction (On Screen)",
+          "Conversion Entry"
+        ],
+        [
+          "A. Douyin: 3 videos on Blossom House (花间堂), 29 Mar–14 Apr",
+          "Travel creator @孙大野; videos marked as ads",
+          "Local culture stay, gifts; self-drive trip",
+          "1,206–5,462 likes; 18–132 comments; 515–2,237 saves; 945–4,972 shares (S14)",
+          "Hotel tag in video with group-buy offer"
+        ],
+        [
+          "B. Douyin: staff livestream (summer 2025)",
+          "华住会 hotel livestream account with a staff host",
+          "2-night summer offer, from 55% of rack rate, splittable",
+          "667 likes in session; viewers ask about their city (S15, from 3rd-party article)",
+          "Group-buy list in the stream, filtered by destination"
+        ],
+        [
+          "C. Xiaohongshu: two 618 posts",
+          "飞猪旅行 (Fliggy), a travel agency (OTA), not H World",
+          "H World × Fliggy 2-night vouchers (JI, HanTing and others)",
+          "101 and 30 likes; 57 and 6 saves; 63 and 16 comments (S16)",
+          "Fliggy voucher; link not visible in capture"
+        ]
+      ]
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 88 (zero-based)",
+      "kind": "paragraph",
+      "text": "Awareness Analysis: Content can lead straight to a sale (media reports Blossom House campaign sales +478% across 29 hotels). In Case C, an OTA fronts the offer: its '¥149' headline is per night, while the minimum shown is ¥298 for 2 nights. Key CRM verification needed: whether these social/OTA buyers are subsequently recognised and followed up inside 华住会."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 89 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.5 Online Touchpoint Map"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 90 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: All Five Journey Stages | Cross-Channel Consistency Check (Evidence: E04, E05, E10, E11, E16, E20, E22, E28–E30, E33, E34, E39–E41)"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 91 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Connect content browsing, hotel search, benefit understanding, booking and after-sales service; check information consistency across channels. Deliverable: Online customer touchpoint map."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 92 (zero-based)",
+      "kind": "paragraph",
+      "text": "Five-Stage Online Customer Touchpoint Map"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 93 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Dimension",
+          "1. Browse Content",
+          "2. Search Hotels",
+          "3. Understand Benefits",
+          "4. Book",
+          "5. After-Sales"
+        ],
+        [
+          "Journey Stage",
+          "Awareness",
+          "Consideration",
+          "Consideration",
+          "Booking",
+          "Stay Experience & Retention"
+        ],
+        [
+          "Channels",
+          "Douyin, Xiaohongshu, WeChat account, OTA brand posts",
+          "App, mini-program, website, travel agencies (OTAs)",
+          "Member handbook, member centre, user posts",
+          "App, mini-program, website, Douyin, OTAs",
+          "AI in-stay service, chat, hotline, reviews"
+        ],
+        [
+          "Customer Need",
+          "Inspiration and trust",
+          "A suitable hotel quickly",
+          "What applies to me",
+          "Right price, few steps",
+          "Fast answers and fixes"
+        ],
+        [
+          "Possible Friction",
+          "Headline prices need reading the terms",
+          "Brand differences not explained; far suggestions",
+          "Older rules still found; chatbot lists topics",
+          "Login wall; OTA orders may not earn credit",
+          "Handover from AI to staff unknown"
+        ],
+        [
+          "Evidence Status",
+          "Observed: posts, videos",
+          "Observed: results list",
+          "Observed conflict",
+          "Observed: order page",
+          "Observed: AI chat"
+        ]
+      ]
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 94 (zero-based)",
+      "kind": "paragraph",
+      "text": "Cross-Channel Information Consistency Audit"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 95 (zero-based)",
+      "kind": "paragraph",
+      "text": "Baseline Reference (Member Handbook, Effective 4 Nov 2026): Our new Star test account matched the updated handbook effective 4 Nov 2026 (98% member price, 18:00 room hold, 12:00 check-out)."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 96 (zero-based)",
+      "kind": "paragraph",
+      "text": "Legacy Help Page vs. New Handbook Conflict: The older public help page (viewed 28 Nov) still shows Rose Gold tier, 5 nights to Gold, 20 nights to Platinum, 19:00 hold, and 13:00 check-out for Star—whereas the effective 4 Nov 2026 handbook removes Rose Gold and requires 10 nights to Gold, 40 nights to Platinum, 18:00 hold, and 12:00 check-out."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 97 (zero-based)",
+      "kind": "paragraph",
+      "text": "Pricing & Network Size Discrepancies: A user post cites Gold card at ¥178 vs. ¥219 in the official handbook; WeChat OA profile states '13,000+' hotels vs. 14,026 on the official website."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 98 (zero-based)",
+      "kind": "paragraph",
+      "text": "OTA Channel Dependency: OTAs still contribute ~20–25% of bookings (management comment, Q2 2026), meaning a significant portion of the customer journey occurs outside H World's owned channels."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 99 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.6 Offline Stay Touchpoints"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 100 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Stay Experience | Public & Observed Information (App results list & hotel pages, 29 Nov 2026; Screenshots: S02f, S02g, S03, S07a; Evidence: E13, E14, E25, E28, E31, E33)"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 101 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use public store information and maps to record brands, locations and services; record front desk, check-in, feedback and member recognition if visited. Deliverable: Online-to-offline connection analysis."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 102 (zero-based)",
+      "kind": "paragraph",
+      "text": "Sampled Shenzhen Properties & Services Shown in App"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 103 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Brand",
+          "Location (Shenzhen)",
+          "Services Shown in App"
+        ],
+        [
+          "JI Hotel (全季)",
+          "Hehua metro, Pinghu (outside Futian)",
+          "Free parking, luggage storage, take-away breakfast (S02g)"
+        ],
+        [
+          "HanTing Huaqiangbei (汉庭)",
+          "Shennan Middle Road, Futian",
+          "Front desk, self laundry, luggage, parcels, lobby bar, parking (S03)"
+        ],
+        [
+          "Orange Hotel (桔子)",
+          "Shangli Lang metro, Buji area (outside Futian)",
+          "Free parking, take-away breakfast, free orange juice (S02f)"
+        ]
+      ]
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 104 (zero-based)",
+      "kind": "paragraph",
+      "text": "Offline Service Touchpoints & Online-to-Offline (O2O) Connection"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 105 (zero-based)",
+      "kind": "paragraph",
+      "text": "Arrival: Self-service kiosk (华掌柜): ID scan, room choice, and key card issuance in seconds, with staffed support nearby."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 106 (zero-based)",
+      "kind": "paragraph",
+      "text": "Stay: Delivery robot (华小二), self-service laundry, and luggage lockers reported at HanTing."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 107 (zero-based)",
+      "kind": "paragraph",
+      "text": "Departure: 'Zero-second' express check-out with no deposit; not offered at every brand."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 108 (zero-based)",
+      "kind": "paragraph",
+      "text": "Online-to-Offline Connection & Limitation: Observed: post-stay reviews with hotel replies and a feedback link; in-stay room service ordering, invoicing, and stay extension in the app. Limitation: no on-site hotel visit was conducted, so front-desk service quality and in-person member recognition are not assessed."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 109 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.7 Membership System (华住会 / H Rewards)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 110 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Retention | Observed Official Rules (Official Member Handbook updated 27 Oct 2026, effective 4 Nov 2026; Mini-program S24–S27; Evidence: E34–E37)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 111 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use official rules to record tiers, points, benefits, restrictions and effective conditions. Deliverable: Membership benefit fact table and prototype knowledge-base input."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 112 (zero-based)",
+      "kind": "paragraph",
+      "text": "Membership Benefit Fact Table (Effective 4 Nov 2026 — Nights Count Within One Membership Cycle)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 113 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Benefit Fact",
+          "Star (星)",
+          "Silver (银)",
+          "Gold (金)",
+          "Platinum (铂金)"
+        ],
+        [
+          "How to Join",
+          "Free, permanent",
+          "¥49 / upgrade; 1 year",
+          "¥219 (Silver ¥170) / upgrade; 1 year",
+          "Upgrade only; 1 year"
+        ],
+        [
+          "Next Tier",
+          "3 nights",
+          "10 nights",
+          "40 nights, no-shows ≤3",
+          "Top tier"
+        ],
+        [
+          "To Keep Tier",
+          "Not needed",
+          "3 nights",
+          "5 nights",
+          "30 nights, no-shows ≤3"
+        ],
+        [
+          "Pay (% of Rack Rate)*",
+          "98%",
+          "92%",
+          "88%",
+          "85%"
+        ],
+        [
+          "Room Points*",
+          "1×",
+          "2×",
+          "2.5×",
+          "2.5×"
+        ],
+        [
+          "Free Breakfast",
+          "None",
+          "None",
+          "1",
+          "2"
+        ],
+        [
+          "Hold / Check-Out",
+          "18:00 / 12:00",
+          "19:00 / 13:00",
+          "20:00 / 14:00",
+          "20:00 / 14:00"
+        ],
+        [
+          "Extra Benefits",
+          "–",
+          "–",
+          "30% off points rooms",
+          "40% off points rooms; early check-in, upgrade"
+        ]
+      ]
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 114 (zero-based)",
+      "kind": "paragraph",
+      "text": "Table Note: *Member price applies when booked ahead on mobile. Older help-page rules (including Rose Gold and 20-night Platinum) are superseded by the 4 Nov 2026 handbook."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 115 (zero-based)",
+      "kind": "paragraph",
+      "text": "Restrictions, Effective Conditions & Prototype Knowledge-Base Governance"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 116 (zero-based)",
+      "kind": "paragraph",
+      "text": "Restrictions: Room points require booking through an official channel, staying at an eligible hotel, and staying in person. Benefits may differ across individual hotels. No member discount on hourly rooms."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 117 (zero-based)",
+      "kind": "paragraph",
+      "text": "Effective Conditions: Tier upgrades take effect within 3 working days. Room points credit 3 working days after check-out (30 working days for overseas stays)."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 118 (zero-based)",
+      "kind": "paragraph",
+      "text": "Prototype Knowledge Base Rules: The AI prototype must quote the exact tier, rule, effective date (4 Nov 2026), and official source (Personal Member Handbook), and explicitly ask user consent before using location data (per privacy statement effective 6 Nov 2026)."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 119 (zero-based)",
+      "kind": "paragraph",
+      "text": "Member 2 Handover & Video Deliverables (Per Technical Plan)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 120 (zero-based)",
+      "kind": "paragraph",
+      "text": "Evidence Log Handover (to Member 3): Deliver all original screenshots (S01–S27), source URLs, collection dates, and the updated membership benefit fact table for the shared evidence repository (E01–E42)."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 121 (zero-based)",
+      "kind": "paragraph",
+      "text": "Prototype KB Handover (to Members 5 & 6): Provide verified hotel/brand positioning tables and the 4 Nov 2026 Personal Member Handbook rules (superseding legacy help pages) for RAG knowledge-base indexing."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 122 (zero-based)",
+      "kind": "paragraph",
+      "text": "2-Minute Post-Class Video Lead: Own script compression, video editing, and final submission version control (integrating the shortened core prototype recording and version number supplied by Members 5–7)."
+    }
+  ],
+  "legacy_blocks": [
+    {
+      "section": "2.1",
+      "locator": "body block 54 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.1 Company Background and Positioning"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 55 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Awareness | Public Information (Evidence: E01–E03, E16, E17)"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 56 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use official company pages, brand pages and public reports to identify brand levels, hotel service categories and travel situations. Deliverable: Company, brand and customer-context map."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 57 (zero-based)",
+      "kind": "paragraph",
+      "text": "Company & Scale Overview"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 58 (zero-based)",
+      "kind": "paragraph",
+      "text": "Corporate Profile: Founded in China in 2005; a multi-brand, mostly asset-light hospitality group operating 14,026 hotels and 1,381,324 rooms across 21 countries (as of 30 Sep 2026), with 94% of rooms manachised or franchised."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 59 (zero-based)",
+      "kind": "paragraph",
+      "text": "Hotel Service Categories: Accommodation, online reservation, membership & loyalty services (H Rewards / 华住会), and in-hotel digital services (self check-in kiosks, delivery robots)."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 60 (zero-based)",
+      "kind": "paragraph",
+      "text": "Loyalty Scale: 300M+ members (华住会 app listing, as of 31 Mar 2026); 71M room nights booked by members in Q3 2026 (+6.3% YoY)."
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 61 (zero-based)",
+      "kind": "paragraph",
+      "text": "Brand Portfolio & Customer-Context Map"
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 62 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Segment",
+          "Hotels (Share)",
+          "Main Brands (Hotels)",
+          "Likely Travel Situation (Team Interpretation)"
+        ],
+        [
+          "Economy (国民)",
+          "6,448 (46%)",
+          "HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179)",
+          "Price-sensitive business and transit stays"
+        ],
+        [
+          "Midscale (中档)",
+          "5,989 (43%)",
+          "JI (4,003), Orange (1,178), Starway (723)",
+          "Regular business and city leisure trips"
+        ],
+        [
+          "Upper Midscale (精选)",
+          "1,402 (10%)",
+          "Crystal Orange, Mercure, Madison, IntercityHotel, Manxin",
+          "Comfort-seeking business and leisure guests"
+        ],
+        [
+          "Upscale & Luxury (高档, 奢华)",
+          "184 (1%)",
+          "Blossom House, Steigenberger, Joya, Song Hotels",
+          "Destination, resort and high-end stays"
+        ],
+        [
+          "Apartments (旅居)",
+          "Not split out (3 other hotels omitted)",
+          "CJIA, Suisse Place, Citadines",
+          "Longer-term stays"
+        ]
+      ]
+    },
+    {
+      "section": "2.1",
+      "locator": "body block 63 (zero-based)",
+      "kind": "paragraph",
+      "text": "CRM Implication: Economy and midscale properties account for 89% of all hotels, making brand differentiation and selection among similar-tier properties a frequent customer decision task."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 64 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.2 Website and Booking Touchpoints"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 65 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Consideration & Booking | Observed Information (Screenshots: S01–S06, S10; Evidence: E18, E19, E26–E29)"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 66 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use one consistent simulated search condition to record search, filtering, hotel details, member prompts and booking entry points with screenshots and dates. Deliverable: Booking path and issue list."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 67 (zero-based)",
+      "kind": "paragraph",
+      "text": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Observed on 29 Nov 2026."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 68 (zero-based)",
+      "kind": "paragraph",
+      "text": "Observed Booking Path (WeChat Mini-Program & Official Website)"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 69 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Booking Step",
+          "Observed Behavior & Touchpoint Details (29 Nov 2026)"
+        ],
+        [
+          "1. Search",
+          "City, district, dates, and brand/price filter available; no guest-number input field on the initial search screen (S01)."
+        ],
+        [
+          "2. Filter",
+          "Price slider and bands; brands grouped by tier, but brand positioning differences are not explained; location keyword tags provided (S02)."
+        ],
+        [
+          "3. Hotel Details",
+          "HanTing Huaqiangbei: photos, 9,663 reviews, no breakfast included, free cancellation until 18:00 (S03)."
+        ],
+        [
+          "4. Member Prompts",
+          "Star member price ¥361.62 vs. ¥369 rack rate (2% discount, -¥7.38); prompts to purchase Silver (¥49) or Gold (from ¥99) (S04, S04S05a)."
+        ],
+        [
+          "5. Booking Entry",
+          "Requires name, phone number, and arrival time; no coupon or points usable on this test order; 4 taps after search criteria (S04S05)."
+        ]
+      ]
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 70 (zero-based)",
+      "kind": "paragraph",
+      "text": "Identified Booking Touchpoint Issues"
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 71 (zero-based)",
+      "kind": "paragraph",
+      "text": "I1 (Login Wall): Phone number login and consent to terms are mandatory before accessing full booking/member flows (S10)."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 72 (zero-based)",
+      "kind": "paragraph",
+      "text": "I2 (Budget Mismatch): Cheapest observed rate for the test hotel (¥361.62) exceeds the simulated ¥350 budget ceiling."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 73 (zero-based)",
+      "kind": "paragraph",
+      "text": "I3 (Missing Policy Detail): Hotel detail page omits the exact check-out time, redirecting users to 'see member handbook'."
+    },
+    {
+      "section": "2.2",
+      "locator": "body block 74 (zero-based)",
+      "kind": "paragraph",
+      "text": "I4 (Web Funnel Friction): Official website (hworld.com) 'Book hotel' (预订酒店) tab displays an app download QR code instead of a direct web search form (S06)."
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 75 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.3 Official Account and Mini-Program"
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 76 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Consideration to Retention | Observed and Public Information (Screenshots: S01–S05, S07–S13; Evidence: E20–E24)"
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 77 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Review brand information, booking, points, coupons, member centre and online consultation; record discoverability and step counts. Deliverable: Feature checklist and screenshots."
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 78 (zero-based)",
+      "kind": "paragraph",
+      "text": "WeChat Official Account & Mini-Program Feature Checklist (Observed 29 Nov 2026)"
+    },
+    {
+      "section": "2.3",
+      "locator": "body block 79 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Function",
+          "Observed Content & Behavior",
+          "Mini-Program"
+        ],
+        [
+          "Brand Information",
+          "OA profile states 30+ brands and '13,000+' hotels; brand tiers are buried inside membership terms.",
+          "Found inside terms page"
+        ],
+        [
+          "Booking",
+          "Phone login, search, filters, member rates, and order page (S01–S05).",
+          "Found (4 taps after criteria)"
+        ],
+        [
+          "Points",
+          "Points balance, daily check-in, engagement tasks, and redemption for coupons/goods.",
+          "Found (4 taps after criteria)"
+        ],
+        [
+          "Coupons",
+          "Monthly coupons released on the 1st; timed, limited-quantity grabs with several already sold out.",
+          "Found (4 taps after criteria)"
+        ],
+        [
+          "Member Centre",
+          "Tier benefits overview, qualifying nights needed for next tier, and prompt to complete ID verification.",
+          "Found (2 taps after criteria)"
+        ],
+        [
+          "Online Consultation",
+          "AI assistant 华小二: asking about Gold free breakfast returned generic suggested topic links rather than a direct answer (S13).",
+          "Found (3 taps after criteria)"
+        ]
+      ]
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 80 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.4 Social Media and Creator Touchpoints"
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 81 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Awareness | Public Information (Collected 28 Nov 2026; Screenshots: S14–S16; Evidence: E07–E09)"
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 82 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Select public Xiaohongshu, Douyin or Weibo cases; record account type, topic, interaction and conversion entry. Deliverable: Representative cases and awareness-stage analysis."
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 83 (zero-based)",
+      "kind": "paragraph",
+      "text": "Representative Social Media & Creator Cases"
+    },
+    {
+      "section": "2.4",
+      "locator": "body block 84 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Case",
+          "Account Type",
+          "Topic",
+          "Interaction (Reported)",
+          "Conversion Entry"
+        ],
+        [
+          "Douyin × Blossom House (花间堂) Spring Campaign (21 Mar–6 May 2026)",
+          "Platform campaign with travel creator @孙大野 & guest promoter",
+          "Hotel as a destination; local cultural experiences",
+          "29 hotels: sales +478% vs. prior period; creator video >¥4.9M sales; new-hotel videos 14M+ views (media-reported, unaudited)",
+          "Direct in-video purchase on Douyin"
+        ],
+        [
+          "Douyin Staff Livestreams (2025)",
+          "Hotel employees and official brand accounts",
+          "Summer vouchers and prepaid room nights",
+          "[To record likes, comments, shares]",
+          "Voucher purchase automatically enrols buyer as member"
+        ],
+        [
+          "Xiaohongshu Post on Rooms from ¥149 (618 Promo, 2026)",
+          "[Account type to confirm]",
+          "Money-saving hotel booking tips",
+          "[To record likes, saves, comments]",
+          "华住会 (H Rewards) offer named in post"
+        ]
+      ]
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 85 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.5 Online Touchpoint Map"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 86 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: All Five Journey Stages | Cross-Channel Consistency Check (Evidence: E04, E05, E10, E11, E16, E20, E22, E28–E30)"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 87 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Connect content browsing, hotel search, benefit understanding, booking and after-sales service; check information consistency across channels. Deliverable: Online customer touchpoint map."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 88 (zero-based)",
+      "kind": "paragraph",
+      "text": "Five-Stage Online Customer Touchpoint Map"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 89 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Dimension",
+          "1. Browse Content",
+          "2. Search Hotels",
+          "3. Understand Benefits",
+          "4. Book",
+          "5. After-Sales"
+        ],
+        [
+          "Journey Stage",
+          "Awareness",
+          "Consideration",
+          "Consideration",
+          "Booking",
+          "Stay Experience & Retention"
+        ],
+        [
+          "Channels",
+          "Douyin, Xiaohongshu, Weibo, WeChat OA",
+          "App, mini-program, website, OTAs",
+          "Help pages, member centre, user posts",
+          "App, mini-program, website, Douyin, OTAs",
+          "AI in-stay service, chat, hotline, reviews"
+        ],
+        [
+          "Customer Need",
+          "Inspiration and trust",
+          "Find a suitable hotel quickly",
+          "Know what rules apply to me",
+          "Right price in minimal steps",
+          "Fast answers and issue resolution"
+        ],
+        [
+          "Possible Friction",
+          "Offer terms scattered across posts",
+          "Many brands; differences unexplained",
+          "Rules conflict; chatbot lists topics",
+          "Login wall; OTA orders may miss credit",
+          "AI-to-human handover unclear"
+        ],
+        [
+          "Evidence Status",
+          "Observed: WeChat",
+          "Observed: filters",
+          "Observed conflict",
+          "Observed: order page",
+          "Observed: AI chat"
+        ]
+      ]
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 90 (zero-based)",
+      "kind": "paragraph",
+      "text": "Cross-Channel Information Consistency Audit"
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 91 (zero-based)",
+      "kind": "paragraph",
+      "text": "Room Hold Time: Help page states 19:00 for Star members, whereas the mini-program order page showed 18:00 for our new Star account."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 92 (zero-based)",
+      "kind": "paragraph",
+      "text": "Check-Out Time: Help page states 13:00 for Star members; our mini-program order page showed 12:00 (prior to ID completion); hotel FAQ lists 12:00 for Ctrip/Meituan OTA bookings."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 93 (zero-based)",
+      "kind": "paragraph",
+      "text": "Platinum & Gold Rules: Platinum qualification shows 20 nights on one official page vs. 40 nights in search excerpts/user posts. Gold card price shows ¥219 on our order page vs. ¥178 in a social post."
+    },
+    {
+      "section": "2.5",
+      "locator": "body block 94 (zero-based)",
+      "kind": "paragraph",
+      "text": "Network Size & OTA Share: WeChat OA profile claims '13,000+' hotels vs. 14,026 on the official website. OTAs still generate ~20–25% of bookings (Q2 2026 management comment), leaving a major portion of the journey outside direct channels."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 95 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.6 Offline Stay Touchpoints"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 96 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Stay Experience | Public & Observed Information (28–29 Nov 2026; Screenshots: S03, S07a, S17, S19; Evidence: E04, E12–E14, E25, E28, E31)"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 97 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use public store information and maps to record brands, locations and services; record front desk, check-in, feedback and member recognition if visited. Deliverable: Online-to-offline connection analysis."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 98 (zero-based)",
+      "kind": "paragraph",
+      "text": "Sampled Shenzhen Properties & Store Services"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 99 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Brand",
+          "Location (Shenzhen)",
+          "Services Listed on Store Page",
+          "In-Person Observation (If Visited)"
+        ],
+        [
+          "JI Hotel (全季)",
+          "Fuhua Road, Futian",
+          "[To record from Google Maps / store page: S17]",
+          "[Front desk, check-in, feedback, member recognition]"
+        ],
+        [
+          "HanTing Huaqiangbei (汉庭)",
+          "Shennan Middle Road, Futian",
+          "Front desk, self-service laundry, luggage storage, parcels, lobby bar, parking (S03)",
+          "[Front desk, check-in, feedback, member recognition]"
+        ],
+        [
+          "Orange Hotel (桔子)",
+          "Dongbin Road, Nanshan",
+          "[To record from Google Maps / store page: S19]",
+          "[Front desk, check-in, feedback, member recognition]"
+        ]
+      ]
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 100 (zero-based)",
+      "kind": "paragraph",
+      "text": "Offline Service Touchpoints & O2O Integration"
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 101 (zero-based)",
+      "kind": "paragraph",
+      "text": "Arrival & Stay: Self-service kiosk (华掌柜) enables ID scan, room selection, and key card issuance in seconds with nearby staff support. In-stay hardware includes delivery robots (华小二), self-service laundry, and luggage lockers (HanTing)."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 102 (zero-based)",
+      "kind": "paragraph",
+      "text": "Departure: 'Zero-second' express check-out with no deposit required (availability varies by brand)."
+    },
+    {
+      "section": "2.6",
+      "locator": "body block 103 (zero-based)",
+      "kind": "paragraph",
+      "text": "Online-to-Offline (O2O) Connection: Observed digital bridges include post-stay reviews with hotel replies and feedback links, plus in-app room service ordering, e-invoicing, and stay extension. Verification gap: whether tier status and guest preferences are proactively recognized on site."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 104 (zero-based)",
+      "kind": "paragraph",
+      "text": "2.7 Membership System (华住会 / H Rewards)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 105 (zero-based)",
+      "kind": "paragraph",
+      "text": "Journey Stage & Evidence Type: Retention | Public & Observed Information (28–29 Nov 2026; Screenshot: S10a; Evidence: E04, E21, E22, E29, E30)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 106 (zero-based)",
+      "kind": "paragraph",
+      "text": "Task & Deliverable (Team Plan): Use official rules to record tiers, points, benefits, restrictions and effective conditions. Deliverable: Membership benefit fact table and prototype knowledge-base input."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 107 (zero-based)",
+      "kind": "paragraph",
+      "text": "Membership Benefit Fact Table"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 108 (zero-based)",
+      "kind": "table",
+      "rows": [
+        [
+          "Tier",
+          "Qualification Path",
+          "Room Points",
+          "Breakfast",
+          "Hold / Late Check-Out"
+        ],
+        [
+          "Star (星会员)",
+          "Free registration",
+          "1×",
+          "None listed",
+          "19:00† / 13:00†"
+        ],
+        [
+          "Silver (银会员)",
+          "3 qualifying nights, or ¥49 purchase",
+          "1.5×",
+          "None listed",
+          "19:00 / 13:00"
+        ],
+        [
+          "Rose Gold (铂金体验/玫瑰金)",
+          "Path not listed on viewed help page",
+          "1.5×",
+          "None listed",
+          "19:00 / 13:00"
+        ],
+        [
+          "Gold (金会员)",
+          "5 nights in 1 year as Silver; or ¥219 (Silver upgrade: ¥170); ¥99 quarterly card in app",
+          "2×",
+          "1 free breakfast",
+          "20:00 / 14:00"
+        ],
+        [
+          "Platinum (铂金会员)",
+          "20 nights in 1 year as Gold (no-shows ≤3); or 15 nights within 90 days of joining",
+          "2×",
+          "Up to 2 breakfasts",
+          "20:00 / 14:00"
+        ]
+      ]
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 109 (zero-based)",
+      "kind": "paragraph",
+      "text": "Restrictions, Effective Conditions & Prototype Knowledge-Base Rules"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 110 (zero-based)",
+      "kind": "paragraph",
+      "text": "Benefit Restrictions: Breakfast and qualifying night credits require booking via official channels and staying in person. No free breakfast at Hi Inn. Specific perks vary across individual hotels even within the same tier."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 111 (zero-based)",
+      "kind": "paragraph",
+      "text": "Effective Conditions: 1-year membership validity cycle (resets upon tier change); 1 luxury hotel night = 1.5 qualifying nights; purchased tiers are generally non-refundable; points post within 3 working days."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 112 (zero-based)",
+      "kind": "paragraph",
+      "text": "New Account In-App View (S10a): 2% off rack rate, 1× points, room hold until 18:00†, check-out at 12:00† (order page prior to ID verification), free cancellation until 18:00, and 2 birthday vouchers."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 113 (zero-based)",
+      "kind": "paragraph",
+      "text": "Prototype KB Recommendation: † Indicates conflict between mini-program order screen (18:00 / 12:00) and public help page (19:00 / 13:00). Because neither source displays an effective date, the AI prototype must cite the rule source and collection date and prompt users to verify live terms in 华住会."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 114 (zero-based)",
+      "kind": "paragraph",
+      "text": "Member 2 Handover & Video Deliverables (Per Technical Plan)"
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 115 (zero-based)",
+      "kind": "paragraph",
+      "text": "Evidence Log Handover (to Member 3): Deliver all original screenshots (S01–S19), source URLs, collection dates, and the structured membership benefit fact table for the shared evidence repository (E01–E31)."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 116 (zero-based)",
+      "kind": "paragraph",
+      "text": "Prototype KB Handover (to Members 5 & 6): Provide verified hotel/brand positioning tables and membership rule documents with explicit restriction tags and conflict disclaimers for RAG knowledge-base indexing."
+    },
+    {
+      "section": "2.7",
+      "locator": "body block 117 (zero-based)",
+      "kind": "paragraph",
+      "text": "2-Minute Post-Class Video Lead: Own script compression, video editing, and final submission version control (integrating the shortened core prototype recording and version number supplied by Members 5–7)."
+    }
+  ]
+}

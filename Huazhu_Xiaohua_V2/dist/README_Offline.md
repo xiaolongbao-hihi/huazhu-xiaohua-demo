@@ -1,0 +1,1 @@
+冻结三功能演示请运行根目录Open_Xiaohua_Local_Demo.command。此冻结包不附旧单文件HTML，避免误认为直接打开HTML等同服务版。若维护者重建HTML，离线版仍不支持后端升级计算或真实模型。

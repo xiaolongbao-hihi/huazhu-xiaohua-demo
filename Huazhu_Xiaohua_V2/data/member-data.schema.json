@@ -1,0 +1,515 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "小华课堂模拟会员数据 v1",
+  "type": "object",
+  "required": [
+    "meta"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "snapshot_at",
+        "timezone",
+        "data_mode",
+        "description"
+      ],
+      "properties": {
+        "version": {
+          "const": "member-demo-1.1.0"
+        },
+        "snapshot_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "const": "Asia/Shanghai"
+        },
+        "data_mode": {
+          "const": "simulated"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "members": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/member"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "required": [
+        "members"
+      ]
+    },
+    {
+      "required": [
+        "events"
+      ]
+    }
+  ],
+  "$defs": {
+    "consentStatus": {
+      "enum": [
+        "granted",
+        "denied",
+        "withdrawn",
+        "unknown"
+      ]
+    },
+    "preferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cities",
+        "brands",
+        "travel_purpose",
+        "budget_range"
+      ],
+      "properties": {
+        "cities": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "brands": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "travel_purpose": {
+          "enum": [
+            "business",
+            "leisure",
+            "other",
+            null
+          ]
+        },
+        "budget_range": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "min",
+                "max",
+                "currency",
+                "unit"
+              ],
+              "properties": {
+                "min": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "max": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "currency": {
+                  "const": "CNY"
+                },
+                "unit": {
+                  "const": "per_room_night"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "member_id",
+        "display_name",
+        "scenario",
+        "membership_tier",
+        "points_balance",
+        "registered_on",
+        "snapshot_at",
+        "timezone",
+        "consent",
+        "declared_preferences",
+        "is_simulated",
+        "source",
+        "version"
+      ],
+      "properties": {
+        "member_id": {
+          "type": "string",
+          "pattern": "^SIM-M[0-9]{3}$"
+        },
+        "display_name": {
+          "type": "string",
+          "pattern": "^模拟会员[0-9]+$"
+        },
+        "scenario": {
+          "type": "string"
+        },
+        "membership_tier": {
+          "enum": [
+            "星会员",
+            "银会员",
+            "金会员",
+            "铂金会员",
+            null
+          ]
+        },
+        "points_balance": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "registered_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "snapshot_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "const": "Asia/Shanghai"
+        },
+        "consent": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "personalization",
+            "marketing"
+          ],
+          "properties": {
+            "personalization": {
+              "$ref": "#/$defs/consentStatus"
+            },
+            "marketing": {
+              "$ref": "#/$defs/consentStatus"
+            }
+          }
+        },
+        "declared_preferences": {
+          "$ref": "#/$defs/preferences"
+        },
+        "is_simulated": {
+          "const": true
+        },
+        "source": {
+          "const": "classroom_fixture"
+        },
+        "version": {
+          "const": "member-demo-1.1.0"
+        }
+      }
+    },
+    "stay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order_id",
+        "city",
+        "brand",
+        "property_id",
+        "check_in",
+        "check_out",
+        "nights",
+        "travel_purpose",
+        "booking_channel",
+        "amount_paid_cny",
+        "price_mode"
+      ],
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "pattern": "^SIM-"
+        },
+        "city": {
+          "type": "string"
+        },
+        "brand": {
+          "type": "string"
+        },
+        "property_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "check_in": {
+          "type": "string",
+          "format": "date"
+        },
+        "check_out": {
+          "type": "string",
+          "format": "date"
+        },
+        "nights": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "travel_purpose": {
+          "enum": [
+            "business",
+            "leisure",
+            "other"
+          ]
+        },
+        "booking_channel": {
+          "const": "simulated_app"
+        },
+        "amount_paid_cny": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "price_mode": {
+          "const": "simulated"
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_id",
+        "member_id",
+        "event_type",
+        "occurred_at",
+        "details",
+        "is_simulated",
+        "source",
+        "version"
+      ],
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "pattern": "^EV-[0-9]{4}$"
+        },
+        "member_id": {
+          "type": "string",
+          "pattern": "^SIM-M[0-9]{3}$"
+        },
+        "event_type": {
+          "enum": [
+            "member_registered",
+            "consent_changed",
+            "preference_declared",
+            "stay_booked",
+            "stay_completed",
+            "booking_cancelled",
+            "service_issue_opened",
+            "service_issue_resolved"
+          ]
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "details": {
+          "type": "object"
+        },
+        "is_simulated": {
+          "const": true
+        },
+        "source": {
+          "const": "classroom_fixture"
+        },
+        "version": {
+          "const": "member-demo-1.1.0"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "enum": [
+                  "stay_booked",
+                  "stay_completed"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/stay"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "const": "member_registered"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "maxProperties": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "const": "consent_changed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "purpose",
+                  "status"
+                ],
+                "properties": {
+                  "purpose": {
+                    "enum": [
+                      "personalization",
+                      "marketing"
+                    ]
+                  },
+                  "status": {
+                    "$ref": "#/$defs/consentStatus"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "const": "preference_declared"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "$ref": "#/$defs/preferences"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "const": "booking_cancelled"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "order_id",
+                  "reason"
+                ],
+                "properties": {
+                  "order_id": {
+                    "type": "string",
+                    "pattern": "^SIM-"
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_type": {
+                "enum": [
+                  "service_issue_opened",
+                  "service_issue_resolved"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "details": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "issue_id",
+                  "category",
+                  "user_statement",
+                  "status"
+                ],
+                "properties": {
+                  "issue_id": {
+                    "type": "string",
+                    "pattern": "^SIM-"
+                  },
+                  "category": {
+                    "enum": [
+                      "benefit_dispute",
+                      "other"
+                    ]
+                  },
+                  "user_statement": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "enum": [
+                      "open",
+                      "resolved"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

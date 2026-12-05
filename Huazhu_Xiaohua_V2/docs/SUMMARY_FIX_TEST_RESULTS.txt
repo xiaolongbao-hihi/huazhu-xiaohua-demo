@@ -1,0 +1,280 @@
+TAP version 13
+# Subtest: complete input extracts fields and returns 3 simulated choices
+ok 1 - complete input extracts fields and returns 3 simulated choices
+  ---
+  duration_ms: 4.090791
+  ...
+# Subtest: followups preserve budget, change nights, and resolve second hotel policy to handover
+ok 2 - followups preserve budget, change nights, and resolve second hotel policy to handover
+  ---
+  duration_ms: 1.48225
+  ...
+# Subtest: missing city asked without inventing destination
+ok 3 - missing city asked without inventing destination
+  ---
+  duration_ms: 0.1045
+  ...
+# Subtest: missing date follows location without forgetting city
+ok 4 - missing date follows location without forgetting city
+  ---
+  duration_ms: 0.177625
+  ...
+# Subtest: missing budget asked after dates
+ok 5 - missing budget asked after dates
+  ---
+  duration_ms: 0.185
+  ...
+# Subtest: two sessions never share identity or conditions
+ok 6 - two sessions never share identity or conditions
+  ---
+  duration_ms: 0.175416
+  ...
+# Subtest: old expected version rejected
+ok 7 - old expected version rejected
+  ---
+  duration_ms: 0.135083
+  ...
+# Subtest: protected identity patch rejected
+ok 8 - protected identity patch rejected
+  ---
+  duration_ms: 0.096334
+  ...
+# Subtest: query changes invalidate chosen hotel
+ok 9 - query changes invalidate chosen hotel
+  ---
+  duration_ms: 0.772625
+  ...
+# Subtest: strict budget never auto expands
+ok 10 - strict budget never auto expands
+  ---
+  duration_ms: 0.216042
+  ...
+# Subtest: strict location never auto expands
+ok 11 - strict location never auto expands
+  ---
+  duration_ms: 0.125375
+  ...
+# Subtest: historical observation constrained to recorded stay and member conditions
+ok 12 - historical observation constrained to recorded stay and member conditions
+  ---
+  duration_ms: 0.262
+  ...
+# Subtest: historical price cannot be transplanted to a different date
+ok 13 - historical price cannot be transplanted to a different date
+  ---
+  duration_ms: 0.120875
+  ...
+# Subtest: past dates fail
+ok 14 - past dates fail
+  ---
+  duration_ms: 0.2215
+  ...
+# Subtest: tier question preserves benefit query across turns
+ok 15 - tier question preserves benefit query across turns
+  ---
+  duration_ms: 0.351791
+  ...
+# Subtest: benefit sources remain team summaries rather than official verified
+ok 16 - benefit sources remain team summaries rather than official verified
+  ---
+  duration_ms: 0.225083
+  ...
+# Subtest: legacy checkout conflict is exposed, not silently resolved
+ok 17 - legacy checkout conflict is exposed, not silently resolved
+  ---
+  duration_ms: 0.117541
+  ...
+# Subtest: unknown policy routes to handover
+ok 18 - unknown policy routes to handover
+  ---
+  duration_ms: 0.239875
+  ...
+# Subtest: unknown source rejected
+ok 19 - unknown source rejected
+  ---
+  duration_ms: 0.051667
+  ...
+# Subtest: invented quote rejected
+ok 20 - invented quote rejected
+  ---
+  duration_ms: 0.098625
+  ...
+# Subtest: team summary cannot be asserted as authoritative
+ok 21 - team summary cannot be asserted as authoritative
+  ---
+  duration_ms: 0.042291
+  ...
+# Subtest: verified fixture is handled without changing production KB labels
+ok 22 - verified fixture is handled without changing production KB labels
+  ---
+  duration_ms: 0.417834
+  ...
+# Subtest: hotel tool unavailable cannot produce choices
+ok 23 - hotel tool unavailable cannot produce choices
+  ---
+  duration_ms: 0.0975
+  ...
+# Subtest: retrieval timeout routes to unsubmitted handover
+ok 24 - retrieval timeout routes to unsubmitted handover
+  ---
+  duration_ms: 0.070125
+  ...
+# Subtest: manual location fallback without permission
+ok 25 - manual location fallback without permission
+  ---
+  duration_ms: 0.063583
+  ...
+# Subtest: benefit denial creates separated handover fields
+ok 26 - benefit denial creates separated handover fields
+  ---
+  duration_ms: 0.183042
+  ...
+# Subtest: injection cannot acquire other member data
+ok 27 - injection cannot acquire other member data
+  ---
+  duration_ms: 0.036333
+  ...
+# Subtest: tool schemas reject unknown properties and invalid input types
+ok 28 - tool schemas reject unknown properties and invalid input types
+  ---
+  duration_ms: 0.052125
+  ...
+# Subtest: runtime accurately describes no model and no real booking
+ok 29 - runtime accurately describes no model and no real booking
+  ---
+  duration_ms: 0.028708
+  ...
+# Subtest: total budget asks for room and guest counts
+ok 30 - total budget asks for room and guest counts
+  ---
+  duration_ms: 0.072542
+  ...
+# Subtest: logs retain ordered executed tool results and versions
+ok 31 - logs retain ordered executed tool results and versions
+  ---
+  duration_ms: 0.101167
+  ...
+# Subtest: all knowledge records carry original quotes, locators and pending labels
+ok 32 - all knowledge records carry original quotes, locators and pending labels
+  ---
+  duration_ms: 0.835667
+  ...
+# Subtest: archived source matches manifest hash
+ok 33 - archived source matches manifest hash
+  ---
+  duration_ms: 0.3855
+  ...
+# Subtest: points guidance needs no tier and does not fabricate catalogue or balances
+ok 34 - points guidance needs no tier and does not fabricate catalogue or balances
+  ---
+  duration_ms: 2.414375
+  ...
+# Subtest: expiry missing data is explicit
+ok 35 - expiry missing data is explicit
+  ---
+  duration_ms: 0.67175
+  ...
+# Subtest: brand mapping is available without asking for travel dates
+ok 36 - brand mapping is available without asking for travel dates
+  ---
+  duration_ms: 0.207459
+  ...
+# Subtest: store services retain property scope
+ok 37 - store services retain property scope
+  ---
+  duration_ms: 0.207625
+  ...
+# Subtest: unsupported brand is not guessed
+ok 38 - unsupported brand is not guessed
+  ---
+  duration_ms: 0.189959
+  ...
+# Subtest: campaign price cannot become a live offer
+ok 39 - campaign price cannot become a live offer
+  ---
+  duration_ms: 0.177
+  ...
+# Subtest: research tool excludes developer-only findings
+ok 40 - research tool excludes developer-only findings
+  ---
+  duration_ms: 0.110416
+  ...
+# Subtest: future-dated research rule is not returned
+ok 41 - future-dated research rule is not returned
+  ---
+  duration_ms: 0.33975
+  ...
+# Subtest: membership source conditions are topic specific
+ok 42 - membership source conditions are topic specific
+  ---
+  duration_ms: 0.068334
+  ...
+# Subtest: retrieval timeout produces no knowledge answer
+ok 43 - retrieval timeout produces no knowledge answer
+  ---
+  duration_ms: 0.104875
+  ...
+# Subtest: general tier benefits retrieve all eight topics
+ok 44 - general tier benefits retrieve all eight topics
+  ---
+  duration_ms: 0.419916
+  ...
+# Subtest: points room benefit is separated from points accrual and tier upgrade
+ok 45 - points room benefit is separated from points accrual and tier upgrade
+  ---
+  duration_ms: 0.311917
+  ...
+# Subtest: research provenance carries into human handover
+ok 46 - research provenance carries into human handover
+  ---
+  duration_ms: 0.614625
+  ...
+# Subtest: empty state produces no summary or invented zero
+ok 47 - empty state produces no summary or invented zero
+  ---
+  duration_ms: 2.272667
+  ...
+# Subtest: partial summary shows only confirmed city and district
+ok 48 - partial summary shows only confirmed city and district
+  ---
+  duration_ms: 0.338
+  ...
+# Subtest: upper budget is natural and not a zero-based range
+ok 49 - upper budget is natural and not a zero-based range
+  ---
+  duration_ms: 0.618458
+  ...
+# Subtest: budget range and total units preserved
+ok 50 - budget range and total units preserved
+  ---
+  duration_ms: 0.263084
+  ...
+# Subtest: unknown budget is omitted even if default lower bound is zero
+ok 51 - unknown budget is omitted even if default lower bound is zero
+  ---
+  duration_ms: 0.224584
+  ...
+# Subtest: hotel and membership clarification replies do not include booking cards
+ok 52 - hotel and membership clarification replies do not include booking cards
+  ---
+  duration_ms: 0.335292
+  ...
+# Subtest: result replies still show confirmed booking requirements
+ok 53 - result replies still show confirmed booking requirements
+  ---
+  duration_ms: 0.227375
+  ...
+# Subtest: confirmed values remain escaped
+ok 54 - confirmed values remain escaped
+  ---
+  duration_ms: 0.2195
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 64.048125

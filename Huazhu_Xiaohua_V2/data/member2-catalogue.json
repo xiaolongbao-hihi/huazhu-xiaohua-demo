@@ -1,0 +1,1070 @@
+{
+  "meta": {
+    "version": "member2-catalogue-1.0.0",
+    "built_on": "2026-12-03",
+    "data_mode": "historical_observation",
+    "description": "成员2研究摘要结构化；未核验官方原件，不含模拟酒店，不是实时目录"
+  },
+  "sources": [
+    {
+      "doc_id": "M2-V2",
+      "title": "MKT6013 CRM Project 2 Plan-v2.docx",
+      "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+      "sha256": "dee0186e4e0f3e2b1eebe032406d0c9360d50e7e3e736f6617b482cb199b17e6",
+      "source_url": null,
+      "verification_status": "team_summary_pending_original",
+      "original_screenshots_verified": false,
+      "indexed_at": "2026-12-03",
+      "collected_at": null,
+      "document_version": "v2"
+    },
+    {
+      "doc_id": "M2-OLD",
+      "title": "MKT6013 CRM Project 2 Plan member 2.docx",
+      "source_file": "Huazhu_Xiaohua_V2/inputs/MKT6013 CRM Project 2 Plan member 2.docx",
+      "sha256": "c49b88e975b4d54d3b3e35fa64d5df0bbe7b3c8c82f7857ece7c6eba019c196d",
+      "source_url": null,
+      "verification_status": "team_summary_pending_original",
+      "original_screenshots_verified": false,
+      "indexed_at": "2026-12-03",
+      "collected_at": null,
+      "document_version": "legacy"
+    }
+  ],
+  "brands": [
+    {
+      "brand_id": "m2-brand-hanting",
+      "brand_name": "HanTing",
+      "brand_name_zh": "汉庭",
+      "segment": "Economy (国民)",
+      "positioning": "Price-sensitive business and transit stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 2",
+          "source_quote": "Economy (国民) | 6,448 (46%) | HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179) | Price-sensitive business and transit stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-hi-inn",
+      "brand_name": "Hi Inn",
+      "brand_name_zh": null,
+      "segment": "Economy (国民)",
+      "positioning": "Price-sensitive business and transit stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 2",
+          "source_quote": "Economy (国民) | 6,448 (46%) | HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179) | Price-sensitive business and transit stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-ni-hao",
+      "brand_name": "Ni Hao",
+      "brand_name_zh": null,
+      "segment": "Economy (国民)",
+      "positioning": "Price-sensitive business and transit stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 2",
+          "source_quote": "Economy (国民) | 6,448 (46%) | HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179) | Price-sensitive business and transit stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-ibis",
+      "brand_name": "Ibis",
+      "brand_name_zh": null,
+      "segment": "Economy (国民)",
+      "positioning": "Price-sensitive business and transit stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 2",
+          "source_quote": "Economy (国民) | 6,448 (46%) | HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179) | Price-sensitive business and transit stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-ji",
+      "brand_name": "JI",
+      "brand_name_zh": "全季",
+      "segment": "Midscale (中档)",
+      "positioning": "Regular business and city leisure trips",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 3",
+          "source_quote": "Midscale (中档) | 5,989 (43%) | JI (4,003), Orange (1,178), Starway (723) | Regular business and city leisure trips",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-orange",
+      "brand_name": "Orange",
+      "brand_name_zh": "桔子",
+      "segment": "Midscale (中档)",
+      "positioning": "Regular business and city leisure trips",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 3",
+          "source_quote": "Midscale (中档) | 5,989 (43%) | JI (4,003), Orange (1,178), Starway (723) | Regular business and city leisure trips",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-starway",
+      "brand_name": "Starway",
+      "brand_name_zh": null,
+      "segment": "Midscale (中档)",
+      "positioning": "Regular business and city leisure trips",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 3",
+          "source_quote": "Midscale (中档) | 5,989 (43%) | JI (4,003), Orange (1,178), Starway (723) | Regular business and city leisure trips",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-crystal-orange",
+      "brand_name": "Crystal Orange",
+      "brand_name_zh": null,
+      "segment": "Upper Midscale (精选)",
+      "positioning": "Comfort-seeking business and leisure guests",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 4",
+          "source_quote": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-mercure",
+      "brand_name": "Mercure",
+      "brand_name_zh": null,
+      "segment": "Upper Midscale (精选)",
+      "positioning": "Comfort-seeking business and leisure guests",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 4",
+          "source_quote": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-madison",
+      "brand_name": "Madison",
+      "brand_name_zh": null,
+      "segment": "Upper Midscale (精选)",
+      "positioning": "Comfort-seeking business and leisure guests",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 4",
+          "source_quote": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-intercityhotel",
+      "brand_name": "IntercityHotel",
+      "brand_name_zh": null,
+      "segment": "Upper Midscale (精选)",
+      "positioning": "Comfort-seeking business and leisure guests",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 4",
+          "source_quote": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-manxin",
+      "brand_name": "Manxin",
+      "brand_name_zh": null,
+      "segment": "Upper Midscale (精选)",
+      "positioning": "Comfort-seeking business and leisure guests",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 4",
+          "source_quote": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-blossom-house",
+      "brand_name": "Blossom House",
+      "brand_name_zh": null,
+      "segment": "Upscale, Luxury (高档, 奢华)",
+      "positioning": "Destination, resort and high-end stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 5",
+          "source_quote": "Upscale, Luxury (高档, 奢华) | 184 (1%) | Blossom House, Steigenberger, Joya, Song Hotels | Destination, resort and high-end stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-steigenberger",
+      "brand_name": "Steigenberger",
+      "brand_name_zh": null,
+      "segment": "Upscale, Luxury (高档, 奢华)",
+      "positioning": "Destination, resort and high-end stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 5",
+          "source_quote": "Upscale, Luxury (高档, 奢华) | 184 (1%) | Blossom House, Steigenberger, Joya, Song Hotels | Destination, resort and high-end stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-joya",
+      "brand_name": "Joya",
+      "brand_name_zh": null,
+      "segment": "Upscale, Luxury (高档, 奢华)",
+      "positioning": "Destination, resort and high-end stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 5",
+          "source_quote": "Upscale, Luxury (高档, 奢华) | 184 (1%) | Blossom House, Steigenberger, Joya, Song Hotels | Destination, resort and high-end stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-song-hotels",
+      "brand_name": "Song Hotels",
+      "brand_name_zh": null,
+      "segment": "Upscale, Luxury (高档, 奢华)",
+      "positioning": "Destination, resort and high-end stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 5",
+          "source_quote": "Upscale, Luxury (高档, 奢华) | 184 (1%) | Blossom House, Steigenberger, Joya, Song Hotels | Destination, resort and high-end stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-cjia",
+      "brand_name": "CJIA",
+      "brand_name_zh": null,
+      "segment": "Apartments (旅居)",
+      "positioning": "Longer stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 6",
+          "source_quote": "Apartments (旅居) | Not split out (3 other hotels omitted) | CJIA, Suisse Place, Citadines | Longer stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-suisse-place",
+      "brand_name": "Suisse Place",
+      "brand_name_zh": null,
+      "segment": "Apartments (旅居)",
+      "positioning": "Longer stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 6",
+          "source_quote": "Apartments (旅居) | Not split out (3 other hotels omitted) | CJIA, Suisse Place, Citadines | Longer stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    },
+    {
+      "brand_id": "m2-brand-citadines",
+      "brand_name": "Citadines",
+      "brand_name_zh": null,
+      "segment": "Apartments (旅居)",
+      "positioning": "Longer stays",
+      "positioning_status": "team_interpretation",
+      "facilities": null,
+      "city": null,
+      "district": null,
+      "collected_at": null,
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.1 / body block 63 (zero-based) / row 6",
+          "source_quote": "Apartments (旅居) | Not split out (3 other hotels omitted) | CJIA, Suisse Place, Citadines | Longer stays",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "verification_status": "team_summary_pending_original"
+    }
+  ],
+  "hotels": [
+    {
+      "city": "深圳",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "source_url": null,
+      "official_property_id": null,
+      "full_property_name": null,
+      "verification_status": "team_summary_pending_original",
+      "current_availability": null,
+      "executable_cancellation_policy": null,
+      "hotel_id": "hist-huaqiangbei",
+      "brand_id": "m2-brand-hanting",
+      "display_name": "HanTing Huaqiangbei（汉庭华强北样本）",
+      "district": "福田",
+      "location_description": "Shennan Middle Road, Futian",
+      "location_complete": false,
+      "facilities": [
+        "前台",
+        "自助洗衣",
+        "行李寄存",
+        "快递服务",
+        "大堂吧",
+        "停车"
+      ],
+      "facility_limitations": "资料列出服务；费用、开放时间和当前可用性未知。",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.6 / body block 103 (zero-based) / row 3",
+          "source_quote": "HanTing Huaqiangbei (汉庭) | Shennan Middle Road, Futian | Front desk, self laundry, luggage, parcels, lobby bar, parking (S03)",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S03"
+      ],
+      "cancellation_observation": {
+        "text": "free cancellation until 18:00",
+        "date": null,
+        "room_type": null,
+        "limitations": "未收录截止日期、房型、价型和完整条款，不可作为当前退改承诺",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 70 (zero-based) / row 5",
+            "source_quote": "4. Hotel Details | HanTing Huaqiangbei: 9,663 reviews, free cancellation until 18:00 (S03).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      }
+    },
+    {
+      "city": "深圳",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "source_url": null,
+      "official_property_id": null,
+      "full_property_name": null,
+      "verification_status": "team_summary_pending_original",
+      "current_availability": null,
+      "executable_cancellation_policy": null,
+      "hotel_id": "hist-huazhong",
+      "brand_id": "m2-brand-hanting",
+      "display_name": "HanTing Huazhong Park（资料名称）",
+      "district": "福田",
+      "location_description": null,
+      "location_complete": false,
+      "facilities": null,
+      "facility_limitations": "未提供此门店设施，不将其他汉庭门店的设施移植过来。",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+          "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02e–g（资料集合，单店对应待补）"
+      ],
+      "cancellation_observation": null
+    },
+    {
+      "city": "深圳",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "source_url": null,
+      "official_property_id": null,
+      "full_property_name": null,
+      "verification_status": "team_summary_pending_original",
+      "current_availability": null,
+      "executable_cancellation_policy": null,
+      "hotel_id": "m2-sample-ji-hehua",
+      "brand_id": "m2-brand-ji",
+      "display_name": "全季／平湖禾花地铁附近样本（完整店名未知）",
+      "district": null,
+      "location_description": "Hehua metro, Pinghu (outside Futian)",
+      "location_complete": false,
+      "facilities": [
+        "免费停车",
+        "行李寄存",
+        "打包早餐"
+      ],
+      "facility_limitations": "打包早餐不等于会员免费早餐；地铁距离未知。",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.6 / body block 103 (zero-based) / row 2",
+          "source_quote": "JI Hotel (全季) | Hehua metro, Pinghu (outside Futian) | Free parking, luggage storage, take-away breakfast (S02g)",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02g"
+      ],
+      "cancellation_observation": null
+    },
+    {
+      "city": "深圳",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "source_url": null,
+      "official_property_id": null,
+      "full_property_name": null,
+      "verification_status": "team_summary_pending_original",
+      "current_availability": null,
+      "executable_cancellation_policy": null,
+      "hotel_id": "m2-sample-orange-shanglilang",
+      "brand_id": "m2-brand-orange",
+      "display_name": "桔子／布吉上李朗地铁附近样本（完整店名未知）",
+      "district": null,
+      "location_description": "Shangli Lang metro, Buji area (outside Futian)",
+      "location_complete": false,
+      "facilities": [
+        "免费停车",
+        "打包早餐",
+        "免费橙汁"
+      ],
+      "facility_limitations": "打包早餐不等于会员免费早餐；未推断行政区或地铁距离。",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.6 / body block 103 (zero-based) / row 4",
+          "source_quote": "Orange Hotel (桔子) | Shangli Lang metro, Buji area (outside Futian) | Free parking, take-away breakfast, free orange juice (S02f)",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02f"
+      ],
+      "cancellation_observation": null
+    }
+  ],
+  "price_observations": [
+    {
+      "price_id": "M2-PRICE-001",
+      "hotel_id": "hist-huaqiangbei",
+      "amount": 362,
+      "currency": "CNY",
+      "price_unit": null,
+      "price_type": "星会员价（结果页显示）",
+      "observed_at": "2026-11-29",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "query_conditions": {
+        "city": "深圳",
+        "district": "福田",
+        "check_in": "2026-12-11",
+        "check_out": "2026-12-12",
+        "nights": 1,
+        "adults": 1,
+        "rooms": null,
+        "budget_min": null,
+        "budget_max": 350,
+        "budget_unit": null,
+        "membership_tier": "星会员",
+        "channel": "WeChat Mini-Program",
+        "room_type": null,
+        "scenario_kind": "team_simulated_search_observed_in_app",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 68 (zero-based)",
+            "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+          "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02e–g"
+      ],
+      "verification_status": "team_summary_pending_original",
+      "effective_from": null,
+      "effective_to": null,
+      "limitations": "一晚搜索场景中的历史展示价；资料未明确计价单位、房型、税费及完整价型条款，不可作为实时可订报价。"
+    },
+    {
+      "price_id": "M2-PRICE-002",
+      "hotel_id": "hist-huaqiangbei",
+      "amount": 369,
+      "currency": "CNY",
+      "price_unit": null,
+      "price_type": "门市价（结果页对照）",
+      "observed_at": "2026-11-29",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "query_conditions": {
+        "city": "深圳",
+        "district": "福田",
+        "check_in": "2026-12-11",
+        "check_out": "2026-12-12",
+        "nights": 1,
+        "adults": 1,
+        "rooms": null,
+        "budget_min": null,
+        "budget_max": 350,
+        "budget_unit": null,
+        "membership_tier": "星会员",
+        "channel": "WeChat Mini-Program",
+        "room_type": null,
+        "scenario_kind": "team_simulated_search_observed_in_app",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 68 (zero-based)",
+            "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+          "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02e–g"
+      ],
+      "verification_status": "team_summary_pending_original",
+      "effective_from": null,
+      "effective_to": null,
+      "limitations": "一晚搜索场景中的历史展示价；资料未明确计价单位、房型、税费及完整价型条款，不可作为实时可订报价。"
+    },
+    {
+      "price_id": "M2-PRICE-003",
+      "hotel_id": "hist-huaqiangbei",
+      "amount": 361.62,
+      "currency": "CNY",
+      "price_unit": null,
+      "price_type": "星会员价（会员提示）",
+      "observed_at": "2026-11-29",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "query_conditions": {
+        "city": "深圳",
+        "district": "福田",
+        "check_in": "2026-12-11",
+        "check_out": "2026-12-12",
+        "nights": 1,
+        "adults": 1,
+        "rooms": null,
+        "budget_min": null,
+        "budget_max": 350,
+        "budget_unit": null,
+        "membership_tier": "星会员",
+        "channel": "WeChat Mini-Program",
+        "room_type": null,
+        "scenario_kind": "team_simulated_search_observed_in_app",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 68 (zero-based)",
+            "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 6",
+          "source_quote": "5. Member Prompts | Star price ¥361.62 vs. ¥369 rack; paid Silver ¥49, Gold from ¥99 (S04, S04S05a).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S04",
+        "S04S05a"
+      ],
+      "verification_status": "team_summary_pending_original",
+      "effective_from": null,
+      "effective_to": null,
+      "limitations": "一晚搜索场景中的历史展示价；资料未明确计价单位、房型、税费及完整价型条款，不可作为实时可订报价。"
+    },
+    {
+      "price_id": "M2-PRICE-004",
+      "hotel_id": "hist-huazhong",
+      "amount": 308,
+      "currency": "CNY",
+      "price_unit": null,
+      "price_type": "提前购价",
+      "observed_at": "2026-11-29",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "query_conditions": {
+        "city": "深圳",
+        "district": "福田",
+        "check_in": "2026-12-11",
+        "check_out": "2026-12-12",
+        "nights": 1,
+        "adults": 1,
+        "rooms": null,
+        "budget_min": null,
+        "budget_max": 350,
+        "budget_unit": null,
+        "membership_tier": "星会员",
+        "channel": "WeChat Mini-Program",
+        "room_type": null,
+        "scenario_kind": "team_simulated_search_observed_in_app",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 68 (zero-based)",
+            "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+          "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02e–g"
+      ],
+      "verification_status": "team_summary_pending_original",
+      "effective_from": null,
+      "effective_to": null,
+      "limitations": "一晚搜索场景中的历史展示价；资料未明确计价单位、房型、税费及完整价型条款，不可作为实时可订报价。"
+    },
+    {
+      "price_id": "M2-PRICE-005",
+      "hotel_id": "hist-huazhong",
+      "amount": 349,
+      "currency": "CNY",
+      "price_unit": null,
+      "price_type": "门市价（对照）",
+      "observed_at": "2026-11-29",
+      "collected_at": "2026-11-29",
+      "data_mode": "historical_observation",
+      "query_conditions": {
+        "city": "深圳",
+        "district": "福田",
+        "check_in": "2026-12-11",
+        "check_out": "2026-12-12",
+        "nights": 1,
+        "adults": 1,
+        "rooms": null,
+        "budget_min": null,
+        "budget_max": 350,
+        "budget_unit": null,
+        "membership_tier": "星会员",
+        "channel": "WeChat Mini-Program",
+        "room_type": null,
+        "scenario_kind": "team_simulated_search_observed_in_app",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 68 (zero-based)",
+            "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      },
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+          "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "screenshot_ids": [
+        "S02e–g"
+      ],
+      "verification_status": "team_summary_pending_original",
+      "effective_from": null,
+      "effective_to": null,
+      "limitations": "一晚搜索场景中的历史展示价；资料未明确计价单位、房型、税费及完整价型条款，不可作为实时可订报价。"
+    }
+  ],
+  "search_observations": [
+    {
+      "observation_id": "M2-SEARCH-001",
+      "query_conditions": {
+        "city": "深圳",
+        "district": "福田",
+        "check_in": "2026-12-11",
+        "check_out": "2026-12-12",
+        "nights": 1,
+        "adults": 1,
+        "rooms": null,
+        "budget_min": null,
+        "budget_max": 350,
+        "budget_unit": null,
+        "membership_tier": "星会员",
+        "channel": "WeChat Mini-Program",
+        "room_type": null,
+        "scenario_kind": "team_simulated_search_observed_in_app",
+        "source_refs": [
+          {
+            "doc_id": "M2-V2",
+            "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+            "source_locator": "§2.2 / body block 68 (zero-based)",
+            "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+            "source_url": null,
+            "verification_status": "team_summary_pending_original"
+          }
+        ]
+      },
+      "observed_at": "2026-11-29",
+      "result_count_reported": 4,
+      "within_budget_count_reported": 3,
+      "reported_price_range_cny": [
+        297,
+        362
+      ],
+      "identifiable_priced_hotel_ids": [
+        "hist-huaqiangbei",
+        "hist-huazhong"
+      ],
+      "data_mode": "historical_observation",
+      "source_refs": [
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 68 (zero-based)",
+          "source_quote": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        },
+        {
+          "doc_id": "M2-V2",
+          "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+          "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+          "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+          "source_url": null,
+          "verification_status": "team_summary_pending_original"
+        }
+      ],
+      "limitations": "资料只点名两家；297 元未绑定明确门店，不新增匿名候选凑足四家。三家预算内仅为报告值，不代表目录可重建全部结果。"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "M2-LOC-001",
+      "hotel_id": "m2-sample-ji-hehua",
+      "topic": "sample_location",
+      "status": "unresolved_sample_identity",
+      "old_source": {
+        "doc_id": "M2-OLD",
+        "source_file": "Huazhu_Xiaohua_V2/inputs/MKT6013 CRM Project 2 Plan member 2.docx",
+        "source_locator": "§2.6 / body block 99 (zero-based) / row 2",
+        "source_quote": "JI Hotel (全季) | Fuhua Road, Futian | [To record from Google Maps / store page: S17] | [Front desk, check-in, feedback, member recognition]",
+        "source_url": null,
+        "verification_status": "team_summary_pending_original"
+      },
+      "new_source": {
+        "doc_id": "M2-V2",
+        "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+        "source_locator": "§2.6 / body block 103 (zero-based) / row 2",
+        "source_quote": "JI Hotel (全季) | Hehua metro, Pinghu (outside Futian) | Free parking, luggage storage, take-away breakfast (S02g)",
+        "source_url": null,
+        "verification_status": "team_summary_pending_original"
+      },
+      "handling": "当前目录使用 v2 样本描述；旧版仅作版本记录。缺完整店名，无法确认是同店纠错还是换了样本，不认定替代关系已核验。"
+    },
+    {
+      "conflict_id": "M2-LOC-002",
+      "hotel_id": "m2-sample-orange-shanglilang",
+      "topic": "sample_location",
+      "status": "unresolved_sample_identity",
+      "old_source": {
+        "doc_id": "M2-OLD",
+        "source_file": "Huazhu_Xiaohua_V2/inputs/MKT6013 CRM Project 2 Plan member 2.docx",
+        "source_locator": "§2.6 / body block 99 (zero-based) / row 4",
+        "source_quote": "Orange Hotel (桔子) | Dongbin Road, Nanshan | [To record from Google Maps / store page: S19] | [Front desk, check-in, feedback, member recognition]",
+        "source_url": null,
+        "verification_status": "team_summary_pending_original"
+      },
+      "new_source": {
+        "doc_id": "M2-V2",
+        "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+        "source_locator": "§2.6 / body block 103 (zero-based) / row 4",
+        "source_quote": "Orange Hotel (桔子) | Shangli Lang metro, Buji area (outside Futian) | Free parking, take-away breakfast, free orange juice (S02f)",
+        "source_url": null,
+        "verification_status": "team_summary_pending_original"
+      },
+      "handling": "当前目录使用 v2 样本描述；旧版仅作版本记录。缺完整店名，无法确认是同店纠错还是换了样本，不认定替代关系已核验。"
+    },
+    {
+      "conflict_id": "M2-PRICE-ROUNDING",
+      "hotel_id": "hist-huaqiangbei",
+      "topic": "display_price_precision",
+      "status": "relationship_unverified",
+      "old_source": {
+        "doc_id": "M2-V2",
+        "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+        "source_locator": "§2.2 / body block 70 (zero-based) / row 4",
+        "source_quote": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g).",
+        "source_url": null,
+        "verification_status": "team_summary_pending_original"
+      },
+      "new_source": {
+        "doc_id": "M2-V2",
+        "source_file": "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+        "source_locator": "§2.2 / body block 70 (zero-based) / row 6",
+        "source_quote": "5. Member Prompts | Star price ¥361.62 vs. ¥369 rack; paid Silver ¥49, Gold from ¥99 (S04, S04S05a).",
+        "source_url": null,
+        "verification_status": "team_summary_pending_original"
+      },
+      "handling": "362 与 361.62 分开保留为不同页面观察；可能是显示精度差异，但原截图未核验，不能直接认定。"
+    }
+  ],
+  "handover_required": [
+    "19个品牌的官方品牌资料链接与采集日期",
+    "4个样本完整门店名、官方门店ID与地址",
+    "S02e–g、S03、S04、S04S05a原截图及各价型对应",
+    "E编号到原始URL/截图/采集日期的对应表",
+    "价格房型、房间数、计价单位、税费、退改与早餐条件",
+    "旧版与v2全季、桔子样本位置变化的说明"
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "source_version": "classroom-freeze-2026-12-05-1.0.0",
+  "publication": "public-demo-2026-12-05",
+  "excluded": [
+    "MKT6013_procedure_documents/MKT6013 CRM Project 2 Plan-v2.docx",
+    "Huazhu_Xiaohua_V2/docs/EXECUTION_TRACES.json",
+    "Huazhu_Xiaohua_V2/inputs/Huazhu_Xiaohua_Demo_V1.html",
+    "Huazhu_Xiaohua_V2/inputs/MKT6013 CRM Project 2.docx",
+    "Huazhu_Xiaohua_V2/inputs/锦江荟_应用商店评价_20261129.xlsx",
+    "Huazhu_Xiaohua_V2/inputs/01-MKT6013_Project2_-.docx",
+    "Huazhu_Xiaohua_V2/inputs/MKT6013 CRM Project 2 Plan member 2.docx",
+    "Huazhu_Xiaohua_V2/inputs/MKT6013 CRM Project 2 Plan-v2.docx",
+    "Huazhu_Xiaohua_V2/inputs/华住会App_应用商店评价_20261129.xlsx",
+    "Huazhu_Xiaohua_V2/inputs/MKT6013_Member3_Part2B_SlideScript_and_Voiceover.docx",
+    "Huazhu_Xiaohua_V2/knowledge/sources/Member2_Plan_v2.docx",
+    "Huazhu_Xiaohua_V2/knowledge/sources/Member2_Legacy.docx"
+  ],
+  "credential_pattern_findings": 0,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 212,
+      "sha256": "591ae0a9e08167bc660ebc8d4f268e18253db5c6a130a2429622e2ec6dad255a"
+    },
+    {
+      "path": "Check_DeepSeek.command",
+      "bytes": 243,
+      "sha256": "660b49913a57530fb99e23c5905879c7f0fabf80d25dcc239a2ceb825741b95c"
+    },
+    {
+      "path": "Check_Xiaohua_Conversation.command",
+      "bytes": 270,
+      "sha256": "d4ba76a124aea32f3836c198c86ff71c3cad3d5974c2af4c1c3187416605fcf2"
+    },
+    {
+      "path": "Check_Xiaohua_Live_Acceptance.command",
+      "bytes": 598,
+      "sha256": "68805f60e4a6ecda64ba9a142edec83ebabd2a496c60173571f65f0fbad2f05b"
+    },
+    {
+      "path": "Configure_DeepSeek.command",
+      "bytes": 283,
+      "sha256": "61ffe95ace0580154d62c55581ba459149a531bbaa9e733c5181883c1f0f6899"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/README.md",
+      "bytes": 2983,
+      "sha256": "995ead2082fb1fbad1194fe1fd8922220d05f37ca9632bdfaa44c34a8af1125e"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/acceptance.cjs",
+      "bytes": 10558,
+      "sha256": "6a47f58d85b7810992ec18387d5818cb999b1f224cd69d2314737c0a117ac21b"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/deepseek.cjs",
+      "bytes": 10280,
+      "sha256": "776bbcb1706008a66d29e48bf83ef94ff86325e9f1e05c171e020cf40bc71554"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/grounding-prompt.md",
+      "bytes": 972,
+      "sha256": "3631a46ba4835ab4429b290e0db926ae013d3f985b484a605a61cf5728cc5529"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/semantic-agent.cjs",
+      "bytes": 19969,
+      "sha256": "a9d94af47e914f44a1f95dc86d08522b5da3dcdaaf56de2f87a4d06f29c231f8"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/semantic-prompt.md",
+      "bytes": 6438,
+      "sha256": "c52b617ae2cd1632bf307077e99a880d707ef4a66a81a2e8eed29e3b0a4c690f"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/upgrade-progress.cjs",
+      "bytes": 4910,
+      "sha256": "9bae3b3e178d44bd0539e82d280a13a897884a3d805ef01c02ce426a7203937a"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build.py",
+      "bytes": 548,
+      "sha256": "b1fa54b90cb8770c5c964367c54fd3497c50e100bc86129d0caf4aa245951882"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build_data.py",
+      "bytes": 4700,
+      "sha256": "a3f2cfc09a0928457732e5b01ae19185df685256d1517f68f3f00e24cb277262"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build_interaction_events.py",
+      "bytes": 9043,
+      "sha256": "94fd3205d585554dceb45b72be5b608965dad040bd92af42c4c6cbc886dd6b4d"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build_knowledge.py",
+      "bytes": 21385,
+      "sha256": "e45f5a9c81c6e30991a154e6c20df56b899ba2bcfc01ae17493d0187b93884c8"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build_member2_catalogue.py",
+      "bytes": 14716,
+      "sha256": "33b5f1f7d6e3cf22d2c49af0fdeb49621d00e23f221984697253465c27085118"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build_member_data.py",
+      "bytes": 5524,
+      "sha256": "84c387f64722d0b1d4b5111b86ace824601da423314229d88065d4f5849fbab6"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/check_booking_semantics.cjs",
+      "bytes": 1230,
+      "sha256": "e661b4baec81d63e0935d4298bc27f177bafb47a071c6f58abf4e41978aa6f7a"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/check_deepseek.cjs",
+      "bytes": 985,
+      "sha256": "d45f52f2bd43c34dabd99f3b217c0e124dda8da1947da0796139fc885e0317fc"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/configure_deepseek.py",
+      "bytes": 1011,
+      "sha256": "04b0132ab1325511debfbae3e999ff367cf2034433ef9a4f1bbbbb4bc69e095b"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/README.md",
+      "bytes": 2692,
+      "sha256": "2dc69f2904c985e13c934681ac34c0c78f9d49e4cc2a77d949ad0fb90b8b09b3"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/care-policy.json",
+      "bytes": 557,
+      "sha256": "51ba3908e2d31ce3e5658cd6599bc665dcdbaad4159a8caee6fe011436bc12c5"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/client-knowledge.json",
+      "bytes": 44096,
+      "sha256": "161a4d8a0d076b894c7839606c41f3788e3f94fe09ef73a6d214b9b9431e351c"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/datasets-manifest.json",
+      "bytes": 5076,
+      "sha256": "e99edb2e5d322803e6de61784f4a712a3d14d57e4cec5b69c81a0b74e56e2819"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/hotels.json",
+      "bytes": 2866,
+      "sha256": "4cb458b6507d632cf93092608897277afe55eade8db24894f2e011b0b20795a6"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/interaction-events.json",
+      "bytes": 77265,
+      "sha256": "40dca97a836f5bb110a3e0590c2dfb0ac87612efa791ad60d53136daea12ab6d"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/interaction-events.schema.json",
+      "bytes": 5817,
+      "sha256": "49e8995619cb37365dcd61eea3a3419e0ac838ec90cdbd89bea112704f3065a0"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/interaction-fixtures.json",
+      "bytes": 2520,
+      "sha256": "4c86d3685ba4d295e6db856c3a774c372301815dfe9deaf7dd8d6edd67374afe"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/kb.json",
+      "bytes": 61514,
+      "sha256": "9b5ac07dec01f401cf1d5eaa41a8228f62fd4cc030436e31a214eea62e0808f0"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/materials.json",
+      "bytes": 3083,
+      "sha256": "a4c161a794bcedd1335fe1482d606a150b4397559cc593ec3c00d1269e865073"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/member-data.schema.json",
+      "bytes": 11415,
+      "sha256": "7dc7fcce8104e02b97d2ff1b94a0d18b6efafeaf677cf6a7dc624c0b640f3ddf"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/member-events.json",
+      "bytes": 37826,
+      "sha256": "fd8705517896680486b63b7d0573347c5b0e26182fe061029ba04930a11669a3"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/member2-catalogue.json",
+      "bytes": 45209,
+      "sha256": "ad7e2328c829dbe9decff617e2fc145f9c62620539446f6185264b048f511ddd"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/members.json",
+      "bytes": 6537,
+      "sha256": "518b9a36178736d88e0380054b326198d3347c1174c1b21c907ec17e8df6dabf"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/source-extracts.json",
+      "bytes": 159170,
+      "sha256": "b5c79439ed74ef3ca2a2c1186af39d38436f1f8595ee789ae3619df73a98b92b"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/tool-schemas.json",
+      "bytes": 8137,
+      "sha256": "4513632b5efa1cc51a68a95e46cce927214f01505bf58e4a21d88a27e1a7fc77"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/upgrade-progress.json",
+      "bytes": 480,
+      "sha256": "078ae25267a6e2be07d3b765ff2ef98760bafa8cf18e71fc123ca60b67d7028f"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/dist/README_Offline.md",
+      "bytes": 242,
+      "sha256": "fc046ef375cd9cc5d3e46dc334cbb8c66612e010b751114b15e0d1edf407f6a7"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/CHAT_DATA_INTEGRATION.md",
+      "bytes": 5012,
+      "sha256": "9cb2c05596712ff3c5c947571602ad36d91859c0921fa82811adec7bca363d10"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/CORE_TEST_RESULTS.txt",
+      "bytes": 2122,
+      "sha256": "932a04ebfeebca4901719032ecf4e1498125c055c903750bf5c4b29be15a95ec"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/DEEPSEEK_INTEGRATION.md",
+      "bytes": 7068,
+      "sha256": "3a6f72f05101bb7f88755c0716bfbdedba8d7dc34ae9b1a80e48f3251ffc6454"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/DEVELOPMENT_REPORT.md",
+      "bytes": 4637,
+      "sha256": "68b136dd2e94587da8aaf13ff5f029ee96de108f74f748fbbd644ebc94310c13"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/ENVIRONMENT.json",
+      "bytes": 417,
+      "sha256": "ffc653d6b7cee8462b9a042e79e2f22db9c99edc4091fa3657de9f8b598d90e0"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/HOMEPAGE_CARE_V23.md",
+      "bytes": 4196,
+      "sha256": "f2ad15613ec10477c902883d9382d94290a50bb1821b7e666a7b9f68cbc7f998"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/HTTP_TEST_RESULTS.txt",
+      "bytes": 238,
+      "sha256": "aea21c12526c860a70a5791320386e10c415bd7375eb4bf1f034e7c966cb6389"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/INTERACTION_EVENT_DEFINITION.md",
+      "bytes": 4573,
+      "sha256": "50f775bd41a47088872d3de7d5074c9d48fc7d305cd3f22f50723a8c2fc37215"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/KNOWLEDGE_TEST_RESULTS.json",
+      "bytes": 597,
+      "sha256": "09b46b45d605a62e5478bcb083f09e02cce0a8d04ea857f13596d0672cfef2a2"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/MCP_TEST_RESULTS.json",
+      "bytes": 135,
+      "sha256": "c7f1bf6e81e5d482808e186b1084631ca66811ff7e1d6e6d1ff8773768d450b3"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/MEMBER2_CATALOGUE_DICTIONARY.md",
+      "bytes": 4207,
+      "sha256": "1ca37facbc99b0bca2bb422e5754034ef4f29038e4abb8dab2a0f9692e64ef2f"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/MEMBER_DATA_DICTIONARY.md",
+      "bytes": 7680,
+      "sha256": "5ff3305a19356c8834b0720c06d384a37d5f54ecb035645197c5b1b7e19ba814"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/SEMANTIC_FIX_1_1.md",
+      "bytes": 1645,
+      "sha256": "63073dc4a588085c465a82062562bbb055df6894635b595e2221ee8a25ac3409"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/SUMMARY_FIX_TEST_RESULTS.txt",
+      "bytes": 8329,
+      "sha256": "5e268931d5bcb7bf26f57887c417e828937147ed244ec7c667b0fe50cb525746"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/SYSTEM_PROMPT_V2.md",
+      "bytes": 4927,
+      "sha256": "26f6746f4ff6403d2303f45f5765d6c2f5402109b562a329a883c14d68cee5cd"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/UI_CHANGELOG.md",
+      "bytes": 879,
+      "sha256": "0766cb4ce1167ba5c1a9390c538ecb7c120b2d5dfd75e723cc164c8c47f0273a"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/UPGRADE_PROGRESS.md",
+      "bytes": 2797,
+      "sha256": "3c37d0afad4d97a0ebfe5b3538a8104d6e0b24b571596da2cd9ea953a246fb89"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/export_member_overview.cjs",
+      "bytes": 3067,
+      "sha256": "4540ea0a25b700d8cb9c87cedfc38c73524877d7983e9253b5986ac4cdf6d36b"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/knowledge/README.md",
+      "bytes": 4150,
+      "sha256": "4b4b675527058d8494c891f6f72194549bddec00823c5ca0609ed6012c12301e"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/knowledge/sources/member2-extracts.json",
+      "bytes": 50180,
+      "sha256": "a309e24b74897aaeae5c87e9dea1ac866186d5b6e34703405738d19e78d0c861"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/knowledge/小华知识库_阅读版.md",
+      "bytes": 31987,
+      "sha256": "a2e795abf45a16056339e3ba400bea883db337cc668526fc290da53ec6648823"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/mcp_probe.py",
+      "bytes": 1684,
+      "sha256": "a4bacfd840daa05daa0582113314d30807b0bbef6a3b6c25cefb8ff80708f2b9"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/mcp_server.py",
+      "bytes": 1632,
+      "sha256": "da4f5b201bee29de88e9f1227f45182ca48a05b7fc344806771fbb206d555e82"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/organize_project.py",
+      "bytes": 10973,
+      "sha256": "82049172730304c8963993f3c33a3f103f89264f8865fd282b3e89b18757aa61"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/release.json",
+      "bytes": 224,
+      "sha256": "8afeb5be78df3b2b747047dd5e5dff258ee6431941de6a10da3f9ce2d58d8ba3"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/requirements.txt",
+      "bytes": 47,
+      "sha256": "6b05b0e4e4f28a729095f3776f7fb161141378ed2a9059292194f2d52fcd530f"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/server.cjs",
+      "bytes": 6301,
+      "sha256": "ee3ba8a89bab30c20e5e98597c9168333232af8921c62755f6798e902c6d0c4c"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/app.js",
+      "bytes": 128912,
+      "sha256": "2d2bf5fe86783a6ba55e87e8ee2656e64a6968bc520bc27869ff9fe7417f0496"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/assets/293efa88d6e095053ebdcf9bd7e269a8.jpeg",
+      "bytes": 7222,
+      "sha256": "d6fec9228b54ad188ed6271c8225ce66eb302b3112bb42c75a94784dff93ac21"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/assets/background_huazhu.jpeg",
+      "bytes": 76711,
+      "sha256": "bc4a209364d184b55466b61e5ae64fadc17aa1fbbb1c8bc291e4e08c6d1bb1e2"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/backend.js",
+      "bytes": 4626,
+      "sha256": "8afcb807ae4b987e9649fc9bdc16042a1a70ea15363079a391e23bd20513d185"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/booking.js",
+      "bytes": 28554,
+      "sha256": "b70188a89116ad248bad562aafbf08d5a42ab8d1e83933cef7a4546eeca95ef1"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/care-ui.js",
+      "bytes": 3794,
+      "sha256": "3aa1b390084b9c4f0bc0293bcf9c04cddcfc887cc204cbb40f79a6617f75dee1"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/care.js",
+      "bytes": 9286,
+      "sha256": "de2923c1d1d4ce055cd800809eccdbca030b2741f2df2ef96154c83e48608637"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/connected-data.js",
+      "bytes": 18097,
+      "sha256": "56cf7fea5d85dd2be8c9a2e607cc53ce1e0bb8f645a4744b53777c07d1dfa782"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/core.js",
+      "bytes": 21697,
+      "sha256": "76b46ed16d2a0d6765942b06f752f4e64f8348b745e7641dba451d767b4540ed"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/data.js",
+      "bytes": 227074,
+      "sha256": "e580e9015f82368e422bd55b94b306cc38a5510332ae12ac65909eb89ce89d15"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/index.html",
+      "bytes": 3148,
+      "sha256": "ac6b5e6efde318cacd3abdd78bfe0374ca33bbb7027bb99a09cb254b71ec6991"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/member-context.cjs",
+      "bytes": 61,
+      "sha256": "4d6c963a649fb96d37774110651c0a8707752e16f6575595d259499ddd33499c"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/member-context.js",
+      "bytes": 5419,
+      "sha256": "60d5825ef8316ff3d24432f5204de541d9e7a923446d33123197d719cc713fcd"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/style.css",
+      "bytes": 136001,
+      "sha256": "0c9978a5c0de25cf7a6471e281721278576f54dad9a9a2fc397f0e938382372c"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/v2.js",
+      "bytes": 21964,
+      "sha256": "e6358f582761c5937aaf9e101fddb1333c524d19e72e945186e12a0f439d2a20"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/acceptance-regressions.test.cjs",
+      "bytes": 719,
+      "sha256": "cf8d60ab1658dddeb2b179a145023a6ba06707cd78dcc335690e708995172202"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/care.test.cjs",
+      "bytes": 7328,
+      "sha256": "800c3d1dcb03a158b223a16e3552a6b269a142badf945f38a59b2194babbb8b1"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/connected-data.test.cjs",
+      "bytes": 10513,
+      "sha256": "2f1747a5302f0bf42991b92e05391cfde561663b06cbf1d1cbcb5556cd367502"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/core.test.cjs",
+      "bytes": 7258,
+      "sha256": "e70bb15788d706ce3301d1af95cdfeea615030abba657c2749a3689d7d9242c0"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/deepseek-fixtures.cjs",
+      "bytes": 1293,
+      "sha256": "8aa2b6284a169f711ababebd9a70ce9e0de3d2549bcc56ef6f0a8a57e567abe6"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/deepseek-http-preload.cjs",
+      "bytes": 1230,
+      "sha256": "f3099eea819b9d30f4498da618c010aeb32e6103afddfd05d54162e3d97b3a15"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/deepseek-http.test.cjs",
+      "bytes": 2283,
+      "sha256": "33e64c39b9e6c3dbc48a7223d7d092bf7088ffc98a378ddaeff9bea85fa6785c"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/deepseek.test.cjs",
+      "bytes": 16977,
+      "sha256": "cb581b30f7cb6ac34f9f950e11c89f03d5b3e9660ee1c64ac3b5fe5c9f05ce9f"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/http.test.cjs",
+      "bytes": 4285,
+      "sha256": "7047a411b2187f7cfd33cd8a4bba3431f4f982d323dacc9adc6a77d5f34ad37e"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/interaction_events_test.py",
+      "bytes": 5903,
+      "sha256": "8a9fce944854b4526102747829470dd416c91bca4799854d2da918b551dfaaa5"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/knowledge.test.cjs",
+      "bytes": 4584,
+      "sha256": "0c9a3a50b04b4243b2f04aa13120c9fd1c1ec6ec082f66ae7c9c6ddd838fe548"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/member-context.test.cjs",
+      "bytes": 5100,
+      "sha256": "14e0dd1c29868788163938a62c6e06ad99f9a30c5495812f3c54f98ff228321d"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/member2_catalogue_test.py",
+      "bytes": 5966,
+      "sha256": "d56ca621edb42dee36b3656aa446b872541d5f1eba43ee4b73307baec1bdf593"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/project_organization_test.py",
+      "bytes": 3643,
+      "sha256": "5eee58000645c8fc1261a37e8b1a472a724c7f6d25cb96c4a4e01fd8fbcba84e"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/summary-ui.test.cjs",
+      "bytes": 2276,
+      "sha256": "4c39c7d54d8c7f567538e8e9c363c299330a8210e23681d24dee005f75bc2642"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/upgrade-http.test.cjs",
+      "bytes": 1500,
+      "sha256": "ee12e93bd95fe4bb6c7fc17b10783733044f3c7fc7afd0958a7be2c5ee38af32"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/validate_member_data.py",
+      "bytes": 3524,
+      "sha256": "c17abaea50dc9781b2083ff314d54bbec1b2a860175d0d930a6ebefed4155814"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/verify_project.py",
+      "bytes": 5767,
+      "sha256": "677c46c936d0d40769c641b7be3559ad45a9c6b6005e06d753553c7dbe0c4f8c"
+    },
+    {
+      "path": "Open_Xiaohua_Demo.command",
+      "bytes": 113,
+      "sha256": "862d22dc9b67c33403772970d74c08e7c52efb227bf26850345fd693be1d9526"
+    },
+    {
+      "path": "Open_Xiaohua_Local_Demo.command",
+      "bytes": 241,
+      "sha256": "b33b33d2c16a5b13b25f0406795b7f542d2173da9df2b88f92b9b72d52f2bb3d"
+    },
+    {
+      "path": "PUBLICATION_CHECKS.md",
+      "bytes": 1249,
+      "sha256": "3efc0a8d2e9dac5bd8823dd6fc7a486c042998ec18c888b4b63836a7295e2e08"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3343,
+      "sha256": "f669ef8b6c2aa0bc4a6ca2ed10da5f19535ee5fdba1ddf161f08d39e316f5a91"
+    },
+    {
+      "path": "README_FROZEN.md",
+      "bytes": 1598,
+      "sha256": "0563cba2683b8524235d43c7e0ce184e919cabf238c901fd636f1369eb25f085"
+    },
+    {
+      "path": "Rebuild_Xiaohua.command",
+      "bytes": 358,
+      "sha256": "9faa300ff5bc607c5e5ef4c58594c44d20f36d46519ef5ec61bfb688a7615d22"
+    },
+    {
+      "path": "Start_Xiaohua.command",
+      "bytes": 489,
+      "sha256": "406034485a3c0e62d6dc542037c5a14c6691c4ca33c9fbb9ca4a53b15c57b8f9"
+    },
+    {
+      "path": "Verify_Xiaohua_Frozen.command",
+      "bytes": 456,
+      "sha256": "8f39d42d687ed2bf34d496fd04a55e19908d8345d65ace9a519f4a1c3405597a"
+    },
+    {
+      "path": "demo-scripts/A_酒店推荐演示.md",
+      "bytes": 1194,
+      "sha256": "40ca209c9515886b6ae6394e7bffc57ceac98bf816827223589fb58236140073"
+    },
+    {
+      "path": "demo-scripts/B_会员权益演示.md",
+      "bytes": 1112,
+      "sha256": "5fdff4ec5efd0d53f9c3ad571f29ee0ec22cbc957f5b3cfa8e5f056683c0e6bd"
+    },
+    {
+      "path": "demo-scripts/C_顾客关怀演示.md",
+      "bytes": 1081,
+      "sha256": "782736e29c7076c383d6ce6f52ff34ab32393bdfe5c1d8bbcfa374fa43eda513"
+    }
+  ],
+  "publication_test_result": {
+    "automated": {
+      "passed": 173,
+      "failed": 0,
+      "skipped": 1,
+      "total": 174
+    },
+    "http_rules": {
+      "passed": 28,
+      "total": 28
+    },
+    "real_model_tested_this_publication": false
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "meta",
+    "events"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "version",
+        "snapshot_at",
+        "timezone",
+        "data_mode"
+      ],
+      "properties": {
+        "version": {
+          "const": "interaction-events-1.0.0"
+        },
+        "snapshot_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "const": "Asia/Shanghai"
+        },
+        "data_mode": {
+          "const": "simulated"
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "event_id",
+          "member_id",
+          "event_type",
+          "event_date",
+          "occurred_at",
+          "brand",
+          "simulated_consumption",
+          "feedback",
+          "source_tag",
+          "source_ref",
+          "context",
+          "data_mode",
+          "is_simulated",
+          "version"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "pattern": "^(EV-[0-9]{4}|IX-[0-9]{3})$"
+          },
+          "member_id": {
+            "type": "string",
+            "pattern": "^SIM-M[0-9]{3}$"
+          },
+          "event_type": {
+            "enum": [
+              "member_registered",
+              "consent_changed",
+              "preference_declared",
+              "stay_booked",
+              "booking_cancelled",
+              "stay_completed",
+              "service_issue_opened",
+              "service_issue_resolved",
+              "hotel_viewed",
+              "benefit_question",
+              "stay_feedback",
+              "marketing_feedback"
+            ]
+          },
+          "event_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "occurred_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "brand": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "simulated_consumption": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "amount",
+                  "currency",
+                  "basis"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "amount": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "currency": {
+                    "const": "CNY"
+                  },
+                  "basis": {
+                    "const": "completed_stay_total"
+                  }
+                }
+              }
+            ]
+          },
+          "feedback": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "text",
+                  "rating"
+                ],
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "stay_experience",
+                      "marketing_preference",
+                      "question",
+                      "service_report",
+                      "stated_intent"
+                    ]
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "rating": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1,
+                    "maximum": 5
+                  }
+                }
+              }
+            ]
+          },
+          "source_tag": {
+            "enum": [
+              "simulated_member_ledger",
+              "simulated_interaction_fixture"
+            ]
+          },
+          "source_ref": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_file",
+              "json_pointer",
+              "source_event_id",
+              "sha256"
+            ],
+            "properties": {
+              "source_file": {
+                "enum": [
+                  "data/member-events.json",
+                  "data/interaction-fixtures.json"
+                ]
+              },
+              "json_pointer": {
+                "type": "string",
+                "pattern": "^/events/[0-9]+$"
+              },
+              "source_event_id": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          },
+          "context": {
+            "type": "object"
+          },
+          "data_mode": {
+            "const": "simulated"
+          },
+          "is_simulated": {
+            "const": true
+          },
+          "version": {
+            "const": "interaction-events-1.0.0"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "event_type": {
+                  "not": {
+                    "const": "stay_completed"
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "simulated_consumption": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

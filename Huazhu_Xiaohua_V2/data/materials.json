@@ -1,0 +1,96 @@
+[
+  {
+    "filename": "锦江荟_应用商店评价_20261129.xlsx",
+    "sha256": "5a539490311b885ce4a1a5f1351a9ab7063f6cf8828aa553a263f9596e1584f9",
+    "status": "read",
+    "role": "customer_reviews_not_policy",
+    "sheets": {
+      "原始评价": 402,
+      "待编码明细": 66,
+      "分布与初判": 47,
+      "华住vs锦江对照": 50
+    },
+    "reviews": 400,
+    "low_star": 64,
+    "fact_answer_scope": "design_and_analysis_not_official_policy",
+    "legacy": false,
+    "official_original_verified": false
+  },
+  {
+    "filename": "华住会App_应用商店评价_20261129.xlsx",
+    "sha256": "141745439c946ecc31e15d4bba6c683a00a408300cd204d07cd41f12e03f1a59",
+    "status": "read",
+    "role": "customer_reviews_not_policy",
+    "sheets": {
+      "原始评价": 1001,
+      "待编码明细": 66,
+      "分布与初判": 49
+    },
+    "reviews": 999,
+    "low_star": 64,
+    "fact_answer_scope": "design_and_analysis_not_official_policy",
+    "legacy": false,
+    "official_original_verified": false
+  },
+  {
+    "filename": "MKT6013 CRM Project 2 Plan-v2.docx",
+    "sha256": "dee0186e4e0f3e2b1eebe032406d0c9360d50e7e3e736f6617b482cb199b17e6",
+    "status": "read",
+    "role": "team_summary_pending_original",
+    "paragraphs": 186,
+    "tables": 7,
+    "fact_answer_scope": "team_summary_only",
+    "legacy": false,
+    "official_original_verified": false
+  },
+  {
+    "filename": "MKT6013 CRM Project 2.docx",
+    "sha256": "b3a6e378e472f04d63caf3b710d2f4d883e75656f6f46b40780965bc4e7ebd72",
+    "status": "read",
+    "role": "team_summary_pending_original",
+    "paragraphs": 223,
+    "tables": 8,
+    "fact_answer_scope": "design_and_analysis_not_official_policy",
+    "legacy": false,
+    "official_original_verified": false
+  },
+  {
+    "filename": "MKT6013_Member3_Part2B_SlideScript_and_Voiceover.docx",
+    "sha256": "320cb10ec1960a022c7a69016ed55ef4319572be12e2afa7945ff46d265e6770",
+    "status": "read",
+    "role": "team_summary_pending_original",
+    "paragraphs": 27,
+    "tables": 5,
+    "fact_answer_scope": "design_and_analysis_not_official_policy",
+    "legacy": false,
+    "official_original_verified": false
+  },
+  {
+    "filename": "MKT6013 CRM Project 2 Plan member 2.docx",
+    "sha256": "c49b88e975b4d54d3b3e35fa64d5df0bbe7b3c8c82f7857ece7c6eba019c196d",
+    "status": "read",
+    "role": "team_summary_pending_original",
+    "paragraphs": 181,
+    "tables": 7,
+    "fact_answer_scope": "team_summary_only",
+    "legacy": true,
+    "official_original_verified": false
+  },
+  {
+    "filename": "01-MKT6013_Project2_-.docx",
+    "sha256": "5e250ac7bd5c806dfc37a5a44789b5bac1e294d2d8d3d8b39baf1e0e518cdd0e",
+    "status": "read",
+    "role": "team_summary_pending_original",
+    "paragraphs": 93,
+    "tables": 11,
+    "fact_answer_scope": "design_and_analysis_not_official_policy",
+    "legacy": false,
+    "official_original_verified": false
+  },
+  {
+    "filename": "Huazhu_Xiaohua_Demo_V1.html",
+    "status": "read_and_reused",
+    "implementation": "standalone_rule_based_no_model",
+    "fact_answer_scope": "simulated_only"
+  }
+]

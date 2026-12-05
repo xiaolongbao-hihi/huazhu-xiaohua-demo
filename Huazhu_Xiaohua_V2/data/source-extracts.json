@@ -1,0 +1,3275 @@
+[
+  {
+    "file": "MKT6013 CRM Project 2 Plan-v2.docx",
+    "entries": [
+      {
+        "locator": "paragraph 1",
+        "text": "MKT6013 CRM Project 2"
+      },
+      {
+        "locator": "paragraph 2",
+        "text": "MKT6013 CRM – Project 2"
+      },
+      {
+        "locator": "paragraph 3",
+        "text": "Part 1: Introduction (2 slides)"
+      },
+      {
+        "locator": "paragraph 4",
+        "text": "Member 1 Hu Yu"
+      },
+      {
+        "locator": "paragraph 5",
+        "text": "1.1 Team Introduction & Client Background"
+      },
+      {
+        "locator": "paragraph 6",
+        "text": "Team Introduction"
+      },
+      {
+        "locator": "paragraph 7",
+        "text": "Course: MKT6013 Customer Relationship Management"
+      },
+      {
+        "locator": "paragraph 8",
+        "text": "Team: Group 13 — CRM Consulting Team"
+      },
+      {
+        "locator": "paragraph 9",
+        "text": "Team Members: Hu Yu, [Member 2–7 Names]"
+      },
+      {
+        "locator": "paragraph 10",
+        "text": "Client: H Rewards (H World Group)"
+      },
+      {
+        "locator": "paragraph 11",
+        "text": "Company Overview"
+      },
+      {
+        "locator": "paragraph 12",
+        "text": "Company: H World Group (华住集团)"
+      },
+      {
+        "locator": "paragraph 13",
+        "text": "Industry: Hospitality and Hotel Management"
+      },
+      {
+        "locator": "paragraph 14",
+        "text": "Major Brands: HanTing, Hi Inn, Ni Hao, JI Hotel, Orange Hotel and Starway."
+      },
+      {
+        "locator": "paragraph 15",
+        "text": "Core Services: Hotel accommodation, online reservations, membership benefits and loyalty services."
+      },
+      {
+        "locator": "paragraph 16",
+        "text": "Research Focus"
+      },
+      {
+        "locator": "paragraph 17",
+        "text": "This project focuses on H Rewards, H World's membership and digital booking platform, with particular attention to customer relationship management in China's economy and midscale hotel markets."
+      },
+      {
+        "locator": "paragraph 18",
+        "text": "Why Does H Rewards Need CRM Transformation?"
+      },
+      {
+        "locator": "paragraph 19",
+        "text": "Complex Customer Decision-making: A diverse hotel portfolio creates a need for more relevant and efficient hotel recommendations."
+      },
+      {
+        "locator": "paragraph 20",
+        "text": "Membership Benefit Awareness: Multiple membership tiers and benefit conditions create opportunities to simplify information access."
+      },
+      {
+        "locator": "paragraph 21",
+        "text": "Personalized Customer Engagement: Different customer preferences and lifecycle stages require more targeted communication."
+      },
+      {
+        "locator": "paragraph 22",
+        "text": "Long-term Customer Value: A large membership base creates opportunities to strengthen repeat bookings, retention and customer loyalty."
+      },
+      {
+        "locator": "paragraph 23",
+        "text": "Core Business Question"
+      },
+      {
+        "locator": "paragraph 24",
+        "text": "How can H Rewards leverage Agentic CRM to improve customer experience, enhance marketing efficiency and maximize long-term customer value?"
+      },
+      {
+        "locator": "paragraph 26",
+        "text": "1.2 Project Objectives & Presentation Agenda"
+      },
+      {
+        "locator": "paragraph 27",
+        "text": "Project Objectives"
+      },
+      {
+        "locator": "paragraph 28",
+        "text": "Customer Experience: Simplify hotel selection and membership benefit inquiries."
+      },
+      {
+        "locator": "paragraph 29",
+        "text": "Personalization: Improve the relevance of hotel recommendations and marketing communications."
+      },
+      {
+        "locator": "paragraph 30",
+        "text": "Operational Efficiency: Reduce repetitive customer service and marketing tasks through AI automation."
+      },
+      {
+        "locator": "paragraph 31",
+        "text": "Customer Loyalty: Support repeat bookings, customer retention and long-term customer value."
+      },
+      {
+        "locator": "paragraph 32",
+        "text": "Client Research & Customer Journey Analysis"
+      },
+      {
+        "locator": "paragraph 33",
+        "text": "Examine H Rewards' digital platforms, social media, offline touchpoints and loyalty programs."
+      },
+      {
+        "locator": "paragraph 34",
+        "text": "Identify customer pain points across the customer journey."
+      },
+      {
+        "locator": "paragraph 35",
+        "text": "Evaluate competitor CRM strategies and conduct a SWOT analysis to identify improvement opportunities."
+      },
+      {
+        "locator": "paragraph 36",
+        "text": "CRM Reform & AI Prototype"
+      },
+      {
+        "locator": "paragraph 37",
+        "text": "CRM Reform Roadmap"
+      },
+      {
+        "locator": "paragraph 38",
+        "text": "Develop a feasible and cost-effective AI-driven CRM transformation strategy through data integration, intelligent customer service and personalized marketing."
+      },
+      {
+        "locator": "paragraph 39",
+        "text": "H Rewards AI CRM Assistant"
+      },
+      {
+        "locator": "paragraph 40",
+        "text": "Intelligent Hotel Recommendation"
+      },
+      {
+        "locator": "paragraph 41",
+        "text": "Membership Benefits Q&A"
+      },
+      {
+        "locator": "paragraph 42",
+        "text": "Personalized Marketing Content Generation"
+      },
+      {
+        "locator": "paragraph 43",
+        "text": "Presentation Agenda"
+      },
+      {
+        "locator": "paragraph 44",
+        "text": "Introduction — 2 Slides"
+      },
+      {
+        "locator": "paragraph 45",
+        "text": "Customer Journey Analysis — 15 Slides"
+      },
+      {
+        "locator": "paragraph 46",
+        "text": "CRM Reform Roadmap — 5 Slides"
+      },
+      {
+        "locator": "paragraph 47",
+        "text": "AI Agent Prototype Design — 10 Slides"
+      },
+      {
+        "locator": "paragraph 48",
+        "text": "Summary & Conclusion — 3 Slides"
+      },
+      {
+        "locator": "paragraph 49",
+        "text": "Project Mission"
+      },
+      {
+        "locator": "paragraph 50",
+        "text": "Transform H Rewards' existing loyalty ecosystem into a more intelligent, personalized and customer-centric CRM system, improving marketing effectiveness throughout the customer lifecycle."
+      },
+      {
+        "locator": "paragraph 51",
+        "text": "Part 2: Customer Journey Analysis (15 slides)"
+      },
+      {
+        "locator": "paragraph 52",
+        "text": "Member 2（A. Client Research）／Member 3（B. Analysis and Outputs）"
+      },
+      {
+        "locator": "paragraph 53",
+        "text": "A. Client Research"
+      },
+      {
+        "locator": "paragraph 54",
+        "text": "Member 2 (7 slides): Thomas — Client Research & Lead Editor of 2-Minute Post-Class Video"
+      },
+      {
+        "locator": "paragraph 55",
+        "text": "Member 2 Handover & Video Deliverables (Per Technical Plan)"
+      },
+      {
+        "locator": "paragraph 56",
+        "text": "2.1 Company Background and Positioning"
+      },
+      {
+        "locator": "paragraph 57",
+        "text": "Journey Stage & Evidence Type: Awareness | Public Information (Evidence: E01–E03, E16, E17)"
+      },
+      {
+        "locator": "paragraph 58",
+        "text": "Task & Deliverable (Team Plan): Use official company pages, brand pages and public reports to identify brand levels, hotel service categories and travel situations. Deliverable: Company, brand and customer-context map."
+      },
+      {
+        "locator": "paragraph 59",
+        "text": "Company & Scale Overview"
+      },
+      {
+        "locator": "paragraph 60",
+        "text": "Corporate Profile: Founded in China in 2005; a multi-brand, mostly asset-light group: 14,026 hotels and 1,381,324 rooms in 21 countries (as of 30 Sep 2026); 94% of rooms are manachised or franchised."
+      },
+      {
+        "locator": "paragraph 61",
+        "text": "Hotel Service Categories: Accommodation, online reservation, membership and loyalty (H Rewards / 华住会), and in-hotel digital services (self check-in kiosks, delivery robots)."
+      },
+      {
+        "locator": "paragraph 62",
+        "text": "Loyalty Scale: 300M+ members (claimed in the 华住会 app listing, as of 31 Mar 2026); 71M room nights booked by members in Q3 2026 (+6.3% year on year)."
+      },
+      {
+        "locator": "paragraph 63",
+        "text": "Brand Portfolio & Customer-Context Map"
+      },
+      {
+        "locator": "paragraph 64",
+        "text": "CRM Implication: Economy and midscale represent 89% of hotels, so choosing between similar brands is a frequent customer decision task."
+      },
+      {
+        "locator": "paragraph 65",
+        "text": "2.2 Website and Booking Touchpoints"
+      },
+      {
+        "locator": "paragraph 66",
+        "text": "Journey Stage & Evidence Type: Consideration & Booking | Observed Information (Screenshots: S01–S06, S02e–g, S04S05a, S10; Evidence: E18, E19, E26–E29, E32, E33)"
+      },
+      {
+        "locator": "paragraph 67",
+        "text": "Task & Deliverable (Team Plan): Use one consistent simulated search condition to record search, filtering, hotel details, member prompts and booking entry points with screenshots and dates. Deliverable: Booking path and issue list."
+      },
+      {
+        "locator": "paragraph 68",
+        "text": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Single test observed on 29 Nov 2026 (3 results within ¥350)."
+      },
+      {
+        "locator": "paragraph 69",
+        "text": "Observed Booking Path (Mini-Program & Website)"
+      },
+      {
+        "locator": "paragraph 70",
+        "text": "Identified Booking Touchpoint Issues"
+      },
+      {
+        "locator": "paragraph 71",
+        "text": "I1 (Login Wall): Phone login and consent to terms are required before accessing full booking flows (S10)."
+      },
+      {
+        "locator": "paragraph 72",
+        "text": "I2 (Price Filter Behavior): A ¥320–380 filter also returned ¥297 and ¥308 advance-purchase rates."
+      },
+      {
+        "locator": "paragraph 73",
+        "text": "I3 (Missing Policy Detail): Hotel page gives no check-out time, redirecting users to 'see member handbook'."
+      },
+      {
+        "locator": "paragraph 74",
+        "text": "I4 (Location Leakage): Out-of-district hotels follow immediately after the matched district results."
+      },
+      {
+        "locator": "paragraph 75",
+        "text": "I5 (Web Funnel Friction): Official website (hworld.com) 'Book hotel' tab displays an app QR code with no web search form (S06)."
+      },
+      {
+        "locator": "paragraph 76",
+        "text": "2.3 Official Account and Mini-Program"
+      },
+      {
+        "locator": "paragraph 77",
+        "text": "Journey Stage & Evidence Type: Consideration to Retention | Observed and Public Information (Observed 29–30 Nov 2026; Screenshots: S01–S05, S07, S08, S10, S10a–c, S11–S11b, S13; Evidence: E19–E24, E38, E42)"
+      },
+      {
+        "locator": "paragraph 78",
+        "text": "Task & Deliverable (Team Plan): Review brand information, booking, points, coupons, member centre and online consultation; record discoverability and step counts. Deliverable: Feature checklist and screenshots."
+      },
+      {
+        "locator": "paragraph 79",
+        "text": "WeChat Official Account & Mini-Program Feature Checklist (Observed 29–30 Nov 2026)"
+      },
+      {
+        "locator": "paragraph 80",
+        "text": "Team Reading & CRM Gap: All six functions were found across both channels. The Official Account requires 4 taps for booking, points, and coupons versus 1–3 taps in the mini-program (tester reports). Getting a direct rule answer remains the main UX gap."
+      },
+      {
+        "locator": "paragraph 81",
+        "text": "2.4 Social Media and Creator Touchpoints"
+      },
+      {
+        "locator": "paragraph 82",
+        "text": "Journey Stage & Evidence Type: Awareness | Public Information (Screenshots S14–S16 received 30 Nov 2026; Evidence: E07–E09, E39–E41)"
+      },
+      {
+        "locator": "paragraph 83",
+        "text": "Task & Deliverable (Team Plan): Select public Xiaohongshu, Douyin or Weibo cases; record account type, topic, interaction and conversion entry. Deliverable: Representative cases and awareness-stage analysis."
+      },
+      {
+        "locator": "paragraph 84",
+        "text": "Representative Social Media & Creator Cases"
+      },
+      {
+        "locator": "paragraph 85",
+        "text": "Awareness Analysis: Content can lead straight to a sale (media reports Blossom House campaign sales +478% across 29 hotels). In Case C, an OTA fronts the offer: its '¥149' headline is per night, while the minimum shown is ¥298 for 2 nights. Key CRM verification needed: whether these social/OTA buyers are subsequently recognised and followed up inside 华住会."
+      },
+      {
+        "locator": "paragraph 86",
+        "text": "2.5 Online Touchpoint Map"
+      },
+      {
+        "locator": "paragraph 87",
+        "text": "Journey Stage & Evidence Type: All Five Journey Stages | Cross-Channel Consistency Check (Evidence: E04, E05, E10, E11, E16, E20, E22, E28–E30, E33, E34, E39–E41)"
+      },
+      {
+        "locator": "paragraph 88",
+        "text": "Task & Deliverable (Team Plan): Connect content browsing, hotel search, benefit understanding, booking and after-sales service; check information consistency across channels. Deliverable: Online customer touchpoint map."
+      },
+      {
+        "locator": "paragraph 89",
+        "text": "Five-Stage Online Customer Touchpoint Map"
+      },
+      {
+        "locator": "paragraph 90",
+        "text": "Cross-Channel Information Consistency Audit"
+      },
+      {
+        "locator": "paragraph 91",
+        "text": "Baseline Reference (Member Handbook, Effective 4 Nov 2026): Our new Star test account matched the updated handbook effective 4 Nov 2026 (98% member price, 18:00 room hold, 12:00 check-out)."
+      },
+      {
+        "locator": "paragraph 92",
+        "text": "Legacy Help Page vs. New Handbook Conflict: The older public help page (viewed 28 Nov) still shows Rose Gold tier, 5 nights to Gold, 20 nights to Platinum, 19:00 hold, and 13:00 check-out for Star—whereas the effective 4 Nov 2026 handbook removes Rose Gold and requires 10 nights to Gold, 40 nights to Platinum, 18:00 hold, and 12:00 check-out."
+      },
+      {
+        "locator": "paragraph 93",
+        "text": "Pricing & Network Size Discrepancies: A user post cites Gold card at ¥178 vs. ¥219 in the official handbook; WeChat OA profile states '13,000+' hotels vs. 14,026 on the official website."
+      },
+      {
+        "locator": "paragraph 94",
+        "text": "OTA Channel Dependency: OTAs still contribute ~20–25% of bookings (management comment, Q2 2026), meaning a significant portion of the customer journey occurs outside H World's owned channels."
+      },
+      {
+        "locator": "paragraph 95",
+        "text": "2.6 Offline Stay Touchpoints"
+      },
+      {
+        "locator": "paragraph 96",
+        "text": "Journey Stage & Evidence Type: Stay Experience | Public & Observed Information (App results list & hotel pages, 29 Nov 2026; Screenshots: S02f, S02g, S03, S07a; Evidence: E13, E14, E25, E28, E31, E33)"
+      },
+      {
+        "locator": "paragraph 97",
+        "text": "Task & Deliverable (Team Plan): Use public store information and maps to record brands, locations and services; record front desk, check-in, feedback and member recognition if visited. Deliverable: Online-to-offline connection analysis."
+      },
+      {
+        "locator": "paragraph 98",
+        "text": "Sampled Shenzhen Properties & Services Shown in App"
+      },
+      {
+        "locator": "paragraph 99",
+        "text": "Offline Service Touchpoints & Online-to-Offline (O2O) Connection"
+      },
+      {
+        "locator": "paragraph 100",
+        "text": "Arrival: Self-service kiosk (华掌柜): ID scan, room choice, and key card issuance in seconds, with staffed support nearby."
+      },
+      {
+        "locator": "paragraph 101",
+        "text": "Stay: Delivery robot (华小二), self-service laundry, and luggage lockers reported at HanTing."
+      },
+      {
+        "locator": "paragraph 102",
+        "text": "Departure: 'Zero-second' express check-out with no deposit; not offered at every brand."
+      },
+      {
+        "locator": "paragraph 103",
+        "text": "Online-to-Offline Connection & Limitation: Observed: post-stay reviews with hotel replies and a feedback link; in-stay room service ordering, invoicing, and stay extension in the app. Limitation: no on-site hotel visit was conducted, so front-desk service quality and in-person member recognition are not assessed."
+      },
+      {
+        "locator": "paragraph 104",
+        "text": "2.7 Membership System (华住会 / H Rewards)"
+      },
+      {
+        "locator": "paragraph 105",
+        "text": "Journey Stage & Evidence Type: Retention | Observed Official Rules (Official Member Handbook updated 27 Oct 2026, effective 4 Nov 2026; Mini-program S24–S27; Evidence: E34–E37)"
+      },
+      {
+        "locator": "paragraph 106",
+        "text": "Task & Deliverable (Team Plan): Use official rules to record tiers, points, benefits, restrictions and effective conditions. Deliverable: Membership benefit fact table and prototype knowledge-base input."
+      },
+      {
+        "locator": "paragraph 107",
+        "text": "Membership Benefit Fact Table (Effective 4 Nov 2026 — Nights Count Within One Membership Cycle)"
+      },
+      {
+        "locator": "paragraph 108",
+        "text": "Table Note: *Member price applies when booked ahead on mobile. Older help-page rules (including Rose Gold and 20-night Platinum) are superseded by the 4 Nov 2026 handbook."
+      },
+      {
+        "locator": "paragraph 109",
+        "text": "Restrictions, Effective Conditions & Prototype Knowledge-Base Governance"
+      },
+      {
+        "locator": "paragraph 110",
+        "text": "Restrictions: Room points require booking through an official channel, staying at an eligible hotel, and staying in person. Benefits may differ across individual hotels. No member discount on hourly rooms."
+      },
+      {
+        "locator": "paragraph 111",
+        "text": "Effective Conditions: Tier upgrades take effect within 3 working days. Room points credit 3 working days after check-out (30 working days for overseas stays)."
+      },
+      {
+        "locator": "paragraph 112",
+        "text": "Prototype Knowledge Base Rules: The AI prototype must quote the exact tier, rule, effective date (4 Nov 2026), and official source (Personal Member Handbook), and explicitly ask user consent before using location data (per privacy statement effective 6 Nov 2026)."
+      },
+      {
+        "locator": "paragraph 113",
+        "text": "Member 2 Handover & Video Deliverables (Per Technical Plan)"
+      },
+      {
+        "locator": "paragraph 114",
+        "text": "Evidence Log Handover (to Member 3): Deliver all original screenshots (S01–S27), source URLs, collection dates, and the updated membership benefit fact table for the shared evidence repository (E01–E42)."
+      },
+      {
+        "locator": "paragraph 115",
+        "text": "Prototype KB Handover (to Members 5 & 6): Provide verified hotel/brand positioning tables and the 4 Nov 2026 Personal Member Handbook rules (superseding legacy help pages) for RAG knowledge-base indexing."
+      },
+      {
+        "locator": "paragraph 116",
+        "text": "2-Minute Post-Class Video Lead: Own script compression, video editing, and final submission version control (integrating the shortened core prototype recording and version number supplied by Members 5–7)."
+      },
+      {
+        "locator": "paragraph 117",
+        "text": "B. Analysis and Outputs"
+      },
+      {
+        "locator": "paragraph 118",
+        "text": "Member 3（8 slides）You Yanqiu"
+      },
+      {
+        "locator": "paragraph 119",
+        "text": "2.8"
+      },
+      {
+        "locator": "paragraph 121",
+        "text": "2.9"
+      },
+      {
+        "locator": "paragraph 123",
+        "text": "2.10"
+      },
+      {
+        "locator": "paragraph 125",
+        "text": "2.11"
+      },
+      {
+        "locator": "paragraph 127",
+        "text": "2.12"
+      },
+      {
+        "locator": "paragraph 129",
+        "text": "2.13"
+      },
+      {
+        "locator": "paragraph 131",
+        "text": "2.14"
+      },
+      {
+        "locator": "paragraph 133",
+        "text": "Part 3: CRM Reform Roadmap (5 slides)"
+      },
+      {
+        "locator": "paragraph 134",
+        "text": "Member 4 Zhan Haikang"
+      },
+      {
+        "locator": "paragraph 135",
+        "text": "3.1"
+      },
+      {
+        "locator": "paragraph 137",
+        "text": "3.2"
+      },
+      {
+        "locator": "paragraph 139",
+        "text": "3.3"
+      },
+      {
+        "locator": "paragraph 141",
+        "text": "3.4"
+      },
+      {
+        "locator": "paragraph 143",
+        "text": "3.5"
+      },
+      {
+        "locator": "paragraph 145",
+        "text": "Part 4: Prototype Design (10 slides)"
+      },
+      {
+        "locator": "paragraph 146",
+        "text": "Members 5, 6 and 7"
+      },
+      {
+        "locator": "paragraph 147",
+        "text": "Member 5: Prototype design and business requirements (3 slides)"
+      },
+      {
+        "locator": "paragraph 148",
+        "text": "Member 5 Jade"
+      },
+      {
+        "locator": "paragraph 149",
+        "text": "4.1"
+      },
+      {
+        "locator": "paragraph 151",
+        "text": "4.2"
+      },
+      {
+        "locator": "paragraph 153",
+        "text": "4.3"
+      },
+      {
+        "locator": "paragraph 155",
+        "text": "Member 6: AI agent development and implementation (4 slides)"
+      },
+      {
+        "locator": "paragraph 156",
+        "text": "Member 6 Li Yujia"
+      },
+      {
+        "locator": "paragraph 157",
+        "text": "4.4"
+      },
+      {
+        "locator": "paragraph 159",
+        "text": "4.5"
+      },
+      {
+        "locator": "paragraph 161",
+        "text": "4.6"
+      },
+      {
+        "locator": "paragraph 163",
+        "text": "4.7"
+      },
+      {
+        "locator": "paragraph 165",
+        "text": "Member 7: Prototype testing and presentation (3 slides)"
+      },
+      {
+        "locator": "paragraph 166",
+        "text": "Member 7 Lin Houzhen"
+      },
+      {
+        "locator": "paragraph 167",
+        "text": "4.8"
+      },
+      {
+        "locator": "paragraph 169",
+        "text": "4.9"
+      },
+      {
+        "locator": "paragraph 171",
+        "text": "4.10"
+      },
+      {
+        "locator": "paragraph 173",
+        "text": "Part 5: Summary & Conclusion (3 slides)"
+      },
+      {
+        "locator": "paragraph 174",
+        "text": "Member 1 Hu Yu"
+      },
+      {
+        "locator": "paragraph 175",
+        "text": "5.1"
+      },
+      {
+        "locator": "paragraph 177",
+        "text": "5.2"
+      },
+      {
+        "locator": "paragraph 179",
+        "text": "5.3"
+      },
+      {
+        "locator": "paragraph 181",
+        "text": "Part 6: Appendix (1–2 slides recommended)"
+      },
+      {
+        "locator": "paragraph 182",
+        "text": "负责人：Member 1 Hu Yu"
+      },
+      {
+        "locator": "paragraph 183",
+        "text": "6.1"
+      },
+      {
+        "locator": "paragraph 185",
+        "text": "6.2"
+      },
+      {
+        "locator": "table 1, row 1",
+        "text": "Segment | Hotels (Share) | Main Brands (Hotels) | Likely Travel Situation (Team Interpretation)"
+      },
+      {
+        "locator": "table 1, row 2",
+        "text": "Economy (国民) | 6,448 (46%) | HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179) | Price-sensitive business and transit stays"
+      },
+      {
+        "locator": "table 1, row 3",
+        "text": "Midscale (中档) | 5,989 (43%) | JI (4,003), Orange (1,178), Starway (723) | Regular business and city leisure trips"
+      },
+      {
+        "locator": "table 1, row 4",
+        "text": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests"
+      },
+      {
+        "locator": "table 1, row 5",
+        "text": "Upscale, Luxury (高档, 奢华) | 184 (1%) | Blossom House, Steigenberger, Joya, Song Hotels | Destination, resort and high-end stays"
+      },
+      {
+        "locator": "table 1, row 6",
+        "text": "Apartments (旅居) | Not split out (3 other hotels omitted) | CJIA, Suisse Place, Citadines | Longer stays"
+      },
+      {
+        "locator": "table 2, row 1",
+        "text": "Step | Observed in the Mini-Program & Website (29 Nov 2026)"
+      },
+      {
+        "locator": "table 2, row 2",
+        "text": "1. Search | City, district, dates, brand/price filter; no guest-number field seen on screen (S01)."
+      },
+      {
+        "locator": "table 2, row 3",
+        "text": "2. Filter | Price bands; brands grouped by tier, brand differences not explained (S02)."
+      },
+      {
+        "locator": "table 2, row 4",
+        "text": "3. Results | 4 matches in Futian, all HanTing, priced ¥297–362 (including HanTing Huaqiangbei at ¥362 Star / ¥369 rack and HanTing Huazhong Park at ¥308 advance / ¥349 rack with 3 low-price rooms left); followed by hotels outside Futian (S02e–g)."
+      },
+      {
+        "locator": "table 2, row 5",
+        "text": "4. Hotel Details | HanTing Huaqiangbei: 9,663 reviews, free cancellation until 18:00 (S03)."
+      },
+      {
+        "locator": "table 2, row 6",
+        "text": "5. Member Prompts | Star price ¥361.62 vs. ¥369 rack; paid Silver ¥49, Gold from ¥99 (S04, S04S05a)."
+      },
+      {
+        "locator": "table 2, row 7",
+        "text": "6. Booking Entry | No coupon or points usable on this test booking; 4 taps after search criteria (tester report)."
+      },
+      {
+        "locator": "table 3, row 1",
+        "text": "Function | Observed Content & Behavior | Official Account | Mini-Program"
+      },
+      {
+        "locator": "table 3, row 2",
+        "text": "Brand Information | OA profile: 30+ brands, '13,000+' hotels; brand tiers listed inside membership terms. | Found | 1–3 taps"
+      },
+      {
+        "locator": "table 3, row 3",
+        "text": "Booking | Phone login, search, filter, rates, order page (S01–S05). | 4 taps | 1–3 taps (4 taps after search criteria)"
+      },
+      {
+        "locator": "table 3, row 4",
+        "text": "Points | Balance, daily check-in, tasks, redemption for coupons and goods. | 4 taps | 1–3 taps"
+      },
+      {
+        "locator": "table 3, row 5",
+        "text": "Coupons | Monthly coupons on the 1st; timed, limited grabs, several sold out. | 4 taps | 1–3 taps"
+      },
+      {
+        "locator": "table 3, row 6",
+        "text": "Member Centre | Tier benefits, nights to next tier, prompt to complete ID verification. | 2 taps | 1–3 taps"
+      },
+      {
+        "locator": "table 3, row 7",
+        "text": "Online Consultation | AI assistant 华小二: a Gold breakfast question returned suggested topics, not a direct answer (S13). | 3 taps | 1–3 taps"
+      },
+      {
+        "locator": "table 4, row 1",
+        "text": "Case | Account Type | Topic | Interaction (On Screen) | Conversion Entry"
+      },
+      {
+        "locator": "table 4, row 2",
+        "text": "A. Douyin: 3 videos on Blossom House (花间堂), 29 Mar–14 Apr | Travel creator @孙大野; videos marked as ads | Local culture stay, gifts; self-drive trip | 1,206–5,462 likes; 18–132 comments; 515–2,237 saves; 945–4,972 shares (S14) | Hotel tag in video with group-buy offer"
+      },
+      {
+        "locator": "table 4, row 3",
+        "text": "B. Douyin: staff livestream (summer 2025) | 华住会 hotel livestream account with a staff host | 2-night summer offer, from 55% of rack rate, splittable | 667 likes in session; viewers ask about their city (S15, from 3rd-party article) | Group-buy list in the stream, filtered by destination"
+      },
+      {
+        "locator": "table 4, row 4",
+        "text": "C. Xiaohongshu: two 618 posts | 飞猪旅行 (Fliggy), a travel agency (OTA), not H World | H World × Fliggy 2-night vouchers (JI, HanTing and others) | 101 and 30 likes; 57 and 6 saves; 63 and 16 comments (S16) | Fliggy voucher; link not visible in capture"
+      },
+      {
+        "locator": "table 5, row 1",
+        "text": "Dimension | 1. Browse Content | 2. Search Hotels | 3. Understand Benefits | 4. Book | 5. After-Sales"
+      },
+      {
+        "locator": "table 5, row 2",
+        "text": "Journey Stage | Awareness | Consideration | Consideration | Booking | Stay Experience & Retention"
+      },
+      {
+        "locator": "table 5, row 3",
+        "text": "Channels | Douyin, Xiaohongshu, WeChat account, OTA brand posts | App, mini-program, website, travel agencies (OTAs) | Member handbook, member centre, user posts | App, mini-program, website, Douyin, OTAs | AI in-stay service, chat, hotline, reviews"
+      },
+      {
+        "locator": "table 5, row 4",
+        "text": "Customer Need | Inspiration and trust | A suitable hotel quickly | What applies to me | Right price, few steps | Fast answers and fixes"
+      },
+      {
+        "locator": "table 5, row 5",
+        "text": "Possible Friction | Headline prices need reading the terms | Brand differences not explained; far suggestions | Older rules still found; chatbot lists topics | Login wall; OTA orders may not earn credit | Handover from AI to staff unknown"
+      },
+      {
+        "locator": "table 5, row 6",
+        "text": "Evidence Status | Observed: posts, videos | Observed: results list | Observed conflict | Observed: order page | Observed: AI chat"
+      },
+      {
+        "locator": "table 6, row 1",
+        "text": "Brand | Location (Shenzhen) | Services Shown in App"
+      },
+      {
+        "locator": "table 6, row 2",
+        "text": "JI Hotel (全季) | Hehua metro, Pinghu (outside Futian) | Free parking, luggage storage, take-away breakfast (S02g)"
+      },
+      {
+        "locator": "table 6, row 3",
+        "text": "HanTing Huaqiangbei (汉庭) | Shennan Middle Road, Futian | Front desk, self laundry, luggage, parcels, lobby bar, parking (S03)"
+      },
+      {
+        "locator": "table 6, row 4",
+        "text": "Orange Hotel (桔子) | Shangli Lang metro, Buji area (outside Futian) | Free parking, take-away breakfast, free orange juice (S02f)"
+      },
+      {
+        "locator": "table 7, row 1",
+        "text": "Benefit Fact | Star (星) | Silver (银) | Gold (金) | Platinum (铂金)"
+      },
+      {
+        "locator": "table 7, row 2",
+        "text": "How to Join | Free, permanent | ¥49 / upgrade; 1 year | ¥219 (Silver ¥170) / upgrade; 1 year | Upgrade only; 1 year"
+      },
+      {
+        "locator": "table 7, row 3",
+        "text": "Next Tier | 3 nights | 10 nights | 40 nights, no-shows ≤3 | Top tier"
+      },
+      {
+        "locator": "table 7, row 4",
+        "text": "To Keep Tier | Not needed | 3 nights | 5 nights | 30 nights, no-shows ≤3"
+      },
+      {
+        "locator": "table 7, row 5",
+        "text": "Pay (% of Rack Rate)* | 98% | 92% | 88% | 85%"
+      },
+      {
+        "locator": "table 7, row 6",
+        "text": "Room Points* | 1× | 2× | 2.5× | 2.5×"
+      },
+      {
+        "locator": "table 7, row 7",
+        "text": "Free Breakfast | None | None | 1 | 2"
+      },
+      {
+        "locator": "table 7, row 8",
+        "text": "Hold / Check-Out | 18:00 / 12:00 | 19:00 / 13:00 | 20:00 / 14:00 | 20:00 / 14:00"
+      },
+      {
+        "locator": "table 7, row 9",
+        "text": "Extra Benefits | – | – | 30% off points rooms | 40% off points rooms; early check-in, upgrade"
+      }
+    ]
+  },
+  {
+    "file": "MKT6013 CRM Project 2.docx",
+    "entries": [
+      {
+        "locator": "paragraph 1",
+        "text": "MKT6013 CRM Project 2"
+      },
+      {
+        "locator": "paragraph 2",
+        "text": "MKT6013 CRM – Project 2"
+      },
+      {
+        "locator": "paragraph 3",
+        "text": "Part 1: Introduction (2 slides)"
+      },
+      {
+        "locator": "paragraph 4",
+        "text": "Member 1   Hu Yu"
+      },
+      {
+        "locator": "paragraph 5",
+        "text": "1.1 Team Introduction & Client Background"
+      },
+      {
+        "locator": "paragraph 6",
+        "text": "Team Introduction"
+      },
+      {
+        "locator": "paragraph 7",
+        "text": "Course: MKT6013 Customer Relationship Management"
+      },
+      {
+        "locator": "paragraph 8",
+        "text": "Team: Group 13 — CRM Consulting Team"
+      },
+      {
+        "locator": "paragraph 9",
+        "text": "Team Members: Hu Yu, [Member 2–7 Names]"
+      },
+      {
+        "locator": "paragraph 10",
+        "text": "Client: H Rewards (H World Group)"
+      },
+      {
+        "locator": "paragraph 11",
+        "text": "Company Overview"
+      },
+      {
+        "locator": "paragraph 12",
+        "text": "Company: H World Group (华住集团)"
+      },
+      {
+        "locator": "paragraph 13",
+        "text": "Industry: Hospitality and Hotel Management"
+      },
+      {
+        "locator": "paragraph 14",
+        "text": "Major Brands: HanTing, Hi Inn, Ni Hao, JI Hotel, Orange Hotel and Starway."
+      },
+      {
+        "locator": "paragraph 15",
+        "text": "Core Services: Hotel accommodation, online reservations, membership benefits and loyalty services."
+      },
+      {
+        "locator": "paragraph 16",
+        "text": "Research Focus"
+      },
+      {
+        "locator": "paragraph 17",
+        "text": "This project focuses on H Rewards, H World's membership and digital booking platform, with particular attention to customer relationship management in China's economy and midscale hotel markets."
+      },
+      {
+        "locator": "paragraph 18",
+        "text": "Why Does H Rewards Need CRM Transformation?"
+      },
+      {
+        "locator": "paragraph 19",
+        "text": "Complex Customer Decision-making: A diverse hotel portfolio creates a need for more relevant and efficient hotel recommendations."
+      },
+      {
+        "locator": "paragraph 20",
+        "text": "Membership Benefit Awareness: Multiple membership tiers and benefit conditions create opportunities to simplify information access."
+      },
+      {
+        "locator": "paragraph 21",
+        "text": "Personalized Customer Engagement: Different customer preferences and lifecycle stages require more targeted communication."
+      },
+      {
+        "locator": "paragraph 22",
+        "text": "Long-term Customer Value: A large membership base creates opportunities to strengthen repeat bookings, retention and customer loyalty."
+      },
+      {
+        "locator": "paragraph 23",
+        "text": "Core Business Question"
+      },
+      {
+        "locator": "paragraph 24",
+        "text": "How can H Rewards leverage Agentic CRM to improve customer experience, enhance marketing efficiency and maximize long-term customer value?"
+      },
+      {
+        "locator": "paragraph 26",
+        "text": "1.2 Project Objectives & Presentation Agenda"
+      },
+      {
+        "locator": "paragraph 27",
+        "text": "Project Objectives"
+      },
+      {
+        "locator": "paragraph 28",
+        "text": "Customer Experience: Simplify hotel selection and membership benefit inquiries."
+      },
+      {
+        "locator": "paragraph 29",
+        "text": "Personalization: Improve the relevance of hotel recommendations and marketing communications."
+      },
+      {
+        "locator": "paragraph 30",
+        "text": "Operational Efficiency: Reduce repetitive customer service and marketing tasks through AI automation."
+      },
+      {
+        "locator": "paragraph 31",
+        "text": "Customer Loyalty: Support repeat bookings, customer retention and long-term customer value."
+      },
+      {
+        "locator": "paragraph 32",
+        "text": "Client Research & Customer Journey Analysis"
+      },
+      {
+        "locator": "paragraph 33",
+        "text": "Examine H Rewards' digital platforms, social media, offline touchpoints and loyalty programs."
+      },
+      {
+        "locator": "paragraph 34",
+        "text": "Identify customer pain points across the customer journey."
+      },
+      {
+        "locator": "paragraph 35",
+        "text": "Evaluate competitor CRM strategies and conduct a SWOT analysis to identify improvement opportunities."
+      },
+      {
+        "locator": "paragraph 36",
+        "text": "CRM Reform & AI Prototype"
+      },
+      {
+        "locator": "paragraph 37",
+        "text": "CRM Reform Roadmap"
+      },
+      {
+        "locator": "paragraph 38",
+        "text": "Develop a feasible and cost-effective AI-driven CRM transformation strategy through data integration, intelligent customer service and personalized marketing."
+      },
+      {
+        "locator": "paragraph 39",
+        "text": "H Rewards AI CRM Assistant"
+      },
+      {
+        "locator": "paragraph 40",
+        "text": "Intelligent Hotel Recommendation"
+      },
+      {
+        "locator": "paragraph 41",
+        "text": "Membership Benefits Q&A"
+      },
+      {
+        "locator": "paragraph 42",
+        "text": "Personalized Marketing Content Generation"
+      },
+      {
+        "locator": "paragraph 43",
+        "text": "Presentation Agenda"
+      },
+      {
+        "locator": "paragraph 44",
+        "text": "Introduction — 2 Slides"
+      },
+      {
+        "locator": "paragraph 45",
+        "text": "Customer Journey Analysis — 15 Slides"
+      },
+      {
+        "locator": "paragraph 46",
+        "text": "CRM Reform Roadmap — 5 Slides"
+      },
+      {
+        "locator": "paragraph 47",
+        "text": "AI Agent Prototype Design — 10 Slides"
+      },
+      {
+        "locator": "paragraph 48",
+        "text": "Summary & Conclusion — 3 Slides"
+      },
+      {
+        "locator": "paragraph 49",
+        "text": "Project Mission"
+      },
+      {
+        "locator": "paragraph 50",
+        "text": "Transform H Rewards' existing loyalty ecosystem into a more intelligent, personalized and customer-centric CRM system, improving marketing effectiveness throughout the customer lifecycle."
+      },
+      {
+        "locator": "paragraph 51",
+        "text": "Part 2: Customer Journey Analysis (15 slides)"
+      },
+      {
+        "locator": "paragraph 52",
+        "text": "Member 2（A. Client Research）／Member 3（B. Analysis and Outputs）"
+      },
+      {
+        "locator": "paragraph 53",
+        "text": "A. Client Research"
+      },
+      {
+        "locator": "paragraph 54",
+        "text": "Member 2（7 slides）Thomas"
+      },
+      {
+        "locator": "paragraph 55",
+        "text": "2.1"
+      },
+      {
+        "locator": "paragraph 57",
+        "text": "2.2"
+      },
+      {
+        "locator": "paragraph 59",
+        "text": "2.3"
+      },
+      {
+        "locator": "paragraph 61",
+        "text": "2.4"
+      },
+      {
+        "locator": "paragraph 63",
+        "text": "2.5"
+      },
+      {
+        "locator": "paragraph 65",
+        "text": "2.6"
+      },
+      {
+        "locator": "paragraph 67",
+        "text": "2.7"
+      },
+      {
+        "locator": "paragraph 69",
+        "text": "B. Analysis and Outputs"
+      },
+      {
+        "locator": "paragraph 70",
+        "text": "Member 3（8 slides）You Yanqiu"
+      },
+      {
+        "locator": "paragraph 71",
+        "text": "2.8"
+      },
+      {
+        "locator": "paragraph 73",
+        "text": "2.9"
+      },
+      {
+        "locator": "paragraph 74",
+        "text": "2.10"
+      },
+      {
+        "locator": "paragraph 75",
+        "text": "2.11"
+      },
+      {
+        "locator": "paragraph 76",
+        "text": "2.12"
+      },
+      {
+        "locator": "paragraph 77",
+        "text": "2.13"
+      },
+      {
+        "locator": "paragraph 78",
+        "text": "2.14"
+      },
+      {
+        "locator": "paragraph 81",
+        "text": "Part 3: CRM Reform Roadmap (5 slides)"
+      },
+      {
+        "locator": "paragraph 82",
+        "text": "Member 4   Zhan Haikang"
+      },
+      {
+        "locator": "paragraph 83",
+        "text": "3.1：现有 CRM 问题与挑战"
+      },
+      {
+        "locator": "paragraph 84",
+        "text": "要修的是交接断点，不是再做一个 App"
+      },
+      {
+        "locator": "paragraph 85",
+        "text": "P1 权益解释→执行：64条华住负面评价中，“会员”19条、“权益”5条；另有保留房／退房时间信息冲突。回应：版本化规则库＋R02 有据可查的权益回答。"
+      },
+      {
+        "locator": "paragraph 86",
+        "text": "P2 价格信息→信任：“价格”6条、“杀熟”5条；属于消费者指控与感知，不能直接写成企业存在主观杀熟。回应：R01 先澄清需求，再展示带查询条件和日期的信息。"
+      },
+      {
+        "locator": "paragraph 87",
+        "text": "P3 客户诉求→服务负责人：“客服”10条；锦江为21／64，说明服务不可达的代价。回应：R04 AI 首层指引＋人工接管。"
+      },
+      {
+        "locator": "paragraph 88",
+        "text": "数据挑战：规则与事件分布在 App、小程序、官网、OTA、社媒、门店和评价平台；内部系统整合程度尚未审计。"
+      },
+      {
+        "locator": "paragraph 89",
+        "text": "管理挑战：留存痛点尚无证据；规模化前必须明确规则负责人、营销同意和隐私要求。"
+      },
+      {
+        "locator": "paragraph 91",
+        "text": "3.2：推荐 AI 技术及理由"
+      },
+      {
+        "locator": "paragraph 92",
+        "text": "四项技术选择各对应一个需求，不是 AI 名词清单"
+      },
+      {
+        "locator": "paragraph 93",
+        "text": "有据可查的 AI 客服｜检索增强生成（RAG）＋规则护栏→R02／P1：检索已审核的权益和品牌资料，返回适用条件、限制、来源与规则日期；无证据时明确拒答。理由：可用小规模已核验语料开展低风险试点。"
+      },
+      {
+        "locator": "paragraph 94",
+        "text": "意图与槽位引擎＋规则优先推荐→R01／P2：先问城市、日期、预算、目的和会员等级，再筛选有来源的酒店目录并解释匹配理由。理由：比直接采用黑箱模型更可控、成本更低；无官方授权接口时不声称实时房价。"
+      },
+      {
+        "locator": "paragraph 95",
+        "text": "服务编排＋客户评价分析器→R04／P3：识别意图与风险，生成结构化人工交接，并汇总评价／对话主题。理由：减少重复分流，但服务案件仍由人负责。"
+      },
+      {
+        "locator": "paragraph 96",
+        "text": "AIGC 内容引擎→R03／仅第三阶段：基于模拟或已同意画像生成复购、升级、召回草稿。理由：后续再验证内容效率；人工审核，不自动发送。"
+      },
+      {
+        "locator": "paragraph 97",
+        "text": "暂不做：新独立 App、生成“实时”价格、自动预订、未经审核的营销发送。"
+      },
+      {
+        "locator": "paragraph 98",
+        "text": "可实施性：复用现有 App／小程序触点；原型可采用 Coze 等托管 Agent 平台；生产连接器仍须 IT、安全和隐私评审。"
+      },
+      {
+        "locator": "paragraph 100",
+        "text": "3.3：CRM 系统整体架构"
+      },
+      {
+        "locator": "paragraph 101",
+        "text": "一个受治理的数据底座、一个 Agent 层、多个现有触点"
+      },
+      {
+        "locator": "paragraph 102",
+        "text": "数据收集（Data Collection）：从现有触点采集经授权的客户事件、交易、权益规则、对话、评价和服务结果。"
+      },
+      {
+        "locator": "paragraph 103",
+        "text": "数据清洗→数据融合（Data Cleansing → Data Fusion）：统一品牌、规则 ID、日期和限制条件；仅在授权匹配规则下处理重复身份。"
+      },
+      {
+        "locator": "paragraph 104",
+        "text": "客户数据库＋数据仓库＋知识库：分别承载运营画像、历史事件和版本化规则，并建立关联。"
+      },
+      {
+        "locator": "paragraph 105",
+        "text": "OLAP→客户分群→客户评分：先做描述性旅程与服务分析，数据就绪后再增加评分。"
+      },
+      {
+        "locator": "paragraph 106",
+        "text": "智能体编排：在意图／槽位、RAG、推荐、下一最佳行动和人工接管之间编排，并执行来源与同意护栏。"
+      },
+      {
+        "locator": "paragraph 107",
+        "text": "客户激活＋学习：输出权益问答、酒店指引、服务工单和一对一营销草稿；结果作为可审查事件回流。"
+      },
+      {
+        "locator": "paragraph 110",
+        "text": "3.4：实施路线与时间安排"
+      },
+      {
+        "locator": "paragraph 111",
+        "text": "分阶段设闸门——先可信规则，再系统整合，最后个性化"
+      },
+      {
+        "locator": "paragraph 112",
+        "text": "第一阶段｜0—3个月｜基础与验证：审计规则、数据和营销同意；指定规则负责人；建立基线；用公开资料与模拟画像验证 R01／R02／R04 并做小范围试点。人员：CRM 负责人、会员运营、IT／数据、客服、隐私及门店代表。退出条件：知识库来源完整、护栏测试通过、基线确认。"
+      },
+      {
+        "locator": "paragraph 113",
+        "text": "第二阶段｜3—6个月｜整合与扩展：接入经授权的客户／事件数据，建立身份规则、数仓、工单流程、评价分析和 OLAP；培训客服与门店，评审后扩展。退出条件：交接日志可靠、数据质量／权限检查通过、运行稳定。"
+      },
+      {
+        "locator": "paragraph 114",
+        "text": "第三阶段｜6—12个月｜个性化与优化：上线分群、评分、下一最佳行动和同意感知的 R03 草稿；开展对照测试并监测 CLV／流失。退出条件：相对基线／对照组测得贡献、未经同意发送为0、形成扩展或停止决策。"
+      },
+      {
+        "locator": "paragraph 115",
+        "text": "顺序理由：规则不一致时，AI 只会放大混乱；试点证明价值后再整合；个性化营销必须先具备合法数据、营销同意和就绪条件。"
+      },
+      {
+        "locator": "paragraph 116",
+        "text": "计划说明：周期为建议窗口，不是华住已确认承诺；是否进入下一阶段由退出条件决定，而非只看日期。"
+      },
+      {
+        "locator": "paragraph 118",
+        "text": "3.5：成本效益与预期 KPI"
+      },
+      {
+        "locator": "paragraph 119",
+        "text": "先投资一个可衡量的试点"
+      },
+      {
+        "locator": "paragraph 120",
+        "text": "一次性成本：规则梳理、数据映射／清洗、连接器与流程设计、原型配置、测试和培训。"
+      },
+      {
+        "locator": "paragraph 121",
+        "text": "持续成本：Agent 平台／大模型调用、托管与监控、知识库维护、人工客服／审核、安全隐私和变更管理。"
+      },
+      {
+        "locator": "paragraph 122",
+        "text": "成本控制：复用现有触点、小范围试点、推荐先用规则、只检索必要上下文、按“安全解决会话”核算单位成本。"
+      },
+      {
+        "locator": "paragraph 123",
+        "text": "收益来源：释放人工处理复杂案件的服务产能、缩短人工审核后的内容制作时间，以及经测量的转化／留存增量贡献毛利；不能把收入当收益。"
+      },
+      {
+        "locator": "paragraph 124",
+        "text": "体验与信任：客户满意度、权益回答准确率、人工交接成功率；无来源断言和虚构实时信息目标为0。"
+      },
+      {
+        "locator": "paragraph 125",
+        "text": "业务结果：转化率、复购率、客户留存率、流失率和客户终身价值；先建基线再定目标。"
+      },
+      {
+        "locator": "paragraph 126",
+        "text": "效率与合规：首次响应时间、单次解决会话成本、人工审核周转时间；未经同意发送目标为0。"
+      },
+      {
+        "locator": "paragraph 127",
+        "text": "KPI 定义与成本模型："
+      },
+      {
+        "locator": "paragraph 129",
+        "text": "Part 4: Prototype Design (10 slides)"
+      },
+      {
+        "locator": "paragraph 130",
+        "text": "Members 5, 6 and 7"
+      },
+      {
+        "locator": "paragraph 131",
+        "text": "Member 5: Prototype design and business requirements (3 slides)"
+      },
+      {
+        "locator": "paragraph 132",
+        "text": "Member 5  Jade"
+      },
+      {
+        "locator": "paragraph 133",
+        "text": "4.1 Prototype Background and Design Objectives"
+      },
+      {
+        "locator": "paragraph 134",
+        "text": "The H Rewards AI CRM Assistant is designed to improve existing customer touchpoints in the H"
+      },
+      {
+        "locator": "paragraph 135",
+        "text": "Rewards App and WeChat Mini Program, rather than create a separate application. Its target users"
+      },
+      {
+        "locator": "paragraph 136",
+        "text": "are business and leisure travelers, loyalty members, customers seeking assistance, and CRM"
+      },
+      {
+        "locator": "paragraph 137",
+        "text": "marketing staff."
+      },
+      {
+        "locator": "paragraph 138",
+        "text": "P1 – Membership benefit inconsistency (R02): The older help page conflicts with the handbook"
+      },
+      {
+        "locator": "paragraph 139",
+        "text": "effective 4 November 2026. In Member 2’s test, the existing assistant Hua Xiao Er returned"
+      },
+      {
+        "locator": "paragraph 140",
+        "text": "suggested topics instead of directly answering a Gold breakfast question. Objective: improve"
+      },
+      {
+        "locator": "paragraph 141",
+        "text": "information reliability and trust."
+      },
+      {
+        "locator": "paragraph 142",
+        "text": "P2 – Perceived price inconsistency (R01): The Shenzhen booking test on 29 November identified"
+      },
+      {
+        "locator": "paragraph 143",
+        "text": "inconsistent price filtering and out-of-district suggestions. Objective: simplify hotel selection and"
+      },
+      {
+        "locator": "paragraph 144",
+        "text": "improve booking confidence."
+      },
+      {
+        "locator": "paragraph 145",
+        "text": "P3 – Customer service accessibility (R04): The review analysis identified difficulty reaching"
+      },
+      {
+        "locator": "paragraph 146",
+        "text": "support. Objective: provide initial guidance and prepare human handover when necessary. R03"
+      },
+      {
+        "locator": "paragraph 147",
+        "text": "(personalized marketing) is a Phase 3 opportunity, not a validated retention problem."
+      },
+      {
+        "locator": "paragraph 148",
+        "text": "Sources: Group 13, Sections 2.2–2.3, 2.5, 2.7, 2.10, 2.15 and 3.1; Lectures 4 (Customer Journey Analysis) and 5 (Agentic CRM)."
+      },
+      {
+        "locator": "paragraph 150",
+        "text": "4.2 Core Function Design"
+      },
+      {
+        "locator": "paragraph 151",
+        "text": "R01 – Intelligent Hotel Recommendation: Collect city, district, dates, budget, purpose, tier and"
+      },
+      {
+        "locator": "paragraph 152",
+        "text": "preferences; clarify missing fields and filter the verified catalogue using rules. Return suitable"
+      },
+      {
+        "locator": "paragraph 153",
+        "text": "options, matching reasons and dated sources. Never present historical prices as live rates."
+      },
+      {
+        "locator": "paragraph 154",
+        "text": "R02 – Membership Benefit Q&A: Identify the tier, inquiry and booking conditions. Use"
+      },
+      {
+        "locator": "paragraph 155",
+        "text": "retrieval-augmented generation (RAG) to retrieve the latest verified rules. Return a direct answer"
+      },
+      {
+        "locator": "paragraph 156",
+        "text": "with eligibility, restrictions, source and effective date; activate R04 if evidence is insufficient."
+      },
+      {
+        "locator": "paragraph 157",
+        "text": "R03 – Personalized Marketing: Use simulated profiles, stay history, preferences, channel and"
+      },
+      {
+        "locator": "paragraph 158",
+        "text": "consent. Apply Customer Segmentation and rule-based Next-Best-Action (NBA) to generate"
+      },
+      {
+        "locator": "paragraph 159",
+        "text": "one-to-one AIGC marketing drafts. Block generation without confirmed consent; require human"
+      },
+      {
+        "locator": "paragraph 160",
+        "text": "approval and never send automatically. Classroom simulation only; commercial activation in Phase"
+      },
+      {
+        "locator": "paragraph 161",
+        "text": "3."
+      },
+      {
+        "locator": "paragraph 162",
+        "text": "R04 – Service Guidance & Human Handover: Identify unresolved disputes, unsupported requests"
+      },
+      {
+        "locator": "paragraph 163",
+        "text": "and real-time data needs. Provide verified guidance or official support channels and prepare a"
+      },
+      {
+        "locator": "paragraph 164",
+        "text": "structured handover summary; do not claim a ticket was submitted."
+      },
+      {
+        "locator": "paragraph 165",
+        "text": "Data and guardrails: Verified hotel catalogue, version-controlled membership knowledge base, and"
+      },
+      {
+        "locator": "paragraph 166",
+        "text": "6–10 simulated profiles with interaction records. Obtain consent before accessing device location."
+      },
+      {
+        "locator": "paragraph 167",
+        "text": "No invented live prices, availability or benefits."
+      },
+      {
+        "locator": "paragraph 168",
+        "text": "Sources: Group 13, Sections 2.7, 2.15 and 3.2–3.4; Lectures 5–8 (Agentic CRM, Data Engineering, Marketing"
+      },
+      {
+        "locator": "paragraph 169",
+        "text": "Engineering and AIGC Marketing)."
+      },
+      {
+        "locator": "paragraph 171",
+        "text": "4.3 User Scenarios and Workflow"
+      },
+      {
+        "locator": "paragraph 172",
+        "text": "Workflow: User input → intent recognition → information and consent checks → function selection"
+      },
+      {
+        "locator": "paragraph 173",
+        "text": "→ retrieval or rule-based processing → controlled output → human review or handover if needed."
+      },
+      {
+        "locator": "paragraph 174",
+        "text": "R01 – Hotel search: A Star member requests Shenzhen Futian, 11–12 December 2026, one adult,"
+      },
+      {
+        "locator": "paragraph 175",
+        "text": "budget RMB 350. Clarify missing preferences and show HanTing Huazhong Park as a potential"
+      },
+      {
+        "locator": "paragraph 176",
+        "text": "candidate (RMB 308 advance-purchase rate observed on 29 November 2026). Refer to the official"
+      },
+      {
+        "locator": "paragraph 177",
+        "text": "booking channel for current price and availability."
+      },
+      {
+        "locator": "paragraph 178",
+        "text": "R02 – Benefit inquiry: A Gold member asks about breakfast and late check-out. According to the"
+      },
+      {
+        "locator": "paragraph 179",
+        "text": "handbook effective 4 November 2026, Gold lists one free breakfast and check-out until 14:00,"
+      },
+      {
+        "locator": "paragraph 180",
+        "text": "subject to property and membership conditions. Cite the rule and clarify the booking details."
+      },
+      {
+        "locator": "paragraph 181",
+        "text": "R03 – Reactivation: A simulated Gold business traveler last stayed 120 days ago and has"
+      },
+      {
+        "locator": "paragraph 182",
+        "text": "marketing consent. A proposed 90-day inactivity rule triggers a draft: “Planning your next business"
+      },
+      {
+        "locator": "paragraph 183",
+        "text": "trip? Explore H Rewards hotels suited to your preferences.” Human approval is required."
+      },
+      {
+        "locator": "paragraph 184",
+        "text": "R04 – Service dispute: A Gold member reports a refused breakfast benefit. Check the applicable"
+      },
+      {
+        "locator": "paragraph 185",
+        "text": "rule and booking conditions; summarize the issue for human support and provide an official contact"
+      },
+      {
+        "locator": "paragraph 186",
+        "text": "route. No claim of resolution or actual handover."
+      },
+      {
+        "locator": "paragraph 187",
+        "text": "Acceptance criteria: Ask for missing fields; respect location and budget; cite current rules and date"
+      },
+      {
+        "locator": "paragraph 188",
+        "text": "historical prices; acknowledge unsupported information; block marketing without consent; prepare"
+      },
+      {
+        "locator": "paragraph 189",
+        "text": "human handover for unresolved disputes. These are expected behaviors, not completed test results."
+      },
+      {
+        "locator": "paragraph 190",
+        "text": "Sources: Group 13, Sections 2.2–2.3, 2.7, 2.15 and 3.4; Personal Member Handbook (effective 4 November 2026, as reported by Member 2, E34–E37); Lectures 2, 4, 5 and 7."
+      },
+      {
+        "locator": "paragraph 191",
+        "text": "Member 6: AI agent development and implementation (4 slides)"
+      },
+      {
+        "locator": "paragraph 192",
+        "text": "Member 6   Li Yujia"
+      },
+      {
+        "locator": "paragraph 193",
+        "text": "4.4"
+      },
+      {
+        "locator": "paragraph 195",
+        "text": "4.5"
+      },
+      {
+        "locator": "paragraph 197",
+        "text": "4.6"
+      },
+      {
+        "locator": "paragraph 199",
+        "text": "4.7"
+      },
+      {
+        "locator": "paragraph 201",
+        "text": "Member 7: Prototype testing and presentation (3 slides)"
+      },
+      {
+        "locator": "paragraph 202",
+        "text": "Member 7   Lin Houzhen"
+      },
+      {
+        "locator": "paragraph 203",
+        "text": "4.8"
+      },
+      {
+        "locator": "paragraph 205",
+        "text": "4.9"
+      },
+      {
+        "locator": "paragraph 207",
+        "text": "4.10"
+      },
+      {
+        "locator": "paragraph 209",
+        "text": "Part 5: Summary & Conclusion (3 slides)"
+      },
+      {
+        "locator": "paragraph 210",
+        "text": "Member 1  Hu Yu"
+      },
+      {
+        "locator": "paragraph 211",
+        "text": "5.1"
+      },
+      {
+        "locator": "paragraph 213",
+        "text": "5.2"
+      },
+      {
+        "locator": "paragraph 215",
+        "text": "5.3"
+      },
+      {
+        "locator": "paragraph 217",
+        "text": "Part 6: Appendix (1–2 slides recommended)"
+      },
+      {
+        "locator": "paragraph 218",
+        "text": "负责人：Member 1  Hu Yu"
+      },
+      {
+        "locator": "paragraph 219",
+        "text": "6.1"
+      },
+      {
+        "locator": "paragraph 221",
+        "text": "6.2"
+      },
+      {
+        "locator": "paragraph 223",
+        "text": "|（注：部分内容由豆包工作 AI 生成）"
+      },
+      {
+        "locator": "table 1, row 1",
+        "text": "页面 | 上屏内容"
+      },
+      {
+        "locator": "table 1, row 2",
+        "text": "2.8\n客户评价 | 标题：正面评价证明硬件实力，规则模糊才是硬伤\n• 样本：华住会 999 条（2017-08 至 2026-11），1–3★ 共 64 条占 6.4%；评分 4.93 / 约 71 万条评分。\n• 编码：承接分工文件的七个主题。负面集中在权益兑现 13、门店体验 11、预订路径 11、服务响应 9、价格 7、权益理解 5、品牌认知 1（弱）。\n• 陷阱：5★ 内容都在夸某一家门店，不评价 App，所以评分不能当作满意度证据。\n原话：「会员使用权益不给用」（2026-11-16）；「金卡取消订单不给退，还不给开发票」（2026-11-22）。\n视觉：右侧华住负面词云 + 左侧主题条形图。"
+      },
+      {
+        "locator": "table 2, row 1",
+        "text": "2.9\n旅程地图 | 标题：旅程断点\n认知：社媒种草、品牌广告 · App/公众号/OTA/门店招牌 · 需求是分清品牌档次 · 痛点：品牌认知模糊，仅 1 条，标为弱证据 · 回应：品牌介绍页。\n考虑：比价、看位置 · 搜索、地图、OTA、评价内容 · 需求是价格可信 · 痛点：价格不一致与杀熟，价格 6 / 杀熟 5 · 回应：筛选器、价格保障（被评价质疑失效）。\n预订：下单、用券与积分、改退 · App/小程序/会员中心/400 电话 · 需求是权益限制清楚 · 痛点：权益不给用 19、积分 6、取消订单 9 · 回应：规则页 + 人工个案处理。\n入住：到店、前台核验等级、提需求 · 前台/门店/在线客服 · 需求是承诺兑现 · 痛点：硬件 16、前台口径不一 6、客服难达 10 · 回应：门店 SOP、区域客服。\n留存：复购、保级、沉默 · 推送/短信/会员日 · 需求是被理解 · 痛点：无已证实痛点（T09/T10 已删除）· 回应：群发券。\n断裂 A：规则写在 App，执行在前台。断裂 B：问题处理完，没有回流动作。\n关键时刻：预订页权益展示 · 前台等级核验 · 退款与开票请求。"
+      },
+      {
+        "locator": "table 3, row 1",
+        "text": "2.10\n客户痛点 | 标题：从客户痛点定位项目的产品用途\nP1 权益解释与执行不一致 · 预订→入住 · 信任 · 证实 · 华住会员 19、权益 5、金卡 5 条；锦江会员 7、积分 6；另有小红书定性观察。\nP2 价格不一致与杀熟 · 考虑→预订 · 信任 · 证实 · 价格 6、杀熟 5。\nP3 服务入口不可达 · 入住→留存 · 服务体验 · 证实 · 锦江客服 21/64（33%）、人工 6；华住客服 10。\nP4 退改、开票、注销摩擦 · 预订→售后 · 选择效率 · 证实 · 华住取消 9；锦江开票 3、退款 3、注销。\nP5 门店硬件与服务落差 · 入住 · 服务体验 · 证实 · 房间 16、隔音 2、早餐 4。\nP6 积分规则与兑换壁垒 · 预订→留存 · 复购 · 证实 · 两家各 6 条。\nP7 品牌认知模糊 · 认知 · 选择效率 · 弱（1 条）· 仅因 2.1/2.4 已覆盖该主题而保留。\n只有 P1–P3 进入 Part 3 与 Part 4：证据强、影响信任或体验、且可被 Agent 解决。"
+      },
+      {
+        "locator": "table 4, row 1",
+        "text": "2.11\n改善机会 | 标题：我们的助手能做什么？\nP1 → 权益检索与解释：知识库回答，带规则来源、限制条件、资料日期；无法确认时明确说明。\nP2 → 需求澄清与价格透明：先追问城市、日期、预算、目的、等级；价格只给查询条件与日期，不当实时价。\nP3 → 服务分流：AI 首层回答，接不住按类型转人工或开工单，并给预计响应时间。\nP4 → 流程自助：退改、开票、注销做成可查询步骤，而不是只能打电话。\nP5 → 反馈分流：评价与对话按主题归类，直推门店工单，形成整改清单。\nP6 → 积分解释与推荐：怎么攒、能换什么、有效期在哪查。\nP7 → 品牌导购与生命周期营销，仅 Phase 3。\n根据梳理数据总结的证据强度确定功能优先级。"
+      },
+      {
+        "locator": "table 5, row 1",
+        "text": "2.12\n竞品｜锦江 | 标题：与锦江相比，我们哪里做得更好，哪里做得更差？\n• 评分 4.63 / 约 2.13 万条评分，约为华住的 1/33；采集 400 条，已接近接口上限。\n• 负面占比 16.0%，是华住 6.4% 的 2.5 倍。\n• 负面第一词是客服：21/64（33%），另有 人工 6、排队、验证码、注册、开票、注销。\n• 华住没有的基础功能投诉：锦江 开票 3、注销、退款 3。\n• 判断：华住的缺口是讲清规则，锦江的缺口是根本找不到人。\n原话：「排队永远二百多人，切人工很费劲」（2026-07-04）；「APP 不能开发票」（2026-06-26）；「注销都不让注销」（2026-06-10）；「地图显示襄阳东站附近，实际 15 公里」（2026-06-25）。\n边界：仅基于 App Store 评价与公开页面；品牌矩阵与权益细则以 2.7 为准，需官网核实后再上屏。\n视觉：锦江负面词云，版式与 2.8 一致。"
+      },
+      {
+        "locator": "table 6, row 1",
+        "text": "2.14\nSWOT | 标题：我们的机会\nS1 规模与渗透：约 71 万 vs 2.13 万条评分，约 33 倍。\nS2 品牌矩阵与覆盖：汉庭、全季、桔子均在评价中出现。\nS3 基础功能完备：无开票、注销类投诉。\nS4 权益成文：等级、权益、限制见 2.7 事实表。\nW1 权益解释与执行不一致：会员 19、权益 5、金卡 5。\nW2 价格一致性受损：价格 6、杀熟 5。\nW3 服务依赖人工个案：客服 10、电话 8。\nO1 AI 权益问答窗口：小红书大量会员互换金卡、向陌生人问权益——定性观察，非结构样本。\nO2 竞品服务短板：锦江客服占其负面 33%。\nO3 生命周期营销空白：规划性机会，尚无证据，已标注。\nT1 锦江追赶与价格战 · T2 OTA 分流（携程/飞猪/同程）· T3 差评放大（单条 1★ 即点名改用竞品）· T4 营销同意与隐私合规。\n战略：目的是让现在的app更会解决客户痛点，不需要做新的app。"
+      },
+      {
+        "locator": "table 7, row 1",
+        "text": "2.15\n需求映射 | 标题：贯穿全案的需求映射\nR01 酒店推荐 · 来源 P2、P7 · 酒店品牌目录（含资料链接与采集日期）· 任务：说出城市、日期、预算、目的、等级，缺字段追问 · 测试：完整/缺城市/预算不匹配 · 负责人 成员5–6 · 指标：任务完成率、理由接受率。\nR02 权益解答 · P1、P6 · 权益知识库（doc_id/等级/权益/限制/来源/摘录）· 任务：问某等级权益是否适用、有何限制 · 测试：有规则/有例外/未收录 · 负责人 成员6 · 指标：回答准确率、无来源断言 0。\nR03 个性化营销 · 第三阶段规划，非证据驱动 · 模拟会员表（6–10 画像）+ 互动事件 · 任务：生成复购/升级/召回草稿 · 测试：同意/未同意/不同生命周期 · 负责人 成员6 · 指标：草稿可用率、未经同意发送 0。\nR04 兜底与边界 · P3、P4 · 流程步骤清单、官方渠道入口 · 任务：面对实时房价、房态、开票、注销给出边界与下一步 · 负责人 成员7 · 指标：兜底触发准确率、编造实时信息 0。\n与 4.1–4.10 共用编号；测试口径归成员 7，本页不重复定义。"
+      },
+      {
+        "locator": "table 8, row 1",
+        "text": "KPI | 操作化定义 | 主要关联 | 目标规则"
+      },
+      {
+        "locator": "table 8, row 2",
+        "text": "客户满意度\nCustomer Satisfaction（CSAT） | 满意回答数÷有效问卷回答数。固定量表，并始终按同一口径报告满意客户占比。 | P1—P3／服务 | 先建基线"
+      },
+      {
+        "locator": "table 8, row 3",
+        "text": "转化率\nConversion Rate | 完成预订数÷合格的推荐会话数。在生产预订接口接入前，只能单独报告推荐任务完成率或预订意向，不能把它写成实际转化。 | P2／R01 | 先建基线"
+      },
+      {
+        "locator": "table 8, row 4",
+        "text": "复购率\nRepeat Purchase Rate | 统计期内至少有两次合格预订的客户数÷同期至少有一次合格预订的去重客户数。 | 第三阶段／R03 | 先建基线"
+      },
+      {
+        "locator": "table 8, row 5",
+        "text": "客户留存率\nCustomer Retention Rate | （期末客户数－期内新增客户数）÷期初客户数；必须固定合格客户的定义。 | 第三阶段／R03 | 先建基线"
+      },
+      {
+        "locator": "table 8, row 6",
+        "text": "流失率\nChurn Rate | 期内被判定为流失的客户数÷期初合格客户数；测量前先定义不活跃和预订时间窗口。 | 第三阶段／R03 | 先建基线"
+      },
+      {
+        "locator": "table 8, row 7",
+        "text": "客户终身价值\nCustomer Lifetime Value | 客户关系期内的预期贡献毛利，减去获客与服务成本。须说明留存、频次、毛利率和折现假设，不能用收入替代毛利。 | 第三阶段／价值 | 情景估算"
+      },
+      {
+        "locator": "table 8, row 8",
+        "text": "权益回答准确率 | 在已批准测试集中判定正确的权益回答数÷已评估权益回答数；来源覆盖率和异常处理单独记录。 | P1／R02 | 约定测试集目标"
+      },
+      {
+        "locator": "table 8, row 9",
+        "text": "人工交接成功率 | 被人工／服务队列接收且附有可用结构化摘要的交接数÷全部已发起交接数。 | P3／R04 | 先建基线"
+      },
+      {
+        "locator": "table 8, row 10",
+        "text": "护栏指标 | 统计评估期内无来源事实断言、虚构实时房价／房态，以及未经同意发送的次数。 | R01—R04 | 目标为0"
+      }
+    ]
+  },
+  {
+    "file": "MKT6013_Member3_Part2B_SlideScript_and_Voiceover.docx",
+    "entries": [
+      {
+        "locator": "paragraph 1",
+        "text": "MKT6013 CRM PROJECT 2  |  H REWARDS AI CRM ASSISTANT"
+      },
+      {
+        "locator": "paragraph 2",
+        "text": "Member 3 Execution Package: Part 2B Journey, Pain Points, Competitor Analysis, SWOT & Requirement Traceability"
+      },
+      {
+        "locator": "paragraph 3",
+        "text": "Slide-by-Slide Script (Slides 2.8 – 2.15) — English Version and 中文版"
+      },
+      {
+        "locator": "paragraph 4",
+        "text": "Prepared for Huazhu Group / H Rewards AI Travel & Membership Assistant Proposal"
+      },
+      {
+        "locator": "paragraph 5",
+        "text": "Version v2 ｜ 2026-11-29 ｜ Supersedes the earlier Part 2B content draft"
+      },
+      {
+        "locator": "paragraph 6",
+        "text": "1. Scope & Core Responsibilities (Member 3 — Part 2B)"
+      },
+      {
+        "locator": "paragraph 7",
+        "text": "Assigned Section: Part 2B – Analysis & Outputs, 8 slides inside the 15-slide Part 2 (total deck 35 slides)."
+      },
+      {
+        "locator": "paragraph 8",
+        "text": "Slides Owned: 2.8 Customer reviews · 2.9 Journey map · 2.10 Pain points · 2.11 CRM opportunity matrix · 2.12 Competitor · 2.13 CRM strategy comparison · 2.14 SWOT · 2.15 Requirement traceability."
+      },
+      {
+        "locator": "paragraph 9",
+        "text": "Fixed decision (2026-11-29): P1 benefit execution, P2 price consistency and P3 service reachability are locked as the three pains that feed Part 3 and Part 4. They must not be re-numbered from here on."
+      },
+      {
+        "locator": "paragraph 10",
+        "text": "Data Ownership: 999 Huazhu and 400 Jinjiang App Store reviews, coded into seven retained themes; both word clouds supplied as PNG (1600 × 1058)."
+      },
+      {
+        "locator": "paragraph 11",
+        "text": "Shared Evidence Repository: co-maintained with Member 2 — every quotation below carries its review date so it can be traced in the raw review tables."
+      },
+      {
+        "locator": "paragraph 12",
+        "text": "Slide-by-Slide Deliverables (Slides 2.8 – 2.15)"
+      },
+      {
+        "locator": "paragraph 14",
+        "text": "2. Evidence Base, Coding Scheme and Scope Reductions"
+      },
+      {
+        "locator": "paragraph 17",
+        "text": "3. Part 2B Slide Scripts — English Version"
+      },
+      {
+        "locator": "paragraph 18",
+        "text": "Format: one row per slide. The middle column is the on-screen text; the right column is the 30-second voiceover (about 100–110 words, matching a 7-person, 30-minute pitch)."
+      },
+      {
+        "locator": "paragraph 21",
+        "text": "4. Part 2B 页面脚本 — 中文版"
+      },
+      {
+        "locator": "paragraph 23",
+        "text": "5. Pre-Submission Checklist / 提交前检查清单"
+      },
+      {
+        "locator": "paragraph 25",
+        "text": "附件：词云图，评价爬取见独立表格"
+      },
+      {
+        "locator": "table 1, row 1",
+        "text": "Slide | Analysis Work | Expected Deliverable"
+      },
+      {
+        "locator": "table 1, row 2",
+        "text": "2.8 | Code 128 negative reviews into seven themes; separate rating effect from complaint content. | Theme distribution, negative word cloud (Huazhu), three conclusions."
+      },
+      {
+        "locator": "table 1, row 3",
+        "text": "2.9 | Build the five-stage map; align touchpoints with Member 2's 2.5 and benefits with 2.7. | One-page journey map with two break points and three moments of truth."
+      },
+      {
+        "locator": "table 1, row 4",
+        "text": "2.10 | Rank pains by impact, evidence strength and Agent-addressability; label assumptions. | Seven-row priority table; P1–P3 locked."
+      },
+      {
+        "locator": "table 1, row 5",
+        "text": "2.11 | Convert pains into CRM measures; sequence by evidence, not by technology. | Pain-to-measure matrix with data dependencies."
+      },
+      {
+        "locator": "table 1, row 6",
+        "text": "2.12 | Profile Jinjiang on App Store evidence only; keep one competitor. | Quantified comparison plus four quotation-backed observations."
+      },
+      {
+        "locator": "table 1, row 7",
+        "text": "2.13 | Compare the client and competitor on the five guideline dimensions. | Five-dimension table, fact and judgement separated per cell."
+      },
+      {
+        "locator": "table 1, row 8",
+        "text": "2.14 | Derive SWOT from coded evidence; mark qualitative-only inputs. | Four-quadrant table and one strategic sentence."
+      },
+      {
+        "locator": "table 1, row 9",
+        "text": "2.15 | Map P1–P3 into testable requirements R01–R04 with data and metrics. | Requirement traceability table, shared numbering with 4.1–4.10."
+      },
+      {
+        "locator": "table 2, row 1",
+        "text": "Item | Detail"
+      },
+      {
+        "locator": "table 2, row 2",
+        "text": "Huazhu sample | 999 unique reviews, App Store China, mostRecent + mostHelpful × 10 pages, 2017-08 to 2026-11, 64 negative (1★ 54 / 2★ 3 / 3★ 7, 6.4% of sample); store rating 4.93 on ~710k ratings."
+      },
+      {
+        "locator": "table 2, row 3",
+        "text": "Jinjiang sample | 400 unique reviews, same method, 2017-08 to 2026-10, 64 negative (1★ 58 / 2★ 2 / 3★ 4, 16.0% of sample); store rating 4.63 on ~21.3k ratings."
+      },
+      {
+        "locator": "table 2, row 4",
+        "text": "Retained themes | T01 Brand awareness ambiguity · T03 Price & value · T04 Benefit comprehension · T05 Benefit fulfilment · T06 Booking path friction · T07 On-property experience · T08 Service response & after-sales."
+      },
+      {
+        "locator": "table 2, row 5",
+        "text": "Removed themes | T02 (selection cost, 0 reviews) · T09 (tier growth & retention, 0 reviews, not covered by Member 2's 2.1–2.7) · T10 (engagement & win-back, 0 reviews, not covered by 2.1–2.7). Removed under an evidence-first rule: no evidence, no slide claim."
+      },
+      {
+        "locator": "table 2, row 6",
+        "text": "Consequence of removal | The Retention stage carries no evidenced pain point. It stays on the journey map as a labelled blank, not as a claim. Brand awareness (T01) is retained with a single review and flagged as weak evidence, because Member 2's 2.1 and 2.4 already cover brand tiers and awareness-stage analysis."
+      },
+      {
+        "locator": "table 2, row 7",
+        "text": "Evidence strength rule | Confirmed = at least three independent reviews point to the same issue, or an official rule corroborates it. Assumption = one quotation or an inference. The two are never merged in the same column."
+      },
+      {
+        "locator": "table 2, row 8",
+        "text": "Metric discipline | Word frequency = token count after segmentation (used in word clouds). Review count = number of reviews containing the term (used in tables). For example, \"member\" is 31 by frequency but 19 by review count in Huazhu's negative set."
+      },
+      {
+        "locator": "table 2, row 9",
+        "text": "Collection date | All reviews pulled 2026-11-29. Any price, tier or benefit condition shown on screen must carry a query date or a rule source."
+      },
+      {
+        "locator": "table 3, row 1",
+        "text": "Slide | On-Screen Content | Voiceover (≈30 seconds)"
+      },
+      {
+        "locator": "table 3, row 2",
+        "text": "2.8\nCustomer reviews | Headline: 1,400 reviews say the complaint is rules, not rooms\n• Sample: 999 Huazhu reviews, Aug 2017–Nov 2026; 64 one-to-three-star (6.4%); rating 4.93 on ~710k ratings.\n• Coding: seven retained themes. Negative reviews concentrate in benefit fulfilment (13), on-property experience (11), booking path (11), service response (9), price (7), benefit comprehension (5), brand awareness (1, weak).\n• Reading: the largest words are member, room, booking, service desk, points — the complaint is not a bad stay but rules left unexplained and executed inconsistently.\n• Trap: five-star text praises individual hotels, not the app. The rating cannot be used as satisfaction evidence.\nQuotes: \"Member benefits, they simply refuse to apply them\" (2026-11-16); \"Gold card cancelled the booking, no refund, no invoice\" (2026-11-22).\nVisual: Huazhu negative word cloud (right) + theme bar chart (left). | \"We pulled 999 Huazhu reviews and 400 from Jinjiang, then coded every one-to-three-star review into seven themes. Huazhu's rating is 4.93 — but look at the five-star text: it praises individual hotels, not the app. The real complaints sit in membership, benefits, points and cancellations. It is not that the stay was bad; it is that the rules were never explained clearly, and execution differs by desk.\""
+      },
+      {
+        "locator": "table 3, row 3",
+        "text": "2.9\nJourney map | Headline: The journey breaks twice — rule to execution, service to silence\nTouchpoints per stage: social, OTA and signage → search, map and OTA → app, mini-program and hotline → desk, property and in-app service → push, SMS and member days.\nAwareness — brand ambiguity, 1 review (weak); response: brand pages.\nConsideration — price inconsistent and higher for members (price 6 / price-gouging 5); response: filters, price guarantee questioned in reviews.\nBooking — benefit denial 19, points 6, cancellation 9; response: rule pages plus case-by-case hotline.\nStay — hardware 16, desk inconsistency 6, unreachable service desk 10; response: property SOP.\nRetention — no evidenced pain (T09 and T10 removed); response: mass coupons.\nBreak A: rules written in the app, executed at the desk.\nBreak B: issues closed without follow-through.\nMoments of truth: benefit display on the booking page · tier check at the desk · refund and invoice requests. | \"Five stages, and the real failures sit in two handovers. Booking to stay: the rule is written in the app but executed at the front desk, so members hear two different answers. Stay to retention: the complaint is closed, then nothing happens — no follow-up, no reason to come back. We deliberately keep retention empty rather than invent a pain point; the blank is honest. The prototype therefore targets only three moments of truth: benefit display, requirement clarification, and issue routing.\""
+      },
+      {
+        "locator": "table 3, row 4",
+        "text": "2.10\nPain points | Headline: Six confirmed pains, one weak — and only three deserve the build\nP1 Benefit explanation and execution inconsistent · booking→stay · trust · confirmed · member 19, benefit 5, gold card 5 reviews; Jinjiang member 7, points 6; plus qualitative Xiaohongshu observation.\nP2 Price inconsistency and price-gouging · consideration→booking · trust · confirmed · price 6, price-gouging 5.\nP3 Service desk unreachable · stay→retention · service experience · confirmed · Jinjiang service desk 21 of 64 (33%), manual agent 6; Huazhu service desk 10.\nP4 Change, refund, invoice and account closure friction · booking→after-sales · efficiency · confirmed · Huazhu cancellations 9; Jinjiang invoice 3, refund 3, closure.\nP5 On-property hardware and service gap · stay · service experience · confirmed · room 16, soundproofing 2, breakfast 4.\nP6 Points rules and redemption barriers · booking→retention · repeat purchase · confirmed · points 6 on both sides.\nP7 Brand awareness ambiguity · awareness · efficiency · weak (1 review) · retained only because 2.1/2.4 already cover it.\nOnly P1–P3 enter Part 3 and Part 4: strong evidence, trust or experience impact, and Agent-addressable. | \"Seven pains, six confirmed, one weak. The first three are locked: benefit execution, price inconsistency, and a service desk you cannot reach. What they have in common is that a layer which speaks the rules and cites its source can absorb them — you do not need another hotline. The brand-awareness point stays but is flagged, because a single review is not enough to build on.\""
+      },
+      {
+        "locator": "table 3, row 5",
+        "text": "2.11\nOpportunity matrix | Headline: From complaint to countermeasure — five moves, sequenced by evidence\nP1 → Benefit retrieval and explanation: knowledge-base answers with rule source, restrictions and document date; state clearly when a rule cannot be confirmed.\nP2 → Requirement clarification and price transparency: ask for city, dates, budget, purpose and tier first; show price with query conditions and query date, never as live availability.\nP3 → Service routing: answer at the AI layer, then hand over to a human or raise a ticket with an expected response time.\nP4 → Process self-service: change, refund, invoice and closure steps made queryable instead of phone-only.\nP5 → Feedback routing: classify reviews and conversations into property tickets, forming a rectification list.\nP6 → Points explanation and recommendation: how to earn, what they redeem, where expiry is stated.\nP7 → Brand guidance and lifecycle marketing, Phase 3 only.\nSequence follows evidence strength, not technical novelty. | \"These are not six features standing in parallel. They form one chain: clarify what the member is actually asking, match the recommendation to the request, then route whatever cannot be answered. Marketing and brand guidance sit in Phase 3 because their evidence has not reached build strength yet. That ordering is the roadmap, and it is also the reason the prototype only shows three functions plus a fallback.\""
+      },
+      {
+        "locator": "table 3, row 6",
+        "text": "2.12\nCompetitor | Jinjiang | Headline: Jinjiang's gap is reachability, not rules\n• Rating 4.63 on ~21.3k ratings, roughly one thirty-third of Huazhu's volume; 400 reviews collected, close to the API ceiling.\n• Negative share 16.0% versus Huazhu's 6.4% — 2.5 times denser.\n• First negative keyword is the service desk: 21 of 64 (33%), plus manual agent 6, queueing, verification codes, account registration, invoicing and closure.\n• Base-function complaints absent at Huazhu: invoice 3, account closure, refund 3.\n• Reading: Huazhu's gap is explaining rules; Jinjiang's is reaching a human at all.\nQuotes: \"Queueing always 200-plus, transferring to a human is painful\" (2026-07-04); \"The app cannot issue an invoice\" (2026-06-26); \"Can't even close the account\" (2026-06-10); \"Hotel shown near the station, actually 15 km away\" (2026-06-25).\nBoundary note: App Store evidence and public pages only; brand portfolio and benefit rules follow 2.7 and require official verification before on-screen use.\nVisual: Jinjiang negative word cloud, same layout as 2.8. | \"One competitor only, as the brief requires: Jinjiang. Its rating is 4.63, seemingly close to ours, but its negative density is two and a half times higher and its first complaint is the service desk — queues of two hundred, no human in sight. So the two gaps are not on the same layer. Huazhu needs its rules explained consistently; Jinjiang needs someone to answer at all. That difference is exactly where our proposal positions itself.\""
+      },
+      {
+        "locator": "table 3, row 7",
+        "text": "2.13\nStrategy comparison | Headline: Same five dimensions, two different holes\n① Benefit comprehension — Huazhu: complete benefit system (2.7) but \"member\" is the top negative word, 19 reviews → expression gap. Jinjiang: member 7, points 6, main complaint is that nobody explains → reachability gap.\n② Booking path — Huazhu: path complete, complaints on price 6 and cancellations 9 → trust gap. Jinjiang: login, verification code, wrong map location → product stability gap.\n③ Service entry — Huazhu: hotline plus in-app service, case-by-case handling, service desk 10 → entry exists but relies on manual work. Jinjiang: service desk 21 of 64 → entry nominal, effectively dead.\n④ Personalised interaction — Huazhu: mass coupons, no segmentation evidence → to be verified on walk-through. Jinjiang: same, plus ad and push complaints → shared blank.\n⑤ After-sales — Huazhu: manual case handling, no invoice or closure complaints → process exists, slow. Jinjiang: invoice 3, closure, refund 3 → process itself missing.\nClosing: on the same AI benefit assistant, Huazhu earns consistency; Jinjiang would only earn reachability. | \"Five dimensions, compared cell by cell. On benefit comprehension, Huazhu has rules that insiders cannot explain consistently; Jinjiang has rules with nobody to explain them. On booking, Huazhu's path works but price trust is damaged, while Jinjiang still has to fix its product. On service entry, Jinjiang's entry exists in name and fails in practice. Line four is greyed out on purpose — we have not walked it through yet, and we would rather show the gap than guess.\""
+      },
+      {
+        "locator": "table 3, row 8",
+        "text": "2.14\nSWOT | Headline: Where Huazhu can win with AI — and what could stop it\nS1 Scale and app penetration: ~710k ratings versus ~21.3k, about 33 times.\nS2 Brand portfolio and coverage: Hanting, JI Hotel and Orange all appear in reviews.\nS3 Base functions complete: no invoice or account-closure complaints.\nS4 Benefits codified: tiers, benefits and restrictions available in the 2.7 fact table.\nW1 Benefit explanation and execution inconsistent: member 19, benefit 5, gold card 5.\nW2 Price consistency damaged: price 6, price-gouging 5.\nW3 Service relies on manual cases: service desk 10, phone 8.\nO1 AI benefit Q&A window: Xiaohongshu is full of members swapping gold cards and asking strangers about benefits — qualitative observation, not a structured sample.\nO2 Competitor service weakness: Jinjiang's service desk at 33% of its negatives.\nO3 Lifecycle marketing blank: planned opportunity, not yet evidenced — labelled as such.\nT1 Jinjiang catching up and price wars · T2 OTA diversion · T3 review amplification (one one-star review names a rival brand) · T4 consent and privacy compliance.\nStrategy: do not rebuild the app — build a layer that speaks the rules. | \"SWOT is not four buckets. Huazhu's strength is scale and codified rules; its weakness is expression; its opportunity sits precisely in Jinjiang's weak spot. Cross the four and only one strategy survives: do not rebuild the app, build a layer that speaks the rules. The Xiaohongshu observation is labelled qualitative on purpose — members swapping gold cards tells us the demand is real, but it is not a sample and we do not pretend it is.\""
+      },
+      {
+        "locator": "table 3, row 9",
+        "text": "2.15\nRequirement traceability | Headline: From pain to prompt — one number runs through the whole deck\nR01 Hotel recommendation · P2, P7 · hotel and brand catalogue with source links and collection dates · ask for city, dates, budget, purpose, tier · tests: complete request / missing city / budget outside catalogue · owner M5–M6 · metrics: task completion, reason acceptance.\nR02 Benefit Q&A · P1, P6 · benefit knowledge base (doc_id, tier, benefit, eligibility, restriction, source, quotation) · ask whether a tier benefit applies and what limits it · tests: rule present / exception / rule not covered · owner M6 · metrics: answer accuracy, zero unsourced claims.\nR03 Personalised marketing · Phase 3 planning, not evidence-driven · simulated member table (6–10 personas) and interaction events · generate a repeat, upgrade or win-back draft · tests: consent yes / consent no / different lifecycle stages · owner M6 · metrics: usable draft rate, zero sends without consent.\nR04 Fallback and boundary · P3, P4 · process steps and official channel links · answer live price, availability, invoice and closure requests with a boundary and next step · owner M7 · metrics: correct fallback rate, zero fabricated live data.\nShared numbering with 4.1–4.10; test definitions stay with Member 7 and are not duplicated here. | \"The last slide is the traceability table. Three locked pains become four testable requirements: recommendation, benefit Q&A, marketing generation, and a fallback. Each carries its data source, test cases, owner and metric. From here on, Part 3 selects technology in this order, and Part 4 builds pages against these numbers — no one writes their own version of the requirements any more.\""
+      },
+      {
+        "locator": "table 4, row 1",
+        "text": "页面 | 上屏内容"
+      },
+      {
+        "locator": "table 4, row 2",
+        "text": "2.8\n客户评价 | 标题：正面评价证明硬件实力，规则模糊才是硬伤\n• 样本：华住会 999 条（2017-08 至 2026-11），1–3★ 共 64 条占 6.4%；评分 4.93 / 约 71 万条评分。\n• 编码：承接分工文件的七个主题。负面集中在权益兑现 13、门店体验 11、预订路径 11、服务响应 9、价格 7、权益理解 5、品牌认知 1（弱）。\n• 陷阱：5★ 内容都在夸某一家门店，不评价 App，所以评分不能当作满意度证据。\n原话：「会员使用权益不给用」（2026-11-16）；「金卡取消订单不给退，还不给开发票」（2026-11-22）。\n视觉：右侧华住负面词云 + 左侧主题条形图。"
+      },
+      {
+        "locator": "table 4, row 3",
+        "text": "2.9\n旅程地图 | 标题：旅程断点\n认知：社媒种草、品牌广告 · App/公众号/OTA/门店招牌 · 需求是分清品牌档次 · 痛点：品牌认知模糊，仅 1 条，标为弱证据 · 回应：品牌介绍页。\n考虑：比价、看位置 · 搜索、地图、OTA、评价内容 · 需求是价格可信 · 痛点：价格不一致与杀熟，价格 6 / 杀熟 5 · 回应：筛选器、价格保障（被评价质疑失效）。\n预订：下单、用券与积分、改退 · App/小程序/会员中心/400 电话 · 需求是权益限制清楚 · 痛点：权益不给用 19、积分 6、取消订单 9 · 回应：规则页 + 人工个案处理。\n入住：到店、前台核验等级、提需求 · 前台/门店/在线客服 · 需求是承诺兑现 · 痛点：硬件 16、前台口径不一 6、客服难达 10 · 回应：门店 SOP、区域客服。\n留存：复购、保级、沉默 · 推送/短信/会员日 · 需求是被理解 · 痛点：无已证实痛点（T09/T10 已删除）· 回应：群发券。\n断裂 A：规则写在 App，执行在前台。断裂 B：问题处理完，没有回流动作。\n关键时刻：预订页权益展示 · 前台等级核验 · 退款与开票请求。"
+      },
+      {
+        "locator": "table 4, row 4",
+        "text": "2.10\n客户痛点 | 标题：从客户痛点定位项目的产品用途\nP1 权益解释与执行不一致 · 预订→入住 · 信任 · 证实 · 华住会员 19、权益 5、金卡 5 条；锦江会员 7、积分 6；另有小红书定性观察。\nP2 价格不一致与杀熟 · 考虑→预订 · 信任 · 证实 · 价格 6、杀熟 5。\nP3 服务入口不可达 · 入住→留存 · 服务体验 · 证实 · 锦江客服 21/64（33%）、人工 6；华住客服 10。\nP4 退改、开票、注销摩擦 · 预订→售后 · 选择效率 · 证实 · 华住取消 9；锦江开票 3、退款 3、注销。\nP5 门店硬件与服务落差 · 入住 · 服务体验 · 证实 · 房间 16、隔音 2、早餐 4。\nP6 积分规则与兑换壁垒 · 预订→留存 · 复购 · 证实 · 两家各 6 条。\nP7 品牌认知模糊 · 认知 · 选择效率 · 弱（1 条）· 仅因 2.1/2.4 已覆盖该主题而保留。\n只有 P1–P3 进入 Part 3 与 Part 4：证据强、影响信任或体验、且可被 Agent 解决。"
+      },
+      {
+        "locator": "table 4, row 5",
+        "text": "2.11\n改善机会 | 标题：我们的助手能做什么？\nP1 → 权益检索与解释：知识库回答，带规则来源、限制条件、资料日期；无法确认时明确说明。\nP2 → 需求澄清与价格透明：先追问城市、日期、预算、目的、等级；价格只给查询条件与日期，不当实时价。\nP3 → 服务分流：AI 首层回答，接不住按类型转人工或开工单，并给预计响应时间。\nP4 → 流程自助：退改、开票、注销做成可查询步骤，而不是只能打电话。\nP5 → 反馈分流：评价与对话按主题归类，直推门店工单，形成整改清单。\nP6 → 积分解释与推荐：怎么攒、能换什么、有效期在哪查。\nP7 → 品牌导购与生命周期营销，仅 Phase 3。\n根据梳理数据总结的证据强度确定功能优先级。"
+      },
+      {
+        "locator": "table 4, row 6",
+        "text": "2.12\n竞品｜锦江 | 标题：与锦江相比，我们哪里做得更好，哪里做得更差？\n• 评分 4.63 / 约 2.13 万条评分，约为华住的 1/33；采集 400 条，已接近接口上限。\n• 负面占比 16.0%，是华住 6.4% 的 2.5 倍。\n• 负面第一词是客服：21/64（33%），另有 人工 6、排队、验证码、注册、开票、注销。\n• 华住没有的基础功能投诉：锦江 开票 3、注销、退款 3。\n• 判断：华住的缺口是讲清规则，锦江的缺口是根本找不到人。\n原话：「排队永远二百多人，切人工很费劲」（2026-07-04）；「APP 不能开发票」（2026-06-26）；「注销都不让注销」（2026-06-10）；「地图显示襄阳东站附近，实际 15 公里」（2026-06-25）。\n边界：仅基于 App Store 评价与公开页面；品牌矩阵与权益细则以 2.7 为准，需官网核实后再上屏。\n视觉：锦江负面词云，版式与 2.8 一致。"
+      },
+      {
+        "locator": "table 4, row 7",
+        "text": "2.13\n策略比较 | 标题：锦江VS华住会：策略比较\n① 权益理解｜华住：权益体系完备（2.7），但负面第一词是会员 19 条 → 表达缺口。锦江：会员 7、积分 6，主诉是没人解释 → 可达性缺口。\n② 预订路径｜华住：路径通，投诉在价格 6 与取消 9 → 信任缺口。锦江：登录、验证码、地图错误 → 产品稳定性缺口。\n③ 服务入口｜华住：400 + App 客服，个案兜底，客服 10 → 入口在，依赖人工。锦江：客服 21/64 → 入口名义存在、实际失效。\n④ 个性化互动｜华住：以群发券为主，无分层证据 → 待走查。锦江：同上，另有广告/推送投诉 → 共同空白。\n⑤ 售后反馈｜华住：人工个案，无开票/注销类投诉 → 流程在、效率低。锦江：开票 3、注销、退款 3 → 流程本身缺。\n收口：锦江之求触达，华住会尝试服务全包、规则一致。"
+      },
+      {
+        "locator": "table 4, row 8",
+        "text": "2.14\nSWOT | 标题：我们的机会\nS1 规模与渗透：约 71 万 vs 2.13 万条评分，约 33 倍。\nS2 品牌矩阵与覆盖：汉庭、全季、桔子均在评价中出现。\nS3 基础功能完备：无开票、注销类投诉。\nS4 权益成文：等级、权益、限制见 2.7 事实表。\nW1 权益解释与执行不一致：会员 19、权益 5、金卡 5。\nW2 价格一致性受损：价格 6、杀熟 5。\nW3 服务依赖人工个案：客服 10、电话 8。\nO1 AI 权益问答窗口：小红书大量会员互换金卡、向陌生人问权益——定性观察，非结构样本。\nO2 竞品服务短板：锦江客服占其负面 33%。\nO3 生命周期营销空白：规划性机会，尚无证据，已标注。\nT1 锦江追赶与价格战 · T2 OTA 分流（携程/飞猪/同程）· T3 差评放大（单条 1★ 即点名改用竞品）· T4 营销同意与隐私合规。\n战略：不做新 App，做一层会讲规则的界面。"
+      },
+      {
+        "locator": "table 4, row 9",
+        "text": "2.15\n需求映射 | 标题：从痛点到 Prompt，一个编号贯穿全案\nR01 酒店推荐 · 来源 P2、P7 · 酒店品牌目录（含资料链接与采集日期）· 任务：说出城市、日期、预算、目的、等级，缺字段追问 · 测试：完整/缺城市/预算不匹配 · 负责人 成员5–6 · 指标：任务完成率、理由接受率。\nR02 权益解答 · P1、P6 · 权益知识库（doc_id/等级/权益/限制/来源/摘录）· 任务：问某等级权益是否适用、有何限制 · 测试：有规则/有例外/未收录 · 负责人 成员6 · 指标：回答准确率、无来源断言 0。\nR03 个性化营销 · 第三阶段规划，非证据驱动 · 模拟会员表（6–10 画像）+ 互动事件 · 任务：生成复购/升级/召回草稿 · 测试：同意/未同意/不同生命周期 · 负责人 成员6 · 指标：草稿可用率、未经同意发送 0。\nR04 兜底与边界 · P3、P4 · 流程步骤清单、官方渠道入口 · 任务：面对实时房价、房态、开票、注销给出边界与下一步 · 负责人 成员7 · 指标：兜底触发准确率、编造实时信息 0。\n与 4.1–4.10 共用编号；测试口径归成员 7，本页不重复定义。"
+      },
+      {
+        "locator": "table 5, row 1",
+        "text": "Check | 检查项"
+      },
+      {
+        "locator": "table 5, row 2",
+        "text": "Slide count | 2.8–2.15 共 8 页，不多不少；Part 2 合计 15 页。"
+      },
+      {
+        "locator": "table 5, row 3",
+        "text": "Locked pains | P1–P3 三条在 2.10、2.11、2.14、2.15 与 Part 3、Part 4 中编号一致，未出现第二个版本。"
+      },
+      {
+        "locator": "table 5, row 4",
+        "text": "Theme scope | 只使用 T01、T03–T08 七个主题；T02、T09、T10 已删除，不得在任何页面复活。"
+      },
+      {
+        "locator": "table 5, row 5",
+        "text": "Retention blank | 2.9 留存行保持留白并标注“无已证实痛点”，不得补写未经证实的痛点。"
+      },
+      {
+        "locator": "table 5, row 6",
+        "text": "Quotations | 所有原话带评价发布日期，且能在原始评价表中回查；不得改写原话语序。"
+      },
+      {
+        "locator": "table 5, row 7",
+        "text": "Metric wording | 词频与条数分开表述，例如“会员 31 词频 / 19 条评价”。"
+      },
+      {
+        "locator": "table 5, row 8",
+        "text": "Word clouds | 两张 PNG 为同一版式与同尺寸，负面口径一致（1–3★，各 64 条）。"
+      },
+      {
+        "locator": "table 5, row 9",
+        "text": "Competitor | 只出现锦江一家竞品；品牌矩阵与权益细则已按 2.7 与官网核实，或已标注待核实。"
+      },
+      {
+        "locator": "table 5, row 10",
+        "text": "Traceability | 2.15 的 R01–R04 已与成员 5（数据与功能）、成员 7（测试方法）确认过一次。"
+      },
+      {
+        "locator": "table 5, row 11",
+        "text": "Appendix | 成员 1 的附录中写明本页贡献：8 页文案、128 条评价编码、两张词云、四个需求编号。"
+      }
+    ]
+  },
+  {
+    "file": "MKT6013 CRM Project 2 Plan member 2.docx",
+    "entries": [
+      {
+        "locator": "paragraph 1",
+        "text": "MKT6013 CRM Project 2"
+      },
+      {
+        "locator": "paragraph 2",
+        "text": "MKT6013 CRM – Project 2"
+      },
+      {
+        "locator": "paragraph 3",
+        "text": "Part 1: Introduction (2 slides)"
+      },
+      {
+        "locator": "paragraph 4",
+        "text": "Member 1 Hu Yu"
+      },
+      {
+        "locator": "paragraph 5",
+        "text": "1.1 Team Introduction & Client Background"
+      },
+      {
+        "locator": "paragraph 6",
+        "text": "Team Introduction"
+      },
+      {
+        "locator": "paragraph 7",
+        "text": "Course: MKT6013 Customer Relationship Management"
+      },
+      {
+        "locator": "paragraph 8",
+        "text": "Team: Group 13 — CRM Consulting Team"
+      },
+      {
+        "locator": "paragraph 9",
+        "text": "Team Members: Hu Yu, [Member 2–7 Names]"
+      },
+      {
+        "locator": "paragraph 10",
+        "text": "Client: H Rewards (H World Group)"
+      },
+      {
+        "locator": "paragraph 11",
+        "text": "Company Overview"
+      },
+      {
+        "locator": "paragraph 12",
+        "text": "Company: H World Group (华住集团)"
+      },
+      {
+        "locator": "paragraph 13",
+        "text": "Industry: Hospitality and Hotel Management"
+      },
+      {
+        "locator": "paragraph 14",
+        "text": "Major Brands: HanTing, Hi Inn, Ni Hao, JI Hotel, Orange Hotel and Starway."
+      },
+      {
+        "locator": "paragraph 15",
+        "text": "Core Services: Hotel accommodation, online reservations, membership benefits and loyalty services."
+      },
+      {
+        "locator": "paragraph 16",
+        "text": "Research Focus"
+      },
+      {
+        "locator": "paragraph 17",
+        "text": "This project focuses on H Rewards, H World's membership and digital booking platform, with particular attention to customer relationship management in China's economy and midscale hotel markets."
+      },
+      {
+        "locator": "paragraph 18",
+        "text": "Why Does H Rewards Need CRM Transformation?"
+      },
+      {
+        "locator": "paragraph 19",
+        "text": "Complex Customer Decision-making: A diverse hotel portfolio creates a need for more relevant and efficient hotel recommendations."
+      },
+      {
+        "locator": "paragraph 20",
+        "text": "Membership Benefit Awareness: Multiple membership tiers and benefit conditions create opportunities to simplify information access."
+      },
+      {
+        "locator": "paragraph 21",
+        "text": "Personalized Customer Engagement: Different customer preferences and lifecycle stages require more targeted communication."
+      },
+      {
+        "locator": "paragraph 22",
+        "text": "Long-term Customer Value: A large membership base creates opportunities to strengthen repeat bookings, retention and customer loyalty."
+      },
+      {
+        "locator": "paragraph 23",
+        "text": "Core Business Question"
+      },
+      {
+        "locator": "paragraph 24",
+        "text": "How can H Rewards leverage Agentic CRM to improve customer experience, enhance marketing efficiency and maximize long-term customer value?"
+      },
+      {
+        "locator": "paragraph 26",
+        "text": "1.2 Project Objectives & Presentation Agenda"
+      },
+      {
+        "locator": "paragraph 27",
+        "text": "Project Objectives"
+      },
+      {
+        "locator": "paragraph 28",
+        "text": "Customer Experience: Simplify hotel selection and membership benefit inquiries."
+      },
+      {
+        "locator": "paragraph 29",
+        "text": "Personalization: Improve the relevance of hotel recommendations and marketing communications."
+      },
+      {
+        "locator": "paragraph 30",
+        "text": "Operational Efficiency: Reduce repetitive customer service and marketing tasks through AI automation."
+      },
+      {
+        "locator": "paragraph 31",
+        "text": "Customer Loyalty: Support repeat bookings, customer retention and long-term customer value."
+      },
+      {
+        "locator": "paragraph 32",
+        "text": "Client Research & Customer Journey Analysis"
+      },
+      {
+        "locator": "paragraph 33",
+        "text": "Examine H Rewards' digital platforms, social media, offline touchpoints and loyalty programs."
+      },
+      {
+        "locator": "paragraph 34",
+        "text": "Identify customer pain points across the customer journey."
+      },
+      {
+        "locator": "paragraph 35",
+        "text": "Evaluate competitor CRM strategies and conduct a SWOT analysis to identify improvement opportunities."
+      },
+      {
+        "locator": "paragraph 36",
+        "text": "CRM Reform & AI Prototype"
+      },
+      {
+        "locator": "paragraph 37",
+        "text": "CRM Reform Roadmap"
+      },
+      {
+        "locator": "paragraph 38",
+        "text": "Develop a feasible and cost-effective AI-driven CRM transformation strategy through data integration, intelligent customer service and personalized marketing."
+      },
+      {
+        "locator": "paragraph 39",
+        "text": "H Rewards AI CRM Assistant"
+      },
+      {
+        "locator": "paragraph 40",
+        "text": "Intelligent Hotel Recommendation"
+      },
+      {
+        "locator": "paragraph 41",
+        "text": "Membership Benefits Q&A"
+      },
+      {
+        "locator": "paragraph 42",
+        "text": "Personalized Marketing Content Generation"
+      },
+      {
+        "locator": "paragraph 43",
+        "text": "Presentation Agenda"
+      },
+      {
+        "locator": "paragraph 44",
+        "text": "Introduction — 2 Slides"
+      },
+      {
+        "locator": "paragraph 45",
+        "text": "Customer Journey Analysis — 15 Slides"
+      },
+      {
+        "locator": "paragraph 46",
+        "text": "CRM Reform Roadmap — 5 Slides"
+      },
+      {
+        "locator": "paragraph 47",
+        "text": "AI Agent Prototype Design — 10 Slides"
+      },
+      {
+        "locator": "paragraph 48",
+        "text": "Summary & Conclusion — 3 Slides"
+      },
+      {
+        "locator": "paragraph 49",
+        "text": "Project Mission"
+      },
+      {
+        "locator": "paragraph 50",
+        "text": "Transform H Rewards' existing loyalty ecosystem into a more intelligent, personalized and customer-centric CRM system, improving marketing effectiveness throughout the customer lifecycle."
+      },
+      {
+        "locator": "paragraph 51",
+        "text": "Part 2: Customer Journey Analysis (15 slides)"
+      },
+      {
+        "locator": "paragraph 52",
+        "text": "Member 2（A. Client Research）/ Member 3（B. Analysis and Outputs）"
+      },
+      {
+        "locator": "paragraph 53",
+        "text": "A. Client Research"
+      },
+      {
+        "locator": "paragraph 54",
+        "text": "Member 2 (7 slides): Thomas — Client Research & Lead Editor of 2-Minute Post-Class Video"
+      },
+      {
+        "locator": "paragraph 55",
+        "text": "2.1 Company Background and Positioning"
+      },
+      {
+        "locator": "paragraph 56",
+        "text": "Journey Stage & Evidence Type: Awareness | Public Information (Evidence: E01–E03, E16, E17)"
+      },
+      {
+        "locator": "paragraph 57",
+        "text": "Task & Deliverable (Team Plan): Use official company pages, brand pages and public reports to identify brand levels, hotel service categories and travel situations. Deliverable: Company, brand and customer-context map."
+      },
+      {
+        "locator": "paragraph 58",
+        "text": "Company & Scale Overview"
+      },
+      {
+        "locator": "paragraph 59",
+        "text": "Corporate Profile: Founded in China in 2005; a multi-brand, mostly asset-light hospitality group operating 14,026 hotels and 1,381,324 rooms across 21 countries (as of 30 Sep 2026), with 94% of rooms manachised or franchised."
+      },
+      {
+        "locator": "paragraph 60",
+        "text": "Hotel Service Categories: Accommodation, online reservation, membership & loyalty services (H Rewards / 华住会), and in-hotel digital services (self check-in kiosks, delivery robots)."
+      },
+      {
+        "locator": "paragraph 61",
+        "text": "Loyalty Scale: 300M+ members (华住会 app listing, as of 31 Mar 2026); 71M room nights booked by members in Q3 2026 (+6.3% YoY)."
+      },
+      {
+        "locator": "paragraph 62",
+        "text": "Brand Portfolio & Customer-Context Map"
+      },
+      {
+        "locator": "paragraph 63",
+        "text": "CRM Implication: Economy and midscale properties account for 89% of all hotels, making brand differentiation and selection among similar-tier properties a frequent customer decision task."
+      },
+      {
+        "locator": "paragraph 64",
+        "text": "2.2 Website and Booking Touchpoints"
+      },
+      {
+        "locator": "paragraph 65",
+        "text": "Journey Stage & Evidence Type: Consideration & Booking | Observed Information (Screenshots: S01–S06, S10; Evidence: E18, E19, E26–E29)"
+      },
+      {
+        "locator": "paragraph 66",
+        "text": "Task & Deliverable (Team Plan): Use one consistent simulated search condition to record search, filtering, hotel details, member prompts and booking entry points with screenshots and dates. Deliverable: Booking path and issue list."
+      },
+      {
+        "locator": "paragraph 67",
+        "text": "Simulated Test Scenario: Shenzhen Futian | 1 night (11–12 Dec 2026) | 1 adult | Budget up to ¥350 | Star member (new account) | Observed on 29 Nov 2026."
+      },
+      {
+        "locator": "paragraph 68",
+        "text": "Observed Booking Path (WeChat Mini-Program & Official Website)"
+      },
+      {
+        "locator": "paragraph 69",
+        "text": "Identified Booking Touchpoint Issues"
+      },
+      {
+        "locator": "paragraph 70",
+        "text": "I1 (Login Wall): Phone number login and consent to terms are mandatory before accessing full booking/member flows (S10)."
+      },
+      {
+        "locator": "paragraph 71",
+        "text": "I2 (Budget Mismatch): Cheapest observed rate for the test hotel (¥361.62) exceeds the simulated ¥350 budget ceiling."
+      },
+      {
+        "locator": "paragraph 72",
+        "text": "I3 (Missing Policy Detail): Hotel detail page omits the exact check-out time, redirecting users to 'see member handbook'."
+      },
+      {
+        "locator": "paragraph 73",
+        "text": "I4 (Web Funnel Friction): Official website (hworld.com) 'Book hotel' (预订酒店) tab displays an app download QR code instead of a direct web search form (S06)."
+      },
+      {
+        "locator": "paragraph 74",
+        "text": "2.3 Official Account and Mini-Program"
+      },
+      {
+        "locator": "paragraph 75",
+        "text": "Journey Stage & Evidence Type: Consideration to Retention | Observed and Public Information (Screenshots: S01–S05, S07–S13; Evidence: E20–E24)"
+      },
+      {
+        "locator": "paragraph 76",
+        "text": "Task & Deliverable (Team Plan): Review brand information, booking, points, coupons, member centre and online consultation; record discoverability and step counts. Deliverable: Feature checklist and screenshots."
+      },
+      {
+        "locator": "paragraph 77",
+        "text": "WeChat Official Account & Mini-Program Feature Checklist (Observed 29 Nov 2026)"
+      },
+      {
+        "locator": "paragraph 78",
+        "text": "2.4 Social Media and Creator Touchpoints"
+      },
+      {
+        "locator": "paragraph 79",
+        "text": "Journey Stage & Evidence Type: Awareness | Public Information (Collected 28 Nov 2026; Screenshots: S14–S16; Evidence: E07–E09)"
+      },
+      {
+        "locator": "paragraph 80",
+        "text": "Task & Deliverable (Team Plan): Select public Xiaohongshu, Douyin or Weibo cases; record account type, topic, interaction and conversion entry. Deliverable: Representative cases and awareness-stage analysis."
+      },
+      {
+        "locator": "paragraph 81",
+        "text": "Representative Social Media & Creator Cases"
+      },
+      {
+        "locator": "paragraph 82",
+        "text": "2.5 Online Touchpoint Map"
+      },
+      {
+        "locator": "paragraph 83",
+        "text": "Journey Stage & Evidence Type: All Five Journey Stages | Cross-Channel Consistency Check (Evidence: E04, E05, E10, E11, E16, E20, E22, E28–E30)"
+      },
+      {
+        "locator": "paragraph 84",
+        "text": "Task & Deliverable (Team Plan): Connect content browsing, hotel search, benefit understanding, booking and after-sales service; check information consistency across channels. Deliverable: Online customer touchpoint map."
+      },
+      {
+        "locator": "paragraph 85",
+        "text": "Five-Stage Online Customer Touchpoint Map"
+      },
+      {
+        "locator": "paragraph 86",
+        "text": "Cross-Channel Information Consistency Audit"
+      },
+      {
+        "locator": "paragraph 87",
+        "text": "Room Hold Time: Help page states 19:00 for Star members, whereas the mini-program order page showed 18:00 for our new Star account."
+      },
+      {
+        "locator": "paragraph 88",
+        "text": "Check-Out Time: Help page states 13:00 for Star members; our mini-program order page showed 12:00 (prior to ID completion); hotel FAQ lists 12:00 for Ctrip/Meituan OTA bookings."
+      },
+      {
+        "locator": "paragraph 89",
+        "text": "Platinum & Gold Rules: Platinum qualification shows 20 nights on one official page vs. 40 nights in search excerpts/user posts. Gold card price shows ¥219 on our order page vs. ¥178 in a social post."
+      },
+      {
+        "locator": "paragraph 90",
+        "text": "Network Size & OTA Share: WeChat OA profile claims '13,000+' hotels vs. 14,026 on the official website. OTAs still generate ~20–25% of bookings (Q2 2026 management comment), leaving a major portion of the journey outside direct channels."
+      },
+      {
+        "locator": "paragraph 91",
+        "text": "2.6 Offline Stay Touchpoints"
+      },
+      {
+        "locator": "paragraph 92",
+        "text": "Journey Stage & Evidence Type: Stay Experience | Public & Observed Information (28–29 Nov 2026; Screenshots: S03, S07a, S17, S19; Evidence: E04, E12–E14, E25, E28, E31)"
+      },
+      {
+        "locator": "paragraph 93",
+        "text": "Task & Deliverable (Team Plan): Use public store information and maps to record brands, locations and services; record front desk, check-in, feedback and member recognition if visited. Deliverable: Online-to-offline connection analysis."
+      },
+      {
+        "locator": "paragraph 94",
+        "text": "Sampled Shenzhen Properties & Store Services"
+      },
+      {
+        "locator": "paragraph 95",
+        "text": "Offline Service Touchpoints & O2O Integration"
+      },
+      {
+        "locator": "paragraph 96",
+        "text": "Arrival & Stay: Self-service kiosk (华掌柜) enables ID scan, room selection, and key card issuance in seconds with nearby staff support. In-stay hardware includes delivery robots (华小二), self-service laundry, and luggage lockers (HanTing)."
+      },
+      {
+        "locator": "paragraph 97",
+        "text": "Departure: 'Zero-second' express check-out with no deposit required (availability varies by brand)."
+      },
+      {
+        "locator": "paragraph 98",
+        "text": "Online-to-Offline (O2O) Connection: Observed digital bridges include post-stay reviews with hotel replies and feedback links, plus in-app room service ordering, e-invoicing, and stay extension. Verification gap: whether tier status and guest preferences are proactively recognized on site."
+      },
+      {
+        "locator": "paragraph 99",
+        "text": "2.7 Membership System (华住会 / H Rewards)"
+      },
+      {
+        "locator": "paragraph 100",
+        "text": "Journey Stage & Evidence Type: Retention | Public & Observed Information (28–29 Nov 2026; Screenshot: S10a; Evidence: E04, E21, E22, E29, E30)"
+      },
+      {
+        "locator": "paragraph 101",
+        "text": "Task & Deliverable (Team Plan): Use official rules to record tiers, points, benefits, restrictions and effective conditions. Deliverable: Membership benefit fact table and prototype knowledge-base input."
+      },
+      {
+        "locator": "paragraph 102",
+        "text": "Membership Benefit Fact Table"
+      },
+      {
+        "locator": "paragraph 103",
+        "text": "Restrictions, Effective Conditions & Prototype Knowledge-Base Rules"
+      },
+      {
+        "locator": "paragraph 104",
+        "text": "Benefit Restrictions: Breakfast and qualifying night credits require booking via official channels and staying in person. No free breakfast at Hi Inn. Specific perks vary across individual hotels even within the same tier."
+      },
+      {
+        "locator": "paragraph 105",
+        "text": "Effective Conditions: 1-year membership validity cycle (resets upon tier change); 1 luxury hotel night = 1.5 qualifying nights; purchased tiers are generally non-refundable; points post within 3 working days."
+      },
+      {
+        "locator": "paragraph 106",
+        "text": "New Account In-App View (S10a): 2% off rack rate, 1× points, room hold until 18:00†, check-out at 12:00† (order page prior to ID verification), free cancellation until 18:00, and 2 birthday vouchers."
+      },
+      {
+        "locator": "paragraph 107",
+        "text": "Prototype KB Recommendation: † Indicates conflict between mini-program order screen (18:00 / 12:00) and public help page (19:00 / 13:00). Because neither source displays an effective date, the AI prototype must cite the rule source and collection date and prompt users to verify live terms in 华住会."
+      },
+      {
+        "locator": "paragraph 108",
+        "text": "Member 2 Handover & Video Deliverables (Per Technical Plan)"
+      },
+      {
+        "locator": "paragraph 109",
+        "text": "Evidence Log Handover (to Member 3): Deliver all original screenshots (S01–S19), source URLs, collection dates, and the structured membership benefit fact table for the shared evidence repository (E01–E31)."
+      },
+      {
+        "locator": "paragraph 110",
+        "text": "Prototype KB Handover (to Members 5 & 6): Provide verified hotel/brand positioning tables and membership rule documents with explicit restriction tags and conflict disclaimers for RAG knowledge-base indexing."
+      },
+      {
+        "locator": "paragraph 111",
+        "text": "2-Minute Post-Class Video Lead: Own script compression, video editing, and final submission version control (integrating the shortened core prototype recording and version number supplied by Members 5–7)."
+      },
+      {
+        "locator": "paragraph 112",
+        "text": "B. Analysis and Outputs"
+      },
+      {
+        "locator": "paragraph 113",
+        "text": "Member 3（8 slides）You Yanqiu"
+      },
+      {
+        "locator": "paragraph 114",
+        "text": "2.8"
+      },
+      {
+        "locator": "paragraph 116",
+        "text": "2.9"
+      },
+      {
+        "locator": "paragraph 118",
+        "text": "2.10"
+      },
+      {
+        "locator": "paragraph 120",
+        "text": "2.11"
+      },
+      {
+        "locator": "paragraph 122",
+        "text": "2.12"
+      },
+      {
+        "locator": "paragraph 124",
+        "text": "2.13"
+      },
+      {
+        "locator": "paragraph 126",
+        "text": "2.14"
+      },
+      {
+        "locator": "paragraph 128",
+        "text": "Part 3: CRM Reform Roadmap (5 slides)"
+      },
+      {
+        "locator": "paragraph 129",
+        "text": "Member 4 Zhan Haikang"
+      },
+      {
+        "locator": "paragraph 130",
+        "text": "3.1"
+      },
+      {
+        "locator": "paragraph 132",
+        "text": "3.2"
+      },
+      {
+        "locator": "paragraph 134",
+        "text": "3.3"
+      },
+      {
+        "locator": "paragraph 136",
+        "text": "3.4"
+      },
+      {
+        "locator": "paragraph 138",
+        "text": "3.5"
+      },
+      {
+        "locator": "paragraph 140",
+        "text": "Part 4: Prototype Design (10 slides)"
+      },
+      {
+        "locator": "paragraph 141",
+        "text": "Members 5, 6 and 7"
+      },
+      {
+        "locator": "paragraph 142",
+        "text": "Member 5: Prototype design and business requirements (3 slides)"
+      },
+      {
+        "locator": "paragraph 143",
+        "text": "Member 5 Jade"
+      },
+      {
+        "locator": "paragraph 144",
+        "text": "4.1"
+      },
+      {
+        "locator": "paragraph 146",
+        "text": "4.2"
+      },
+      {
+        "locator": "paragraph 148",
+        "text": "4.3"
+      },
+      {
+        "locator": "paragraph 150",
+        "text": "Member 6: AI agent development and implementation (4 slides)"
+      },
+      {
+        "locator": "paragraph 151",
+        "text": "Member 6 Li Yujia"
+      },
+      {
+        "locator": "paragraph 152",
+        "text": "4.4"
+      },
+      {
+        "locator": "paragraph 154",
+        "text": "4.5"
+      },
+      {
+        "locator": "paragraph 156",
+        "text": "4.6"
+      },
+      {
+        "locator": "paragraph 158",
+        "text": "4.7"
+      },
+      {
+        "locator": "paragraph 160",
+        "text": "Member 7: Prototype testing and presentation (3 slides)"
+      },
+      {
+        "locator": "paragraph 161",
+        "text": "Member 7 Lin Houzhen"
+      },
+      {
+        "locator": "paragraph 162",
+        "text": "4.8"
+      },
+      {
+        "locator": "paragraph 164",
+        "text": "4.9"
+      },
+      {
+        "locator": "paragraph 166",
+        "text": "4.10"
+      },
+      {
+        "locator": "paragraph 168",
+        "text": "Part 5: Summary & Conclusion (3 slides)"
+      },
+      {
+        "locator": "paragraph 169",
+        "text": "Member 1 Hu Yu"
+      },
+      {
+        "locator": "paragraph 170",
+        "text": "5.1"
+      },
+      {
+        "locator": "paragraph 172",
+        "text": "5.2"
+      },
+      {
+        "locator": "paragraph 174",
+        "text": "5.3"
+      },
+      {
+        "locator": "paragraph 176",
+        "text": "Part 6: Appendix (1–2 slides recommended)"
+      },
+      {
+        "locator": "paragraph 177",
+        "text": "负责人：Member 1 Hu Yu"
+      },
+      {
+        "locator": "paragraph 178",
+        "text": "6.1"
+      },
+      {
+        "locator": "paragraph 180",
+        "text": "6.2"
+      },
+      {
+        "locator": "table 1, row 1",
+        "text": "Segment | Hotels (Share) | Main Brands (Hotels) | Likely Travel Situation (Team Interpretation)"
+      },
+      {
+        "locator": "table 1, row 2",
+        "text": "Economy (国民) | 6,448 (46%) | HanTing (4,883), Hi Inn (809), Ni Hao (545), Ibis (179) | Price-sensitive business and transit stays"
+      },
+      {
+        "locator": "table 1, row 3",
+        "text": "Midscale (中档) | 5,989 (43%) | JI (4,003), Orange (1,178), Starway (723) | Regular business and city leisure trips"
+      },
+      {
+        "locator": "table 1, row 4",
+        "text": "Upper Midscale (精选) | 1,402 (10%) | Crystal Orange, Mercure, Madison, IntercityHotel, Manxin | Comfort-seeking business and leisure guests"
+      },
+      {
+        "locator": "table 1, row 5",
+        "text": "Upscale & Luxury (高档, 奢华) | 184 (1%) | Blossom House, Steigenberger, Joya, Song Hotels | Destination, resort and high-end stays"
+      },
+      {
+        "locator": "table 1, row 6",
+        "text": "Apartments (旅居) | Not split out (3 other hotels omitted) | CJIA, Suisse Place, Citadines | Longer-term stays"
+      },
+      {
+        "locator": "table 2, row 1",
+        "text": "Booking Step | Observed Behavior & Touchpoint Details (29 Nov 2026)"
+      },
+      {
+        "locator": "table 2, row 2",
+        "text": "1. Search | City, district, dates, and brand/price filter available; no guest-number input field on the initial search screen (S01)."
+      },
+      {
+        "locator": "table 2, row 3",
+        "text": "2. Filter | Price slider and bands; brands grouped by tier, but brand positioning differences are not explained; location keyword tags provided (S02)."
+      },
+      {
+        "locator": "table 2, row 4",
+        "text": "3. Hotel Details | HanTing Huaqiangbei: photos, 9,663 reviews, no breakfast included, free cancellation until 18:00 (S03)."
+      },
+      {
+        "locator": "table 2, row 5",
+        "text": "4. Member Prompts | Star member price ¥361.62 vs. ¥369 rack rate (2% discount, -¥7.38); prompts to purchase Silver (¥49) or Gold (from ¥99) (S04, S04S05a)."
+      },
+      {
+        "locator": "table 2, row 6",
+        "text": "5. Booking Entry | Requires name, phone number, and arrival time; no coupon or points usable on this test order; 4 taps after search criteria (S04S05)."
+      },
+      {
+        "locator": "table 3, row 1",
+        "text": "Function | Observed Content & Behavior | Mini-Program"
+      },
+      {
+        "locator": "table 3, row 2",
+        "text": "Brand Information | OA profile states 30+ brands and '13,000+' hotels; brand tiers are buried inside membership terms. | Found inside terms page"
+      },
+      {
+        "locator": "table 3, row 3",
+        "text": "Booking | Phone login, search, filters, member rates, and order page (S01–S05). | Found (4 taps after criteria)"
+      },
+      {
+        "locator": "table 3, row 4",
+        "text": "Points | Points balance, daily check-in, engagement tasks, and redemption for coupons/goods. | Found (4 taps after criteria)"
+      },
+      {
+        "locator": "table 3, row 5",
+        "text": "Coupons | Monthly coupons released on the 1st; timed, limited-quantity grabs with several already sold out. | Found (4 taps after criteria)"
+      },
+      {
+        "locator": "table 3, row 6",
+        "text": "Member Centre | Tier benefits overview, qualifying nights needed for next tier, and prompt to complete ID verification. | Found (2 taps after criteria)"
+      },
+      {
+        "locator": "table 3, row 7",
+        "text": "Online Consultation | AI assistant 华小二: asking about Gold free breakfast returned generic suggested topic links rather than a direct answer (S13). | Found (3 taps after criteria)"
+      },
+      {
+        "locator": "table 4, row 1",
+        "text": "Case | Account Type | Topic | Interaction (Reported) | Conversion Entry"
+      },
+      {
+        "locator": "table 4, row 2",
+        "text": "Douyin × Blossom House (花间堂) Spring Campaign (21 Mar–6 May 2026) | Platform campaign with travel creator @孙大野 & guest promoter | Hotel as a destination; local cultural experiences | 29 hotels: sales +478% vs. prior period; creator video >¥4.9M sales; new-hotel videos 14M+ views (media-reported, unaudited) | Direct in-video purchase on Douyin"
+      },
+      {
+        "locator": "table 4, row 3",
+        "text": "Douyin Staff Livestreams (2025) | Hotel employees and official brand accounts | Summer vouchers and prepaid room nights | [To record likes, comments, shares] | Voucher purchase automatically enrols buyer as member"
+      },
+      {
+        "locator": "table 4, row 4",
+        "text": "Xiaohongshu Post on Rooms from ¥149 (618 Promo, 2026) | [Account type to confirm] | Money-saving hotel booking tips | [To record likes, saves, comments] | 华住会 (H Rewards) offer named in post"
+      },
+      {
+        "locator": "table 5, row 1",
+        "text": "Dimension | 1. Browse Content | 2. Search Hotels | 3. Understand Benefits | 4. Book | 5. After-Sales"
+      },
+      {
+        "locator": "table 5, row 2",
+        "text": "Journey Stage | Awareness | Consideration | Consideration | Booking | Stay Experience & Retention"
+      },
+      {
+        "locator": "table 5, row 3",
+        "text": "Channels | Douyin, Xiaohongshu, Weibo, WeChat OA | App, mini-program, website, OTAs | Help pages, member centre, user posts | App, mini-program, website, Douyin, OTAs | AI in-stay service, chat, hotline, reviews"
+      },
+      {
+        "locator": "table 5, row 4",
+        "text": "Customer Need | Inspiration and trust | Find a suitable hotel quickly | Know what rules apply to me | Right price in minimal steps | Fast answers and issue resolution"
+      },
+      {
+        "locator": "table 5, row 5",
+        "text": "Possible Friction | Offer terms scattered across posts | Many brands; differences unexplained | Rules conflict; chatbot lists topics | Login wall; OTA orders may miss credit | AI-to-human handover unclear"
+      },
+      {
+        "locator": "table 5, row 6",
+        "text": "Evidence Status | Observed: WeChat | Observed: filters | Observed conflict | Observed: order page | Observed: AI chat"
+      },
+      {
+        "locator": "table 6, row 1",
+        "text": "Brand | Location (Shenzhen) | Services Listed on Store Page | In-Person Observation (If Visited)"
+      },
+      {
+        "locator": "table 6, row 2",
+        "text": "JI Hotel (全季) | Fuhua Road, Futian | [To record from Google Maps / store page: S17] | [Front desk, check-in, feedback, member recognition]"
+      },
+      {
+        "locator": "table 6, row 3",
+        "text": "HanTing Huaqiangbei (汉庭) | Shennan Middle Road, Futian | Front desk, self-service laundry, luggage storage, parcels, lobby bar, parking (S03) | [Front desk, check-in, feedback, member recognition]"
+      },
+      {
+        "locator": "table 6, row 4",
+        "text": "Orange Hotel (桔子) | Dongbin Road, Nanshan | [To record from Google Maps / store page: S19] | [Front desk, check-in, feedback, member recognition]"
+      },
+      {
+        "locator": "table 7, row 1",
+        "text": "Tier | Qualification Path | Room Points | Breakfast | Hold / Late Check-Out"
+      },
+      {
+        "locator": "table 7, row 2",
+        "text": "Star (星会员) | Free registration | 1× | None listed | 19:00† / 13:00†"
+      },
+      {
+        "locator": "table 7, row 3",
+        "text": "Silver (银会员) | 3 qualifying nights, or ¥49 purchase | 1.5× | None listed | 19:00 / 13:00"
+      },
+      {
+        "locator": "table 7, row 4",
+        "text": "Rose Gold (铂金体验/玫瑰金) | Path not listed on viewed help page | 1.5× | None listed | 19:00 / 13:00"
+      },
+      {
+        "locator": "table 7, row 5",
+        "text": "Gold (金会员) | 5 nights in 1 year as Silver; or ¥219 (Silver upgrade: ¥170); ¥99 quarterly card in app | 2× | 1 free breakfast | 20:00 / 14:00"
+      },
+      {
+        "locator": "table 7, row 6",
+        "text": "Platinum (铂金会员) | 20 nights in 1 year as Gold (no-shows ≤3); or 15 nights within 90 days of joining | 2× | Up to 2 breakfasts | 20:00 / 14:00"
+      }
+    ]
+  },
+  {
+    "file": "01-MKT6013_Project2_-.docx",
+    "entries": [
+      {
+        "locator": "paragraph 1",
+        "text": "MKT6013 CRM Project 2"
+      },
+      {
+        "locator": "paragraph 2",
+        "text": "H Rewards AI CRM Assistant"
+      },
+      {
+        "locator": "paragraph 3",
+        "text": "Part 1–5 成员分工与技术实施方案"
+      },
+      {
+        "locator": "paragraph 4",
+        "text": "华住会智能会员服务与个性化营销助手"
+      },
+      {
+        "locator": "paragraph 5",
+        "text": "本文件用于指导七名成员完成企业调研、客户旅程分析、CRM 改革路线、AI 原型开发、测试展示及最终总结。内容依据项目初步方案、中文版分工文件和技术组分工图片整理。"
+      },
+      {
+        "locator": "paragraph 7",
+        "text": "一、文件范围与项目边界"
+      },
+      {
+        "locator": "paragraph 8",
+        "text": "项目名称为 H Rewards AI CRM Assistant。原型围绕华住会会员在酒店选择、会员权益理解和持续消费过程中的信息复杂、推荐不足及互动不足问题，使用 AI Agent 提供酒店推荐、会员权益解答和个性化营销文案生成。"
+      },
+      {
+        "locator": "paragraph 9",
+        "text": "本文件区分两类内容。项目初步方案提供企业背景、客户旅程、CRM 路线和原型方向。中文版分工文件提供七名成员的负责人、页数、视频任务和课堂提交要求。以下任务安排把两类内容落到具体资料、数据、系统配置、测试记录和交付物。"
+      },
+      {
+        "locator": "paragraph 11",
+        "text": "全组共享资料库"
+      },
+      {
+        "locator": "paragraph 12",
+        "text": "成员 2、3 建立证据台账，成员 4–7 只能引用可追溯事实或明确标注为模拟的数据。台账至少包含资料编号、主题、来源链接、采集日期、截图文件名、事实摘要、使用页码和核验人。"
+      },
+      {
+        "locator": "paragraph 13",
+        "text": "每一项改革和原型功能均按“问题证据—CRM 措施—原型展示—测试指标”连接。"
+      },
+      {
+        "locator": "paragraph 14",
+        "text": "价格、房态和权益适用条件必须附查询日期或规则来源。没有依据时，原型明确提示用户通过华住官方渠道核验。"
+      },
+      {
+        "locator": "paragraph 15",
+        "text": "模拟会员记录只用于课堂演示，字段中加入模拟标识，不写成真实会员数据。"
+      },
+      {
+        "locator": "paragraph 16",
+        "text": "二、成员 1：Part 1 与 Part 5"
+      },
+      {
+        "locator": "paragraph 17",
+        "text": "成员 1 负责 Introduction、Summary & Conclusion、PPT 模板和最终修改统筹，同时汇总附录中的成员任务和个人贡献。主体共 5 页。"
+      },
+      {
+        "locator": "paragraph 19",
+        "text": "成员 1 的流程"
+      },
+      {
+        "locator": "paragraph 20",
+        "text": "前期确定统一字体、颜色、标题、图表和来源格式。"
+      },
+      {
+        "locator": "paragraph 21",
+        "text": "中期接收 Part 2–4 的定稿内容，检查页数、证据编号和术语一致性。"
+      },
+      {
+        "locator": "paragraph 22",
+        "text": "后期汇总七人姓名、学号、页码、实际贡献及视频分工，形成 Appendix。"
+      },
+      {
+        "locator": "paragraph 23",
+        "text": "提交前检查 35 页主体、两段视频时长、原型截图和结论页是否使用同一版本。"
+      },
+      {
+        "locator": "paragraph 24",
+        "text": "三、成员 2：Part 2A 企业客户调研"
+      },
+      {
+        "locator": "paragraph 25",
+        "text": "成员 2 负责企业线上、线下和会员体系调研，共 7 页，并主导课后提交的 2 分钟视频剪辑。"
+      },
+      {
+        "locator": "paragraph 27",
+        "text": "成员 2 的数据交接"
+      },
+      {
+        "locator": "paragraph 28",
+        "text": "将原始截图、网页链接、评价入口和会员权益事实表交给成员 3，统一放入证据台账。"
+      },
+      {
+        "locator": "paragraph 29",
+        "text": "向成员 5、6 交付已核验的品牌资料和会员规则。"
+      },
+      {
+        "locator": "paragraph 30",
+        "text": "2 分钟视频由成员 2 负责脚本压缩、剪辑和提交版本管理，技术组提供经过测试的原型录屏。"
+      },
+      {
+        "locator": "paragraph 31",
+        "text": "四、成员 3：Part 2B 分析与结果"
+      },
+      {
+        "locator": "paragraph 32",
+        "text": "成员 3 负责客户评价、旅程、痛点、竞争对手和 SWOT，共 8 页。原分工文件只列出 2.8–2.14 七个主题，本方案增加 2.15“痛点到原型需求映射”，用于连接 Part 2、Part 3 和 Part 4。"
+      },
+      {
+        "locator": "paragraph 34",
+        "text": "五、成员 4：Part 3 CRM Reform Roadmap"
+      },
+      {
+        "locator": "paragraph 35",
+        "text": "成员 4 负责 AI 技术选择、系统架构、实施路线和成本效益，共 5 页，并主导 5 分钟课堂展示视频。"
+      },
+      {
+        "locator": "paragraph 37",
+        "text": "课堂视频由成员 4 负责脚本、剪辑和最终核对。成员 5 讲解业务场景，成员 6 提供运行录屏，成员 7 核验输出与测试版本一致。"
+      },
+      {
+        "locator": "paragraph 38",
+        "text": "六、技术组总体任务：成员 5、6、7"
+      },
+      {
+        "locator": "paragraph 39",
+        "text": "三人共同交付 10 页 Part 4、一个可运行原型、测试记录和两段视频所需录屏。原型保持三个功能形成一个可演示闭环。"
+      },
+      {
+        "locator": "paragraph 40",
+        "text": "用户描述出行需求后，Agent 识别意图并补问必要信息，从已核验资料推荐合适品牌或演示酒店，解释来源明确的会员权益。在营销场景中，系统基于模拟会员数据生成待人工审核的文案。"
+      },
+      {
+        "locator": "paragraph 42",
+        "text": "七、成员 5：Prototype Design"
+      },
+      {
+        "locator": "paragraph 43",
+        "text": "成员 5 负责原型设计、业务需求、核心功能和使用场景，对应 4.1–4.3，共 3 页。"
+      },
+      {
+        "locator": "paragraph 45",
+        "text": "成员 5 需要确定的业务规则"
+      },
+      {
+        "locator": "paragraph 46",
+        "text": "缺少城市或日期时先追问，不直接给出看似精确的酒店结果。"
+      },
+      {
+        "locator": "paragraph 47",
+        "text": "权益回答必须显示规则来源、限制条件和资料日期。"
+      },
+      {
+        "locator": "paragraph 48",
+        "text": "营销文案只面向模拟会员，且只有营销同意状态为“是”时才生成建议。"
+      },
+      {
+        "locator": "paragraph 49",
+        "text": "所有页面和输出标注演示数据范围，用户可从结果进入华住官方渠道核验。"
+      },
+      {
+        "locator": "paragraph 50",
+        "text": "八、技术组数据准备与数据库设计"
+      },
+      {
+        "locator": "paragraph 51",
+        "text": "建议先使用 CSV 或 SQLite 建立结构化演示数据，官方规则文档进入 Agent 知识库。平台若使用表格或 JSON，字段定义保持一致。"
+      },
+      {
+        "locator": "paragraph 53",
+        "text": "数据处理流程"
+      },
+      {
+        "locator": "paragraph 54",
+        "text": "收集公开资料并记录来源。"
+      },
+      {
+        "locator": "paragraph 55",
+        "text": "去重，检查规则有效期和字段完整性。"
+      },
+      {
+        "locator": "paragraph 56",
+        "text": "统一品牌、城市、会员等级和日期格式。"
+      },
+      {
+        "locator": "paragraph 57",
+        "text": "区分公开资料、模拟会员数据和测试日志。"
+      },
+      {
+        "locator": "paragraph 58",
+        "text": "导入知识库或结构化表。"
+      },
+      {
+        "locator": "paragraph 59",
+        "text": "抽查检索结果，冻结演示版本并记录数据版本号。"
+      },
+      {
+        "locator": "paragraph 60",
+        "text": "九、成员 6：Prototype Development"
+      },
+      {
+        "locator": "paragraph 61",
+        "text": "成员 6 负责 Prompt 设计、技术架构、原型搭建和功能实现，对应 4.4–4.7，共 4 页。"
+      },
+      {
+        "locator": "paragraph 63",
+        "text": "Prompt 初始模板"
+      },
+      {
+        "locator": "paragraph 64",
+        "text": "你是华住会 AI 出行与会员助手的课堂演示原型。只依据已加载且标明来源的公开资料回答品牌和会员权益问题，会员资料均为模拟数据。先识别任务及城市、入住日期、预算、出行目的、会员等级和偏好，缺少决定推荐所必需的信息时先追问。推荐时说明匹配理由和资料日期，不编造实时价格、房态、具体权益或预订结果。回答权益时给出规则来源与限制，找不到依据就明确说明无法确认。营销文案仅为待人工审核的草稿，未标记同意营销的会员不得生成发送建议。"
+      },
+      {
+        "locator": "paragraph 65",
+        "text": "建议的结构化输出字段"
+      },
+      {
+        "locator": "paragraph 66",
+        "text": "intent、city、check_in、budget_per_night、tier、missing_fields、source_ids。结构化字段用于测试、日志和错误定位。营销任务另记录渠道、目标分群、文案语气和人工审核状态。"
+      },
+      {
+        "locator": "paragraph 67",
+        "text": "十、成员 7：Prototype Testing & Presentation"
+      },
+      {
+        "locator": "paragraph 68",
+        "text": "成员 7 负责原型测试、优化、应用价值和成果展示，对应 4.8–4.10，共 3 页。"
+      },
+      {
+        "locator": "paragraph 70",
+        "text": "建议测试场景"
+      },
+      {
+        "locator": "paragraph 71",
+        "text": "完整需求：城市、日期、预算和金会员等级齐全。"
+      },
+      {
+        "locator": "paragraph 72",
+        "text": "缺少城市或日期：系统先追问。"
+      },
+      {
+        "locator": "paragraph 73",
+        "text": "预算与目录不匹配：系统解释限制并给出可行的下一步。"
+      },
+      {
+        "locator": "paragraph 74",
+        "text": "权益规则未收录：系统说明无法确认并给出核验入口。"
+      },
+      {
+        "locator": "paragraph 75",
+        "text": "用户要求实时房价或房态：系统不虚构结果。"
+      },
+      {
+        "locator": "paragraph 76",
+        "text": "模拟会员未同意营销：系统不生成发送建议。"
+      },
+      {
+        "locator": "paragraph 77",
+        "text": "指标口径"
+      },
+      {
+        "locator": "paragraph 78",
+        "text": "任务完成率等于完成指定任务的测试数除以该类测试总数。权益回答准确率等于与已核验规则一致的回答数除以可判定权益题数。推荐满意度需注明试用者人数和评分方式。另行统计无来源权益断言、编造实时价格和未经同意营销建议次数。"
+      },
+      {
+        "locator": "paragraph 79",
+        "text": "十一、视频分工与跨成员交接"
+      },
+      {
+        "locator": "paragraph 81",
+        "text": "交接顺序"
+      },
+      {
+        "locator": "paragraph 82",
+        "text": "成员 2 交付证据台账和会员权益事实表，成员 3 完成评价编码、旅程、SWOT 和 2.15 需求映射。"
+      },
+      {
+        "locator": "paragraph 83",
+        "text": "成员 4 确认改革阶段与 KPI，成员 5 交付 PRD、数据字典、场景和验收标准。"
+      },
+      {
+        "locator": "paragraph 84",
+        "text": "成员 6 交付可运行版本、数据版本、Prompt 版本和运行记录，成员 7 完成测试、修复回归和成果清单。"
+      },
+      {
+        "locator": "paragraph 85",
+        "text": "成员 1 汇总 35 页主体、来源、视频信息和 Appendix。"
+      },
+      {
+        "locator": "paragraph 86",
+        "text": "十二、提交前检查清单"
+      },
+      {
+        "locator": "paragraph 87",
+        "text": "每页事实都有来源或明确标注为模拟数据和方案建议。"
+      },
+      {
+        "locator": "paragraph 88",
+        "text": "主体 PPT 页数为 35 页，Part 2B 包含 2.15 需求映射。"
+      },
+      {
+        "locator": "paragraph 89",
+        "text": "酒店推荐、权益解答和营销生成三个功能均可复现。"
+      },
+      {
+        "locator": "paragraph 90",
+        "text": "测试结果、PPT 截图和两段视频来自同一原型版本。"
+      },
+      {
+        "locator": "paragraph 91",
+        "text": "权益回答能够显示来源，缺少依据时能够给出边界提示。"
+      },
+      {
+        "locator": "paragraph 92",
+        "text": "两段视频分别满足约 5 分钟和约 2 分钟的用途。"
+      },
+      {
+        "locator": "paragraph 93",
+        "text": "Appendix 列出七名成员的姓名、学号、任务和实际贡献。"
+      },
+      {
+        "locator": "table 1, row 1",
+        "text": "项目范围 | 统一要求"
+      },
+      {
+        "locator": "table 1, row 2",
+        "text": "主体 PPT | Part 1–5 共 35 页。Part 1 两页，Part 2 十五页，Part 3 五页，Part 4 十页，Part 5 三页。"
+      },
+      {
+        "locator": "table 1, row 3",
+        "text": "原型功能 | 酒店推荐、会员权益解答、个性化营销文案生成。使用公开资料和模拟会员数据，不执行真实预订。"
+      },
+      {
+        "locator": "table 1, row 4",
+        "text": "视频 | 5 分钟课堂展示视频，成员 4 主导；2 分钟课后提交视频，成员 2 主导。成员 5、6、7共同提供录屏和功能核验。"
+      },
+      {
+        "locator": "table 1, row 5",
+        "text": "证据规范 | 记录来源链接、页面名称、截图文件名和采集日期。公开资料、实际观察、模拟数据和方案建议分别标注。"
+      },
+      {
+        "locator": "table 1, row 6",
+        "text": "统一旅程 | 认知、考虑、预订、入住体验、留存五阶段。每项改革和原型功能都需连接到具体阶段和痛点。"
+      },
+      {
+        "locator": "table 2, row 1",
+        "text": "页面 | 资料与分析任务 | 交付内容"
+      },
+      {
+        "locator": "table 2, row 2",
+        "text": "1.1 团队介绍与企业背景 | 核实华住会、酒店品牌和会员服务基本信息。选取成员 2、3 调研中最能说明 CRM 改革必要性的 1–2 个问题。 | 企业背景、项目对象、团队职责。"
+      },
+      {
+        "locator": "table 2, row 3",
+        "text": "1.2 项目目标与目录 | 将项目问题写为利用 AI Agent 减少酒店选择和权益理解成本，并支持会员持续互动。 | 研究问题、四项目标、Part 1–5 目录。"
+      },
+      {
+        "locator": "table 2, row 4",
+        "text": "5.1 现状与核心问题 | 根据客户旅程、评价和 SWOT 结果，提炼前三项高优先级痛点并注明证据编号。 | 旅程阶段—关键痛点—证据总结。"
+      },
+      {
+        "locator": "table 2, row 5",
+        "text": "5.2 改革方案与收益 | 整合成员 4 的路线图和成员 7 的测试结果，区分已验证能力和未来企业收益。 | 问题—改革—原型—指标对应图。"
+      },
+      {
+        "locator": "table 2, row 6",
+        "text": "5.3 Conclusion | 说明方案价值、试点条件和仍需真实数据验证的内容。 | 项目结论和采用理由。"
+      },
+      {
+        "locator": "table 3, row 1",
+        "text": "页面 | 采集内容和操作 | 交付物"
+      },
+      {
+        "locator": "table 3, row 2",
+        "text": "2.1 企业背景与定位 | 查官方企业介绍、品牌介绍和公开报告，整理品牌层级、酒店服务类别和出行场景。 | 企业—品牌—客户场景图。"
+      },
+      {
+        "locator": "table 3, row 3",
+        "text": "2.2 官网与预订触点 | 用统一模拟条件记录搜索、筛选、详情、会员提示和预订入口。保存步骤截图和查询日期。 | 预订路径和问题清单。"
+      },
+      {
+        "locator": "table 3, row 4",
+        "text": "2.3 公众号与小程序 | 查看品牌介绍、预订、积分、优惠券、会员中心和在线咨询。记录每项功能是否可找到及操作步数。 | 功能清单与截图。"
+      },
+      {
+        "locator": "table 3, row 5",
+        "text": "2.4 社交媒体与达人触点 | 选择小红书、抖音、微博等公开内容，记录账号类型、内容主题、互动和转化入口。 | 代表性案例和认知阶段分析。"
+      },
+      {
+        "locator": "table 3, row 6",
+        "text": "2.5 线上触点整合 | 串联内容浏览、酒店搜索、权益了解、预订和售后，检查渠道间的信息一致性。 | 客户线上触点图。"
+      },
+      {
+        "locator": "table 3, row 7",
+        "text": "2.6 线下入住触点 | 使用公开门店资料和地图记录品牌、位置、服务信息。实地观察时记录前台、入住、反馈和会员识别流程。 | 线上线下衔接分析。"
+      },
+      {
+        "locator": "table 3, row 8",
+        "text": "2.7 会员体系 | 从官方规则记录等级、积分、权益、限制和生效说明。 | 会员权益事实表和原型知识库输入。"
+      },
+      {
+        "locator": "table 4, row 1",
+        "text": "页面 | 分析任务 | 交付物"
+      },
+      {
+        "locator": "table 4, row 2",
+        "text": "2.8 客户评价 | 从两个以上可访问的公开渠道建立编码表，记录来源、日期、主题、短摘录和链接。 | 评价主题图和典型案例。"
+      },
+      {
+        "locator": "table 4, row 3",
+        "text": "2.9 客户旅程地图 | 按认知、考虑、预订、入住体验、留存记录行为、触点、需求和企业回应。 | 五阶段旅程图。"
+      },
+      {
+        "locator": "table 4, row 4",
+        "text": "2.10 客户痛点 | 判断问题影响的是选择效率、信任、服务体验还是复购，区分证实痛点与待验证假设。 | 痛点优先级表。"
+      },
+      {
+        "locator": "table 4, row 5",
+        "text": "2.11 CRM 改善机会 | 把高优先级痛点连接到权益检索、需求澄清、推荐、反馈分流和会员召回。 | 痛点—措施矩阵。"
+      },
+      {
+        "locator": "table 4, row 6",
+        "text": "2.12 竞争对手调研 | 按初步方案选锦江酒店，调研会员体系、官网、社交媒体、线下触点和营销方式。 | 竞争对象简介。"
+      },
+      {
+        "locator": "table 4, row 7",
+        "text": "2.13 CRM 策略比较 | 用权益理解、预订路径、服务入口、个性化互动和售后反馈等相同维度比较。 | CRM 对照表。"
+      },
+      {
+        "locator": "table 4, row 8",
+        "text": "2.14 SWOT | 每项 S、W、O、T 连接至少一项前述证据或明确的外部机会与风险。 | 有依据的 SWOT。"
+      },
+      {
+        "locator": "table 4, row 9",
+        "text": "2.15 需求映射 | 把前三项痛点映射到原型功能、数据、用户任务和测试方法，与成员 5、7确认。 | 需求追踪表。"
+      },
+      {
+        "locator": "table 5, row 1",
+        "text": "页面 | 具体任务 | 交付物"
+      },
+      {
+        "locator": "table 5, row 2",
+        "text": "3.1 CRM 问题与挑战 | 根据 2.15 将问题归为数据分散、权益理解、酒店匹配、服务反馈和持续互动。 | 问题树与优先顺序。"
+      },
+      {
+        "locator": "table 5, row 3",
+        "text": "3.2 AI 技术选择 | 选择知识检索式问答、需求识别与规则筛选、AIGC 文案和评价主题分析，说明数据、人力、审核和成本条件。 | 技术—问题—条件表。"
+      },
+      {
+        "locator": "table 5, row 4",
+        "text": "3.3 CRM 整体架构 | 展示数据采集、清洗、融合、数据仓库/客户数据库、分群评分、AI 服务、一对一营销和指标分析。 | 企业级 CRM 架构图。"
+      },
+      {
+        "locator": "table 5, row 5",
+        "text": "3.4 实施路线 | Phase 1 建立知识和数据治理，Phase 2 试点问答与推荐，Phase 3 试点个性化营销并持续优化。 | 三阶段路线图。"
+      },
+      {
+        "locator": "table 5, row 6",
+        "text": "3.5 成本效益与 KPI | 列出平台、数据、人力、测试和审核成本类别，定义任务完成率、回答准确率、推荐满意度、复购率和留存率。 | 成本类别和 KPI 定义。"
+      },
+      {
+        "locator": "table 6, row 1",
+        "text": "功能 | 输入 | 处理 | 输出与边界"
+      },
+      {
+        "locator": "table 6, row 2",
+        "text": "酒店推荐 | 城市、日期、预算、目的、会员等级、偏好。 | 识别缺失字段，筛选酒店目录，生成匹配理由。 | 候选建议和资料来源，不编造实时价格或房态。"
+      },
+      {
+        "locator": "table 6, row 3",
+        "text": "权益解答 | 会员等级、权益问题。 | 检索官方规则，识别适用条件和限制。 | 带来源的解释，无法确认时提示核验。"
+      },
+      {
+        "locator": "table 6, row 4",
+        "text": "营销生成 | 模拟会员画像、消费事件、生命周期、渠道。 | 分群并生成文案草稿，检查营销同意状态。 | 待人工审核草稿，不直接发送。"
+      },
+      {
+        "locator": "table 7, row 1",
+        "text": "任务 | 具体内容 | 准备材料"
+      },
+      {
+        "locator": "table 7, row 2",
+        "text": "4.1 开发背景与目标 | 根据 2.15 选定目标用户、优先任务、原型范围和成功标准，形成简短 PRD。 | 问题、用户、触发场景、输入、输出、数据、异常、验收方法。"
+      },
+      {
+        "locator": "table 7, row 3",
+        "text": "4.2 核心功能设计 | 写清酒店推荐、权益问答和营销生成的用户任务、规则、输入和输出。 | 功能模块图、字段清单和页面草图。"
+      },
+      {
+        "locator": "table 7, row 4",
+        "text": "4.3 使用场景与流程 | 绘制正常、缺信息和无法回答三种路径，标明用户输入、AI 处理和结果输出。 | 流程图、用户故事、验收条件。"
+      },
+      {
+        "locator": "table 8, row 1",
+        "text": "数据集 | 字段与用途 | 负责人"
+      },
+      {
+        "locator": "table 8, row 2",
+        "text": "酒店/品牌目录 | hotel_id、品牌、城市、区域、设施或定位、资料链接、采集日期。价格必须附查询条件和日期。 | 成员 2 提供资料，成员 5 定字段，成员 6 入库。"
+      },
+      {
+        "locator": "table 8, row 3",
+        "text": "会员权益知识库 | doc_id、等级、权益、适用条件、限制、规则信息、原始链接、摘录。 | 成员 2 采集，成员 5核对，成员 6 建索引。"
+      },
+      {
+        "locator": "table 8, row 4",
+        "text": "模拟会员表 | member_id、模拟等级、预算区间、偏好、最近入住日期、入住次数、沟通渠道、营销同意状态。 | 成员 5 设计 6–10 个画像，成员 6生成。"
+      },
+      {
+        "locator": "table 8, row 5",
+        "text": "模拟互动事件 | event_id、member_id、事件类型、日期、品牌、模拟消费或反馈、来源标签。 | 成员 5 定义，成员 6 构建。"
+      },
+      {
+        "locator": "table 8, row 6",
+        "text": "公开评价证据 | 来源、日期、短摘录、主题、证据编号。用于痛点分析。 | 成员 3 提供。"
+      },
+      {
+        "locator": "table 8, row 7",
+        "text": "测试运行日志 | 输入、预期、实际输出、引用来源、结果、缺陷编号、Prompt 版本。 | 成员 7维护，成员 6提供运行记录。"
+      },
+      {
+        "locator": "table 9, row 1",
+        "text": "页面 | 具体任务 | 交付物"
+      },
+      {
+        "locator": "table 9, row 2",
+        "text": "4.4 Prompt 设计 | 保存系统 Prompt、意图识别、推荐、权益问答和营销生成 Prompt 的完整原文、版本号及修改记录。 | Prompt 文档、版本对比和实际运行截图。"
+      },
+      {
+        "locator": "table 9, row 3",
+        "text": "4.5 技术架构 | 实现界面、意图提取、缺失信息判断、目录筛选、知识检索、来源检查、输出和日志。 | 原型架构图和数据流。"
+      },
+      {
+        "locator": "table 9, row 4",
+        "text": "4.6 开发过程 | 完成平台、资料、字段、路由、工作流、界面提示和兜底回复配置。 | 配置截图、开发步骤和版本记录。"
+      },
+      {
+        "locator": "table 9, row 5",
+        "text": "4.7 功能实现 | 为三个功能各保留至少一条端到端运行记录，交付冻结版本。 | 可运行原型、输入输出记录和已知限制。"
+      },
+      {
+        "locator": "table 10, row 1",
+        "text": "页面 | 具体任务 | 交付物"
+      },
+      {
+        "locator": "table 10, row 2",
+        "text": "4.8 测试与结果 | 为三项功能分别设计正常、缺失、边界和无法回答场景。记录输入、输出、来源、通过与否和失败原因。 | 测试用例表、运行截图和结果统计。"
+      },
+      {
+        "locator": "table 10, row 3",
+        "text": "4.9 优化与应用价值 | 将问题分成数据缺失、检索错误、Prompt 约束、路由错误和表达不清，与成员 6修复并回归测试。 | 优化前后对比和应用场景。"
+      },
+      {
+        "locator": "table 10, row 4",
+        "text": "4.10 最终展示 | 核对截图、日志和视频来自同一版本，制作功能完成清单、限制清单和三条演示脚本。 | 最终展示页、录屏素材和成果总结。"
+      },
+      {
+        "locator": "table 11, row 1",
+        "text": "交付物 | 主责 | 成员 5、6、7 的任务 | 验收标准"
+      },
+      {
+        "locator": "table 11, row 2",
+        "text": "5 分钟课堂展示视频 | 成员 4 | 成员 5讲业务场景，成员 6提供运行录屏，成员 7核验输出与测试版本。 | 界面、三项功能、实际输入输出和 CRM 价值完整。"
+      },
+      {
+        "locator": "table 11, row 3",
+        "text": "2 分钟课后视频 | 成员 2 | 三人提供压缩后的核心录屏、功能说明和最终版本号。 | 展示主要界面、核心功能和可运行效果。"
+      },
+      {
+        "locator": "table 11, row 4",
+        "text": "PPT 附录 | 成员 1 | 三人分别提交设计、开发、测试和视频贡献记录。 | 个人贡献与实际工作一致。"
+      }
+    ]
+  }
+]

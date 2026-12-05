@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#604795">
+  <meta name="description" content="华住会小华课堂交互原型，体验酒店需求澄清、差异化推荐和选择。">
+  <title>华住会 · 小华 AI 助手</title>
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTkiIGZpbGw9IiM2MjQ3OTUiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZThkYWY0IiBzdHJva2Utd2lkdGg9IjEuNyIvPjx0ZXh0IHg9IjMyIiB5PSI0NSIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPkg8L3RleHQ+PC9zdmc+Cg==" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  
+  
+</head>
+<body>
+  <main class="studio">
+    <aside class="intro">
+      <div class="studio-brand"><span class="brand-mark">H</span><span>华住会<span class="brand-sub">HUAZHU · XIAOHUA</span></span></div>
+      <div class="intro-copy"><div class="eyebrow"><span></span> 小华，你的华住会助手</div><h1>一句话，<br>开启好住体验。</h1><p>从出差订房，到住店服务。<br>把需求告诉小华，剩下的一起安排。</p></div>
+      <div class="demo-path"><span class="path-number">01</span><span>点击首页左上角「小华」</span></div>
+      <div class="demo-path"><span class="path-number">02</span><span>说说你的出差订房需求</span></div>
+      <div class="demo-path"><span class="path-number">03</span><span>对比特点，选一家合适的酒店</span></div>
+      <div class="intro-actions"><button class="studio-primary" data-action="open-agent">直接体验小华</button><button class="studio-secondary" data-action="reset">回到首页</button></div>
+      <div class="studio-foot"><span class="version">INTERACTIVE DEMO · V0.1</span><p>课堂模拟原型。酒店、价格、房态和服务结果均为演示数据，不产生真实订单。</p><button data-action="about" class="text-button">查看本版说明</button></div>
+    </aside>
+    <section class="device-zone" aria-label="华住会手机应用演示">
+      <div class="mobile-caption"><span class="brand-mark">H</span> 华住会 · 小华 <span>交互原型 V0.1</span></div>
+      <div class="device" id="device">
+        <div class="app-view" id="app"></div>
+        <div class="home-indicator" aria-hidden="true"></div>
+        <div class="overlay" id="overlay" hidden></div>
+        <div class="toast" id="toast" role="status" hidden></div>
+      </div>
+      <div class="device-caption">华住会界面模拟 <span>·</span> 体验入口与订房对话流程</div>
+    </section>
+  </main>
+<script src="booking.js"></script><script src="app.js"></script><script src="data.js"></script><script src="member-context.js"></script><script src="core.js"></script><script src="connected-data.js"></script><script src="care.js"></script><script src="v2.js"></script><script src="care-ui.js"></script></body>
+</html>
