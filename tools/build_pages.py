@@ -22,6 +22,8 @@ v2 = (OUT / 'v2.js').read_text()
 assert "mode:'research_catalogue'" in v2
 v2 = v2.replace("mode:'research_catalogue'", "mode:'simulated'", 1)
 v2 = v2.replace('本地适配器 · 模型未连接 · 资料状态随答案展示', '浏览器规则／检索 · 未调用模型或 MCP · 资料状态随答案展示')
+v2 = v2.replace('V2.4 · 语义接入版', 'V2.4 · 在线规则演示').replace('华住会 · 小华 V2.4 语义接入版', '华住会 · 小华在线课堂演示')
+assert '语义接入版' not in v2, 'Online title must describe the browser rule adapter'
 (OUT / 'v2.js').write_text(v2)
 (OUT / '.nojekyll').touch()
 # Catch missing script, stylesheet or local image paths before publishing.
