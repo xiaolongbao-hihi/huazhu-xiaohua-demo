@@ -1,0 +1,12 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),{createRequire}=require('node:module');
+const root=path.join(__dirname,'..'),localRequire=createRequire(path.join(root,'server.cjs'));
+function server(){let handle;const fakeServer={on(){},listen(){},address(){return {port:0}}};const req=name=>name==='node:http'?{createServer(fn){handle=fn;return fakeServer}}:name==='node:child_process'?{execFileSync(){throw Error('offline')},execFile(){}}:name==='./backend/deepseek.cjs'?{DeepSeekClient:class{publicStatus(){return {configured:false,connected:false,transport:'test_double'}}}}:localRequire(name);
+ vm.runInNewContext(fs.readFileSync(path.join(root,'server.cjs'),'utf8'),{require:req,__dirname:root,process:{env:{XIAOHUA_ENGINE:'rules',PORT:'0'},platform:'test',exit(){throw Error('exit')}},console:{log(){},error(){}},URL,setInterval(){return {unref(){}}},Buffer});
+ return async function(url,body,cookie){const headers={host:'localhost',...(cookie?{cookie}:{})},out={headers:{}};const request={url,method:'POST',headers,async *[Symbol.asyncIterator](){yield JSON.stringify(body)}};const res={setHeader(k,v){out.headers[k]=v},writeHead(code){out.status=code},end(text){out.body=JSON.parse(text)}};await handle(request,res);return out};}
+test('actual HTTP handler validates locale/hints and keeps cookie session across languages (no socket)',async()=>{const call=server();a.equal((await call('/api/session',{locale:'xx'})).status,400);let r=await call('/api/session',{member_id:'SIM-M001',locale:'en'});a.equal(r.status,200);const cookie=r.headers['Set-Cookie'].split(';')[0],session=r.body.context.session_id;
+ r=await call('/api/turn',{text:'Shenzhen, Futian, tomorrow, one night, under RMB 350 per room per night.',locale:'en'},cookie);a.equal(r.status,200);a.equal(r.body.context.city,'深圳');const state=JSON.stringify(r.body.context);
+ a.equal((await call('/api/turn',{text:'hi',locale:'xx'},cookie)).status,400);a.equal((await call('/api/turn',{text:'hi',locale:'en',intent_hint:'execute_payment'},cookie)).status,400);
+ r=await call('/api/turn',{text:'Keep the same budget.',locale:'zh-CN'},cookie);a.equal(r.status,200);a.equal(r.body.context.session_id,session);a.equal(r.body.context.budget_max,350);a.equal(r.body.context.budget_unit,'per_room_night');a.ok(state.includes('深圳'));
+ r=await call('/api/turn',{text:'How many more nights do I need to reach Platinum?',locale:'en'},cookie);a.equal(r.body.reply.result.data.remaining_nights,36);
+});

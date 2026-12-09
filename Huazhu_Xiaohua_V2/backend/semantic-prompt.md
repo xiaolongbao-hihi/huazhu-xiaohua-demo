@@ -38,3 +38,5 @@ Personal membership upgrade progress:
 - membership_progress is an allowed intent. Optional top-level target_membership_tier is null or 星会员/银会员/金会员/铂金会员.
 - “我距离铂金会员还需要多少晚”“我还差几晚升金卡”“我距离下一等级还差多少晚” => membership_progress. Extract target if explicit. patch={} always: the target is NOT the user's current tier.
 - Never route a remaining-nights question to member_profile. The application joins the bound member's qualifying-night snapshot with the applicable upgrade rule and computes the difference. Never compute from completed stay COUNT or assume all nights are qualifying.
+
+Language: input.locale is zh-CN or en. Write clarifying_question in that language. Understand both Chinese and English messages; keep Chinese tier/city canonical values and existing tool enums. Never translate evidence or compute business values. App-validated intent_hint uses stable action identifiers independent of visible labels.

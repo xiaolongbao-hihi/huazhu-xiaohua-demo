@@ -1,4 +1,5 @@
 'use strict';
+const I=require('../src/i18n.js');
 const B=require('../src/booking.js'),{ModelError,clean}=require('./deepseek.cjs');
 const {installUpgradeTool}=require('./upgrade-progress.cjs');
 const copy=x=>JSON.parse(JSON.stringify(x));
@@ -135,6 +136,9 @@ async function dispatch(agent,plan,message,version){
  }
 }
 function explicitUpgradePlan(message){
+ message=I.canonical(message);
+ const next=/我距离下一等级还差多少晚/.test(message);
+ if(next)return {intent:'membership_progress',patch:{},date_change:null,benefit_topic:null,query:'',event_type:null,selection_index:null,use_profile_budget:false,needs_clarification:false,clarifying_question:null,target_membership_tier:null};
  const text=message.replace(/[，。？！?！\s]/g,'');
  const m=text.match(/^(?:请问|小华)?我(?:现在|目前)?(?:距离|距)(铂金|白金|金|银|星)(?:会员|卡)?(?:还)?(?:需要|需|差)?(?:居住|入住|住)?(?:多少|几)(?:个)?(?:晚上|晚|房晚|间夜)(?:才能升级|才能升|才能到)?$/)
    ||text.match(/^(?:请问|小华)?我(?:现在|目前)?(?:升到|升至|升级到|升级成|成为)(铂金|白金|金|银|星)(?:会员|卡)?(?:还)?(?:需要|需|差)?(?:居住|入住|住)?(?:多少|几)(?:个)?(?:晚上|晚|房晚|间夜)$/);
@@ -148,11 +152,12 @@ async function processTurn(agent,rawText,client,options={}){
  const runtime=agent.call('get_runtime_capabilities'),context=agent.call('get_session_context');
  if(runtime.status!=='ok'||context.status!=='ok')return {kind:'error',text:'运行状态或会话读取失败，未继续查询。'};
  const version=c.version;
- const input={today:agent.clock(),timezone:'Asia/Shanghai',message,context:Object.fromEntries(CONTEXT_KEYS.map(k=>[k,c[k]??null])),
+ const input={locale:I.validLocale(options.locale)?options.locale:'zh-CN',today:agent.clock(),timezone:'Asia/Shanghai',message,context:Object.fromEntries(CONTEXT_KEYS.map(k=>[k,c[k]??null])),
    travel_advice_active:!!agent.travelAdviceActive,benefit_topic:agent.semanticBenefitTopic||null,recent_turns:(agent.semanticHistory||[]).slice(-8),
    last_results:(c.last_results?.hotels||[]).map((h,i)=>({index:i+1,title:h.title,city:h.city}))};
  const entries={'帮我找合适的酒店':'hotel_recommendation','问问我的会员权益':'benefit_question','看看适合我的出行建议':'travel_advice'};
- const intentHint=entries[message]===options.intent_hint?options.intent_hint:null;
+ const allowed=Object.keys(I.entryText);
+ const intentHint=allowed.includes(options.intent_hint)&&I.canonical(message).replace(/[。.!?]+$/,'')===I.entryText[options.intent_hint]?options.intent_hint:null;
  input.intent_hint=intentHint;
  let plan,reply,stage='semantic_parse';
  try{

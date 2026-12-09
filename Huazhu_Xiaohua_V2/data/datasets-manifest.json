@@ -1,6 +1,6 @@
 {
   "release_version": "classroom-2026-12-03-deepseek-v1.1",
-  "generated_at": "2026-12-03T13:38:27.285911+08:00",
+  "generated_at": "2026-12-09T10:11:22.185592+08:00",
   "storage_type": "local_json_files",
   "production_database": false,
   "model_connected": false,
@@ -16,7 +16,7 @@
       "data_mode": "team_research_summary",
       "integration_status": "connected_to_demo",
       "builder": "build_knowledge.py",
-      "sha256": "9b5ac07dec01f401cf1d5eaa41a8228f62fd4cc030436e31a214eea62e0808f0",
+      "sha256": "751b8bc2e2b83a02f48715a955157fa4c110d6b97bf9b04ae2f57b50431398a2",
       "notes": "包含新版摘要与历史规则，官方原件已核验数为0"
     },
     {

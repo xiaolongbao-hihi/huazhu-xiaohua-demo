@@ -1,0 +1,276 @@
+{
+  "base_commit": "e9b6fd622017ec7e4590bc1e764d7606be4ed37d",
+  "local_source_commit": "0e41e80",
+  "scope": "additive public bilingual update; untouched remote files retained",
+  "excluded": [
+    ".local",
+    ".env",
+    "credentials",
+    "cookies",
+    "runtime",
+    "team Word/Excel originals",
+    "docs/EXECUTION_TRACES.json",
+    "temporary outputs"
+  ],
+  "changed_files": [
+    {
+      "path": "BILINGUAL_UPLOAD_CHECKS.md",
+      "sha": "e49425ac069f6aa39ef4c370a272873623558b1a",
+      "size": 2663,
+      "sha256": "7ec2e5124809218f25dda5aad0cfdbd6eda007dc4f575b2cad02dfad89860792",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/README.md",
+      "sha": "3431903099a83153b14a6269893847ef004ab23f",
+      "size": 3997,
+      "sha256": "2c7b5223bcfdeca3896889d6e6065efb85f0a5836c4a84fb91d52f08fce6c431",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/semantic-agent.cjs",
+      "sha": "efdf90f7bc1de162c8825773fa97ccb1bb73a6cd",
+      "size": 20526,
+      "sha256": "22b367ec8d335e3cc7e2e4bec256a92feb82c644b3b659ee50ea0caf1285080d",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/semantic-prompt.md",
+      "sha": "49cd6b54702b49d2552f8e0840ba5e9a145eb774",
+      "size": 6774,
+      "sha256": "4300b73dba5cb0aec7e894860da1fd31d7c6aa57d9977cf810b9eeffd1a346ca",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/backend/upgrade-progress.cjs",
+      "sha": "0164d584c382bf702e5d7063a9a17a2615abd59c",
+      "size": 342,
+      "sha256": "f7960a9a5b96635adbe79a3221af173e40cce40301ba983bafec2850261b9702",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build.py",
+      "sha": "93535c9fa685c68601b72401081ff04d23323d74",
+      "size": 778,
+      "sha256": "72b71bc0ca88b81f4288786499cce6f0757f21940dfb60c5ff4aab16e79932e7",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/build_knowledge.py",
+      "sha": "97994ac86ffa7c2880aaf7bfe360f29a97661de3",
+      "size": 21406,
+      "sha256": "ac89b9afcff4eb84009b3ee8ee9eab43937355fdf5b67951fda26bf72bf850e1",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/datasets-manifest.json",
+      "sha": "b5ccacf175bb3538da4ae22e1df02978424f8133",
+      "size": 5076,
+      "sha256": "365a3d653877c5bb6639efba1765a4a300e33f383b12b409589022bb71dc77f1",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/data/kb.json",
+      "sha": "4dedb8bec537de78a03d3a8d9a5d720bd2cd4685",
+      "size": 61598,
+      "sha256": "751b8bc2e2b83a02f48715a955157fa4c110d6b97bf9b04ae2f57b50431398a2",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/dist/Huazhu_Xiaohua_V2.html",
+      "sha": "f00c91b60fbe0ce9ca6ffd7d26208f0727d60a80",
+      "size": 662289,
+      "sha256": "fd0193c289824b78dfecb2f8347cba4578b258a0ee0a5f8c4995ee5c57b28ba2",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/BILINGUAL_CHANGELOG.md",
+      "sha": "1c6dce878b2d3055f94ee34052066a2dd261060f",
+      "size": 6182,
+      "sha256": "74ef131d23c0448e89f724a5fa9b317b49b2c1ed9da993f076dd0807753234c5",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/BILINGUAL_COPY.csv",
+      "sha": "272c223c3fc916ac9b792056ef8bb20f8ab7176f",
+      "size": 16574,
+      "sha256": "acd0dc64ae8a2bf31318d4f42f6e6b0fa9618b9a4b0f7b1f48909d727cd29507",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/BILINGUAL_PREVIEW.html",
+      "sha": "f1d24d3702094294b544d5166c0d2e4e8cfb219c",
+      "size": 149267,
+      "sha256": "a2900979e64744990f8415186c628b43466b7ab8e664432eb02120038b913a0b",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/BILINGUAL_PYTHON_RESULTS.txt",
+      "sha": "43bbc40df8a983b01b3fc69a6c6993ca429f6b42",
+      "size": 130,
+      "sha256": "10ef18b779c913c47e1639f4e515342f74de30147d007a538a41958fd9b88cf0",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/docs/BILINGUAL_TEST_RESULTS.txt",
+      "sha": "4af574678235f3d4ecb78d5313c2b1735c7df87b",
+      "size": 32177,
+      "sha256": "c6144fb995da4193d16612d25ee756230ea918beb1c7af99daff905058c5be19",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/export_bilingual_preview.cjs",
+      "sha": "50b7d99913aa902558ffe9ccd3ba027f559d5b05",
+      "size": 4148,
+      "sha256": "2c4c8d5b38fd9da3ddb6ea30174f67007859049a3ce96e7ba781cee07014f7ee",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/knowledge/小华知识库_阅读版.md",
+      "sha": "37769b8622c6290fc90e1ff9cbff91ba3e99f0ac",
+      "size": 32071,
+      "sha256": "e73155a73b31a348b8a9bfb6c0c889714b1962a5508639f922a682dc9032cb18",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/organize_project.py",
+      "sha": "f7596ddfcb1b703fb5561a9b8d406a5644227ec0",
+      "size": 11095,
+      "sha256": "716901bd725a77a9159f8037fa5953f69c396fcc438f38e07c7114425abd6387",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/server.cjs",
+      "sha": "dcd370d519d96c248ce0cdb00b3a688849c47b4d",
+      "size": 6831,
+      "sha256": "ba0ef4b1dfe7bb05cb0a4ee97ec1a9a352f8992616d342932bf0c989823b7be3",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/app.js",
+      "sha": "b8fd044572a956cc3bb8720dd26398148124f0b6",
+      "size": 129068,
+      "sha256": "323d7109a8f3906681b5fb08e2a82b0d9526d5b280de70096929712922629f72",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/backend.js",
+      "sha": "ded8adaf343b4dd4915cf59029290a3d9b4f7981",
+      "size": 2908,
+      "sha256": "6c614e226a6aafc263a9d6eb2f038fe4241f4845dc2bd1d556c8fc6fe136c2da",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/bilingual-ui.js",
+      "sha": "2fe3b004700a23d30a5d7e1b665c9a60201672bf",
+      "size": 20607,
+      "sha256": "0c515e66c613f91295b950b3cd38e03a40e033d022af248f385b61e91b74b222",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/care-ui.js",
+      "sha": "bca4cbfbeda674b1c2df032dae9d1c793d812e52",
+      "size": 4119,
+      "sha256": "7fad8e92588e268441a445ac344d5df0d1901744a62550c9b9ff36204816f412",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/core.js",
+      "sha": "74c02dfa3100db88ca3b731d41be35a6c0e68bfd",
+      "size": 21892,
+      "sha256": "087e3583bbd45a4cd168400cbfa69c97f1e81eb1e7fb639d2052eb5842b56f16",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/data.js",
+      "sha": "77a8767187c6d73090fe078d2628681125d41097",
+      "size": 227158,
+      "sha256": "8db20ca4b9b3747a778af6a4328543bcd913b7dee0acecbe0cf97c74b8a6c871",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/i18n.js",
+      "sha": "73f8efdfbf77fa72303d4edb49109163148c24de",
+      "size": 9498,
+      "sha256": "cc43fc72f9e951b656ab7d0d1e630232087ce9d5163c81da8101175a4b8a075a",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/index.html",
+      "sha": "2bf5f798043ed3f3dca6512f233469a2159a5e49",
+      "size": 3383,
+      "sha256": "2127b5066dfeef0b2d79973adeed5348561f20184b12cad59aa050e999a926c8",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/offline-language.js",
+      "sha": "fe96172405504253f053394e311e96681f154e4f",
+      "size": 1422,
+      "sha256": "9a8e3e87e22dd5f155095d2c55a4cb56512cc89c2ba44a0cc06e4da72271d92b",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/presentation.js",
+      "sha": "b7ca2d6ebe8b0abe992e82257bf8635fc730f871",
+      "size": 21459,
+      "sha256": "74f8f9c585bd5ce0040846631008a217a42c08a70af3a678e3802d1ae6825a2d",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/progress-data.js",
+      "sha": "3c8daf420582a67cc77ce51dedc1646b1514a3a8",
+      "size": 510,
+      "sha256": "7ee910671bd55d59498fb443080b008137c9a84fc12eb5a08b49cfada5129a48",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/upgrade-progress.js",
+      "sha": "fce0856f8c0bf47e0cdc698c7a307a3a3f0dbaec",
+      "size": 5090,
+      "sha256": "05b2ae068581f331df4ccf1b0bcf6bbe1a26c2884b50fadd1567278bc754f6bb",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/src/v2.js",
+      "sha": "3af68fa6fa17f73e33086e0d8396fe67c3d0ab17",
+      "size": 21033,
+      "sha256": "91346487798d2fef2ea4e6de5adb8f65826ba111f20e845ab0179afad60a58b8",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/bilingual-handler.test.cjs",
+      "sha": "a08cca30950cb09ce0b71a374d28e47074bb7f74",
+      "size": 2565,
+      "sha256": "9aee912a9240e3c1214df7032d3dc7690830edf2e93cc82c2ecd9aca166c16e8",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/bilingual-ui.test.cjs",
+      "sha": "b9fc4cbe73ccf717c740db25a0d0bf125bfa4183",
+      "size": 3516,
+      "sha256": "18f1d4ac2958228002d401d88bcb51a9dec05ba1f4870a2ff8636556a447df48",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/bilingual.test.cjs",
+      "sha": "4782bcf35b48afcd978f7c64b659f882071429a2",
+      "size": 3382,
+      "sha256": "434e6a3591ecc4d35bec2d6b6647e2e651addb58fbb2206b7753c726e258a0e2",
+      "mode": "100644"
+    },
+    {
+      "path": "Huazhu_Xiaohua_V2/tests/connected-data.test.cjs",
+      "sha": "5d935a9677db89087d8b2009abe29048d59e36a4",
+      "size": 10513,
+      "sha256": "880457486e903329657f111895570e34f9ee9769d0ea504a71992162432fe17d",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "sha": "89c7316bfe058031858260e81e6b96f444fefa33",
+      "size": 4675,
+      "sha256": "a08c2571cef13a073f668c4fa5ff80c108bc1dc076b98fcce07f392a495fec2d",
+      "mode": "100644"
+    }
+  ]
+}
