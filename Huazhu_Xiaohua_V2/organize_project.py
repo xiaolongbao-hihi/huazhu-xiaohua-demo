@@ -27,6 +27,7 @@ def main():
     node=PROJECT/'runtime/py310-node20/bin/node'
     subprocess.run([str(node) if node.exists() else 'node',str(ROOT/'export_member_overview.cjs')],cwd=ROOT,check=True)
     subprocess.run([str(node) if node.exists() else 'node','-e',"require('./backend/upgrade-progress.cjs').installUpgradeTool({});require('node:fs').writeFileSync('data/tool-schemas.json',JSON.stringify(require('./src/core.js').schemas,null,2))"],cwd=ROOT,check=True)
+    subprocess.run([str(node) if node.exists() else 'node',str(ROOT/'export_bilingual_preview.cjs')],cwd=ROOT,check=True)
     read=lambda name:json.loads((ROOT/'data'/name).read_text())
     rows=[]
     def add(id,name,count,version,mode,status,builder,note):

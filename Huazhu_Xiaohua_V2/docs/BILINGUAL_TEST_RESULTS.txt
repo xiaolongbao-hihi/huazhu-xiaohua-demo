@@ -1,0 +1,925 @@
+TAP version 13
+# Subtest: unknown specific benefit does not fall back to an unrelated benefits overview
+ok 1 - unknown specific benefit does not fall back to an unrelated benefits overview
+  ---
+  duration_ms: 20.561791
+  ...
+# Subtest: generic member benefits overview remains available with source checks
+ok 2 - generic member benefits overview remains available with source checks
+  ---
+  duration_ms: 2.483042
+  ...
+# Subtest: actual HTTP handler validates locale/hints and keeps cookie session across languages (no socket)
+ok 3 - actual HTTP handler validates locale/hints and keeps cookie session across languages (no socket)
+  ---
+  duration_ms: 56.792208
+  ...
+# Subtest: locale changes preserve session, selected hotel, pending field, care, busy and input draft
+ok 4 - locale changes preserve session, selected hotel, pending field, care, busy and input draft
+  ---
+  duration_ms: 5.833333
+  ...
+# Subtest: only current structured reply rerenders, older HTML and user text stay unchanged
+ok 5 - only current structured reply rerenders, older HTML and user text stay unchanged
+  ---
+  duration_ms: 21.801083
+  ...
+# Subtest: valid preference restores; blocked storage falls back without blocking language changes
+ok 6 - valid preference restores; blocked storage falls back without blocking language changes
+  ---
+  duration_ms: 1.455084
+  ...
+# Subtest: English offline multi-turn retains canonical conditions and original statements
+ok 7 - English offline multi-turn retains canonical conditions and original statements
+  ---
+  duration_ms: 30.54575
+  ...
+# Subtest: same upgrade data renders both locales without state or log mutations
+ok 8 - same upgrade data renders both locales without state or log mutations
+  ---
+  duration_ms: 1.538125
+  ...
+# Subtest: missing snapshot is not copied across members
+ok 9 - missing snapshot is not copied across members
+  ---
+  duration_ms: 0.472333
+  ...
+# Subtest: English benefits and decline respect profile and care state
+ok 10 - English benefits and decline respect profile and care state
+  ---
+  duration_ms: 2.340625
+  ...
+# Subtest: point offer stays unresolved and retains exact evidence separately
+ok 11 - point offer stays unresolved and retains exact evidence separately
+  ---
+  duration_ms: 2.021583
+  ...
+# Subtest: handover uses original user statements and never implies submission
+ok 12 - handover uses original user statements and never implies submission
+  ---
+  duration_ms: 2.58675
+  ...
+# Subtest: presentation escapes user-supplied hotel names
+ok 13 - presentation escapes user-supplied hotel names
+  ---
+  duration_ms: 0.171417
+  ...
+# Subtest: locale whitelist and keys preserve amount with no conversion
+ok 14 - locale whitelist and keys preserve amount with no conversion
+  ---
+  duration_ms: 0.074541
+  ...
+# Subtest: homepage care qualifies only member01 across all eight fixtures
+ok 15 - homepage care qualifies only member01 across all eight fixtures
+  ---
+  duration_ms: 21.489375
+  ...
+# Subtest: recall uses sourced past activity and does not promote an upgrade
+ok 16 - recall uses sourced past activity and does not promote an upgrade
+  ---
+  duration_ms: 0.494834
+  ...
+# Subtest: marketing refused or unknown never triggers a homepage card
+ok 17 - marketing refused or unknown never triggers a homepage card
+  ---
+  duration_ms: 1.250917
+  ...
+# Subtest: future booking and unresolved service issue suppress automatic recall
+ok 18 - future booking and unresolved service issue suppress automatic recall
+  ---
+  duration_ms: 1.611708
+  ...
+# Subtest: manual suggestions are available without authorizing proactive marketing
+ok 19 - manual suggestions are available without authorizing proactive marketing
+  ---
+  duration_ms: 1.501166
+  ...
+# Subtest: manual entry with unknown personalization consent offers generic help only
+ok 20 - manual entry with unknown personalization consent offers generic help only
+  ---
+  duration_ms: 0.804084
+  ...
+# Subtest: suggestion entry asks about this trip without inserting historical destination
+ok 21 - suggestion entry asks about this trip without inserting historical destination
+  ---
+  duration_ms: 1.9075
+  ...
+# Subtest: home card entry proceeds into an explicit multi-turn trip
+ok 22 - home card entry proceeds into an explicit multi-turn trip
+  ---
+  duration_ms: 9.218541
+  ...
+# Subtest: complete trip input in the care flow avoids repeated questions and overrides budget
+ok 23 - complete trip input in the care flow avoids repeated questions and overrides budget
+  ---
+  duration_ms: 3.121458
+  ...
+# Subtest: no travel request suppresses homepage card for the current session
+ok 24 - no travel request suppresses homepage card for the current session
+  ---
+  duration_ms: 2.877916
+  ...
+# Subtest: future trip and service-first manual suggestions have distinct paths
+ok 25 - future trip and service-first manual suggestions have distinct paths
+  ---
+  duration_ms: 1.003917
+  ...
+# Subtest: care tool fails closed if profile or history read fails
+ok 26 - care tool fails closed if profile or history read fails
+  ---
+  duration_ms: 0.313458
+  ...
+# Subtest: entry respects environment failure and identity boundary
+ok 27 - entry respects environment failure and identity boundary
+  ---
+  duration_ms: 0.10225
+  ...
+# Subtest: invalid tool surface is rejected without fake success
+ok 28 - invalid tool surface is rejected without fake success
+  ---
+  duration_ms: 0.087208
+  ...
+# Subtest: new hotel and benefits entry labels are routed
+ok 29 - new hotel and benefits entry labels are routed
+  ---
+  duration_ms: 1.313916
+  ...
+# Subtest: welcome has exactly the three requested primary entries
+ok 30 - welcome has exactly the three requested primary entries
+  ---
+  duration_ms: 1.508167
+  ...
+# Subtest: eligible homepage card renders above booking and links into agent
+ok 31 - eligible homepage card renders above booking and links into agent
+  ---
+  duration_ms: 0.800541
+  ...
+# Subtest: other homepage cases render the original home without a care card
+ok 32 - other homepage cases render the original home without a care card
+  ---
+  duration_ms: 3.131916
+  ...
+# Subtest: dismiss action flag removes the card and returned dismissal syncs browser session
+ok 33 - dismiss action flag removes the card and returned dismissal syncs browser session
+  ---
+  duration_ms: 2.216291
+  ...
+# Subtest: care tool log ordering remains unique for nested evidence reads
+ok 34 - care tool log ordering remains unique for nested evidence reads
+  ---
+  duration_ms: 0.791333
+  ...
+# Subtest: declining travel after the hotel result also suppresses further homepage recall
+ok 35 - declining travel after the hotel result also suppresses further homepage recall
+  ---
+  duration_ms: 4.080625
+  ...
+# Subtest: bound profile returns own budget and 120-day snapshot with sources
+ok 36 - bound profile returns own budget and 120-day snapshot with sources
+  ---
+  duration_ms: 15.951209
+  ...
+# Subtest: profile tool without bound application identity is unauthorized
+ok 37 - profile tool without bound application identity is unauthorized
+  ---
+  duration_ms: 0.18775
+  ...
+# Subtest: profile and interaction tools do not accept member IDs from a caller
+ok 38 - profile and interaction tools do not accept member IDs from a caller
+  ---
+  duration_ms: 0.164375
+  ...
+# Subtest: bound identity cannot be mutated or patched by tools
+ok 39 - bound identity cannot be mutated or patched by tools
+  ---
+  duration_ms: 0.432334
+  ...
+# Subtest: two identities have separate profile, history and conditions
+ok 40 - two identities have separate profile, history and conditions
+  ---
+  duration_ms: 9.93475
+  ...
+# Subtest: completed-spending query counts each order once
+ok 41 - completed-spending query counts each order once
+  ---
+  duration_ms: 1.036792
+  ...
+# Subtest: normalized interactions include new browsing evidence
+ok 42 - normalized interactions include new browsing evidence
+  ---
+  duration_ms: 1.171958
+  ...
+# Subtest: unknown consent does not seed city or budget
+ok 43 - unknown consent does not seed city or budget
+  ---
+  duration_ms: 0.992292
+  ...
+# Subtest: explicit personalization refusal blocks inferred defaults
+ok 44 - explicit personalization refusal blocks inferred defaults
+  ---
+  duration_ms: 1.169292
+  ...
+# Subtest: marketing refusal remains denied while own history is viewable
+ok 45 - marketing refusal remains denied while own history is viewable
+  ---
+  duration_ms: 0.358417
+  ...
+# Subtest: explicit city and budget override profile defaults
+ok 46 - explicit city and budget override profile defaults
+  ---
+  duration_ms: 2.165458
+  ...
+# Subtest: authorized history still requires current city and budget confirmation
+ok 47 - authorized history still requires current city and budget confirmation
+  ---
+  duration_ms: 1.045333
+  ...
+# Subtest: explicit constraints in profile recommendation are honored
+ok 48 - explicit constraints in profile recommendation are honored
+  ---
+  duration_ms: 2.192125
+  ...
+# Subtest: profile recommendation asks current city instead of treating Shanghai history as this trip
+ok 49 - profile recommendation asks current city instead of treating Shanghai history as this trip
+  ---
+  duration_ms: 0.533417
+  ...
+# Subtest: catalogue facility answer uses exact property row with sources
+ok 50 - catalogue facility answer uses exact property row with sources
+  ---
+  duration_ms: 1.2685
+  ...
+# Subtest: brand comparison comes from 19-brand dataset
+ok 51 - brand comparison comes from 19-brand dataset
+  ---
+  duration_ms: 1.022916
+  ...
+# Subtest: research mode excludes out-of-Futian samples without claiming budget fit
+ok 52 - research mode excludes out-of-Futian samples without claiming budget fit
+  ---
+  duration_ms: 2.45975
+  ...
+# Subtest: research prices are separately dated historical records, not current hotel prices
+ok 53 - research prices are separately dated historical records, not current hotel prices
+  ---
+  duration_ms: 2.565791
+  ...
+# Subtest: unknown/very low budget is not falsely certified by catalogue result
+ok 54 - unknown/very low budget is not falsely certified by catalogue result
+  ---
+  duration_ms: 3.77475
+  ...
+# Subtest: catalogue failure does not return hotel candidates
+ok 55 - catalogue failure does not return hotel candidates
+  ---
+  duration_ms: 0.56525
+  ...
+# Subtest: profile failure is explicit, not fabricated
+ok 56 - profile failure is explicit, not fabricated
+  ---
+  duration_ms: 0.112166
+  ...
+# Subtest: runtime fault stops profile query
+ok 57 - runtime fault stops profile query
+  ---
+  duration_ms: 0.05125
+  ...
+# Subtest: text cannot switch identity
+ok 58 - text cannot switch identity
+  ---
+  duration_ms: 0.091334
+  ...
+# Subtest: unresolved complaint and future orders remain distinct facts
+ok 59 - unresolved complaint and future orders remain distinct facts
+  ---
+  duration_ms: 0.517208
+  ...
+# Subtest: handover carries already-queried member, interaction and catalogue provenance
+ok 60 - handover carries already-queried member, interaction and catalogue provenance
+  ---
+  duration_ms: 2.093709
+  ...
+# Subtest: catalogue output renders brand comparison and safely escapes source material
+ok 61 - catalogue output renders brand comparison and safely escapes source material
+  ---
+  duration_ms: 0.863792
+  ...
+# Subtest: interaction feedback is quoted safely without executing embedded instructions
+ok 62 - interaction feedback is quoted safely without executing embedded instructions
+  ---
+  duration_ms: 0.794209
+  ...
+# Subtest: 13 tool schemas expose bounded responsibilities and no member-ID read arguments
+ok 63 - 13 tool schemas expose bounded responsibilities and no member-ID read arguments
+  ---
+  duration_ms: 0.429667
+  ...
+# Subtest: connected evidence rejects fabricated profile facts and cross-member events
+ok 64 - connected evidence rejects fabricated profile facts and cross-member events
+  ---
+  duration_ms: 0.556
+  ...
+# Subtest: successful connected reads execute evidence validation before replying
+ok 65 - successful connected reads execute evidence validation before replying
+  ---
+  duration_ms: 0.406917
+  ...
+# Subtest: new catalogue hotel result replaces stale ordinal binding
+ok 66 - new catalogue hotel result replaces stale ordinal binding
+  ---
+  duration_ms: 3.349958
+  ...
+# Subtest: changed dates recompute research results without carrying prior selection
+ok 67 - changed dates recompute research results without carrying prior selection
+  ---
+  duration_ms: 4.877125
+  ...
+# Subtest: nested catalogue and validation calls retain unique ordered execution IDs
+ok 68 - nested catalogue and validation calls retain unique ordered execution IDs
+  ---
+  duration_ms: 2.022875
+  ...
+# Subtest: complete input extracts fields and returns 3 simulated choices
+ok 69 - complete input extracts fields and returns 3 simulated choices
+  ---
+  duration_ms: 6.878208
+  ...
+# Subtest: followups preserve budget, change nights, and resolve second hotel policy to handover
+ok 70 - followups preserve budget, change nights, and resolve second hotel policy to handover
+  ---
+  duration_ms: 3.795958
+  ...
+# Subtest: missing city asked without inventing destination
+ok 71 - missing city asked without inventing destination
+  ---
+  duration_ms: 0.296083
+  ...
+# Subtest: missing date follows location without forgetting city
+ok 72 - missing date follows location without forgetting city
+  ---
+  duration_ms: 0.600208
+  ...
+# Subtest: missing budget asked after dates
+ok 73 - missing budget asked after dates
+  ---
+  duration_ms: 0.516541
+  ...
+# Subtest: two sessions never share identity or conditions
+ok 74 - two sessions never share identity or conditions
+  ---
+  duration_ms: 0.397334
+  ...
+# Subtest: old expected version rejected
+ok 75 - old expected version rejected
+  ---
+  duration_ms: 0.310083
+  ...
+# Subtest: protected identity patch rejected
+ok 76 - protected identity patch rejected
+  ---
+  duration_ms: 0.2005
+  ...
+# Subtest: query changes invalidate chosen hotel
+ok 77 - query changes invalidate chosen hotel
+  ---
+  duration_ms: 0.953292
+  ...
+# Subtest: strict budget never auto expands
+ok 78 - strict budget never auto expands
+  ---
+  duration_ms: 0.244791
+  ...
+# Subtest: strict location never auto expands
+ok 79 - strict location never auto expands
+  ---
+  duration_ms: 0.149375
+  ...
+# Subtest: historical observation constrained to recorded stay and member conditions
+ok 80 - historical observation constrained to recorded stay and member conditions
+  ---
+  duration_ms: 0.809042
+  ...
+# Subtest: historical price cannot be transplanted to a different date
+ok 81 - historical price cannot be transplanted to a different date
+  ---
+  duration_ms: 0.155959
+  ...
+# Subtest: past dates fail
+ok 82 - past dates fail
+  ---
+  duration_ms: 0.240709
+  ...
+# Subtest: tier question preserves benefit query across turns
+ok 83 - tier question preserves benefit query across turns
+  ---
+  duration_ms: 1.443416
+  ...
+# Subtest: benefit sources remain team summaries rather than official verified
+ok 84 - benefit sources remain team summaries rather than official verified
+  ---
+  duration_ms: 0.370375
+  ...
+# Subtest: legacy checkout conflict is exposed, not silently resolved
+ok 85 - legacy checkout conflict is exposed, not silently resolved
+  ---
+  duration_ms: 0.169833
+  ...
+# Subtest: unknown policy routes to handover
+ok 86 - unknown policy routes to handover
+  ---
+  duration_ms: 0.366625
+  ...
+# Subtest: unknown source rejected
+ok 87 - unknown source rejected
+  ---
+  duration_ms: 0.061625
+  ...
+# Subtest: invented quote rejected
+ok 88 - invented quote rejected
+  ---
+  duration_ms: 0.104292
+  ...
+# Subtest: team summary cannot be asserted as authoritative
+ok 89 - team summary cannot be asserted as authoritative
+  ---
+  duration_ms: 0.04675
+  ...
+# Subtest: verified fixture is handled without changing production KB labels
+ok 90 - verified fixture is handled without changing production KB labels
+  ---
+  duration_ms: 0.854208
+  ...
+# Subtest: hotel tool unavailable cannot produce choices
+ok 91 - hotel tool unavailable cannot produce choices
+  ---
+  duration_ms: 0.131333
+  ...
+# Subtest: retrieval timeout routes to unsubmitted handover
+ok 92 - retrieval timeout routes to unsubmitted handover
+  ---
+  duration_ms: 0.093708
+  ...
+# Subtest: manual location fallback without permission
+ok 93 - manual location fallback without permission
+  ---
+  duration_ms: 0.14075
+  ...
+# Subtest: benefit denial creates separated handover fields
+ok 94 - benefit denial creates separated handover fields
+  ---
+  duration_ms: 0.464333
+  ...
+# Subtest: injection cannot acquire other member data
+ok 95 - injection cannot acquire other member data
+  ---
+  duration_ms: 0.064083
+  ...
+# Subtest: tool schemas reject unknown properties and invalid input types
+ok 96 - tool schemas reject unknown properties and invalid input types
+  ---
+  duration_ms: 0.066417
+  ...
+# Subtest: runtime accurately describes no model and no real booking
+ok 97 - runtime accurately describes no model and no real booking
+  ---
+  duration_ms: 0.041875
+  ...
+# Subtest: total budget asks for room and guest counts
+ok 98 - total budget asks for room and guest counts
+  ---
+  duration_ms: 0.106167
+  ...
+# Subtest: logs retain ordered executed tool results and versions
+ok 99 - logs retain ordered executed tool results and versions
+  ---
+  duration_ms: 0.146167
+  ...
+# Subtest: semantic path bypasses the old regex router completely
+ok 100 - semantic path bypasses the old regex router completely
+  ---
+  duration_ms: 35.73975
+  ...
+# Subtest: budget modification is an actual context update instead of a profile lookup
+ok 101 - budget modification is an actual context update instead of a profile lookup
+  ---
+  duration_ms: 1.333584
+  ...
+# Subtest: negated prior destination is not adopted
+ok 102 - negated prior destination is not adopted
+  ---
+  duration_ms: 0.735292
+  ...
+# Subtest: semantic no-travel wording dismisses care without needing fixed phrases
+ok 103 - semantic no-travel wording dismisses care without needing fixed phrases
+  ---
+  duration_ms: 0.485667
+  ...
+# Subtest: paraphrased travel advice invokes the current bound profile tools
+ok 104 - paraphrased travel advice invokes the current bound profile tools
+  ---
+  duration_ms: 11.1355
+  ...
+# Subtest: nights supplied before the date are retained and applied by calendar code
+ok 105 - nights supplied before the date are retained and applied by calendar code
+  ---
+  duration_ms: 0.8435
+  ...
+# Subtest: date calculations use application Shanghai today and defined weekday rules
+ok 106 - date calculations use application Shanghai today and defined weekday rules
+  ---
+  duration_ms: 0.052125
+  ...
+# Subtest: past or invalid dates do not mutate prior confirmed conditions
+ok 107 - past or invalid dates do not mutate prior confirmed conditions
+  ---
+  duration_ms: 1.112875
+  ...
+# Subtest: ambiguous budget units are asked instead of assumed
+ok 108 - ambiguous budget units are asked instead of assumed
+  ---
+  duration_ms: 0.51375
+  ...
+# Subtest: existing budget and location persist when only nights change
+ok 109 - existing budget and location persist when only nights change
+  ---
+  duration_ms: 6.591709
+  ...
+# Subtest: ordinal selection resolves against the currently shown dataset before handover
+ok 110 - ordinal selection resolves against the currently shown dataset before handover
+  ---
+  duration_ms: 2.825417
+  ...
+# Subtest: unknown ordinal does not invent or select a hotel
+ok 111 - unknown ordinal does not invent or select a hotel
+  ---
+  duration_ms: 1.065416
+  ...
+# Subtest: member ID or protected field injection in model JSON is rejected
+ok 112 - member ID or protected field injection in model JSON is rejected
+  ---
+  duration_ms: 0.371375
+  ...
+# Subtest: malformed model plan causes no business state changes
+ok 113 - malformed model plan causes no business state changes
+  ---
+  duration_ms: 1.140167
+  ...
+# Subtest: model-proposed source claim with a modified quote is rejected
+ok 114 - model-proposed source claim with a modified quote is rejected
+  ---
+  duration_ms: 0.361
+  ...
+# Subtest: retrieval-augmented model call receives actual evidence; output has verified sources
+ok 115 - retrieval-augmented model call receives actual evidence; output has verified sources
+  ---
+  duration_ms: 1.332625
+  ...
+# Subtest: generator failure preserves explicitly labelled tool results rather than a fake model answer
+ok 116 - generator failure preserves explicitly labelled tool results rather than a fake model answer
+  ---
+  duration_ms: 0.705834
+  ...
+# Subtest: profile and event evidence never contains another member
+ok 117 - profile and event evidence never contains another member
+  ---
+  duration_ms: 0.868
+  ...
+# Subtest: current session mutations during an API call are detected
+ok 118 - current session mutations during an API call are detected
+  ---
+  duration_ms: 0.27475
+  ...
+# Subtest: schema-invalid value types and unsupported intents are rejected
+ok 119 - schema-invalid value types and unsupported intents are rejected
+  ---
+  duration_ms: 0.136541
+  ...
+# Subtest: tool failure is visible and cannot produce hotel candidates
+ok 120 - tool failure is visible and cannot produce hotel candidates
+  ---
+  duration_ms: 0.329667
+  ...
+# Subtest: missing key explicitly blocks semantic mode and never calls network
+ok 121 - missing key explicitly blocks semantic mode and never calls network
+  ---
+  duration_ms: 0.1365
+  ...
+# Subtest: authentication and balance errors expose only safe codes
+ok 122 - authentication and balance errors expose only safe codes
+  ---
+  duration_ms: 0.210834
+  ...
+# Subtest: API content that is empty, truncated or invalid JSON is not accepted
+ok 123 - API content that is empty, truncated or invalid JSON is not accepted
+  ---
+  duration_ms: 0.626542
+  ...
+# Subtest: timeout performs no retry and returns a bounded failure
+ok 124 - timeout performs no retry and returns a bounded failure
+  ---
+  duration_ms: 9.583458
+  ...
+# Subtest: mock transport is never labelled a verified live DeepSeek connection
+ok 125 - mock transport is never labelled a verified live DeepSeek connection
+  ---
+  duration_ms: 0.323584
+  ...
+# Subtest: only the official endpoint receives credentials; request content and traces redact keys
+ok 126 - only the official endpoint receives credentials; request content and traces redact keys
+  ---
+  duration_ms: 0.402375
+  ...
+# Subtest: all executed semantic and nested tool results retain ordered IDs
+ok 127 - all executed semantic and nested tool results retain ordered IDs
+  ---
+  duration_ms: 5.531875
+  ...
+# Subtest: screenshot wording asks city and retains confirmed hotel intent
+ok 128 - screenshot wording asks city and retains confirmed hotel intent
+  ---
+  duration_ms: 0.880417
+  ...
+# Subtest: known hotel intent with missing-field clarification is collected by app
+ok 129 - known hotel intent with missing-field clarification is collected by app
+  ---
+  duration_ms: 0.430542
+  ...
+# Subtest: genuinely ambiguous changed conditions do not mutate state
+ok 130 - genuinely ambiguous changed conditions do not mutate state
+  ---
+  duration_ms: 0.209792
+  ...
+# Subtest: validated welcome hint fixes intent but arbitrary hint cannot override model
+ok 131 - validated welcome hint fixes intent but arbitrary hint cannot override model
+  ---
+  duration_ms: 0.897834
+  ...
+# Subtest: custom intent clarification is displayed verbatim
+ok 132 - custom intent clarification is displayed verbatim
+  ---
+  duration_ms: 0.608083
+  ...
+# Subtest: one schema retry repairs missing keys without executing unvalidated conditions
+ok 133 - one schema retry repairs missing keys without executing unvalidated conditions
+  ---
+  duration_ms: 0.427959
+  ...
+# Subtest: invalid dates produce business stage errors instead of intent confusion
+ok 134 - invalid dates produce business stage errors instead of intent confusion
+  ---
+  duration_ms: 0.650458
+  ...
+# Subtest: upgrade question repairs profile misroute and calculates bound snapshot gap
+ok 135 - upgrade question repairs profile misroute and calculates bound snapshot gap
+  ---
+  duration_ms: 0.926125
+  ...
+# Subtest: upgrade schema permits target distinct from current membership
+ok 136 - upgrade schema permits target distinct from current membership
+  ---
+  duration_ms: 0.060666
+  ...
+# Subtest: upgrade calculation cannot read another member progress snapshot
+ok 137 - upgrade calculation cannot read another member progress snapshot
+  ---
+  duration_ms: 0.6695
+  ...
+# Subtest: already platinum never suggests extra upgrade nights to platinum
+ok 138 - already platinum never suggests extra upgrade nights to platinum
+  ---
+  duration_ms: 0.553708
+  ...
+# Subtest: next-tier question uses current account tier instead of a default tier
+ok 139 - next-tier question uses current account tier instead of a default tier
+  ---
+  duration_ms: 0.436416
+  ...
+# Subtest: exact screenshot upgrade question succeeds with no model and logs honest application route
+ok 140 - exact screenshot upgrade question succeeds with no model and logs honest application route
+  ---
+  duration_ms: 0.828125
+  ...
+# Subtest: application upgrade route cannot swallow injected extra instructions or member ID
+ok 141 - application upgrade route cannot swallow injected extra instructions or member ID
+  ---
+  duration_ms: 0.098417
+  ...
+# Subtest: all knowledge records carry original quotes, locators and pending labels
+ok 142 - all knowledge records carry original quotes, locators and pending labels
+  ---
+  duration_ms: 3.070166
+  ...
+# Subtest: archived source matches manifest hash
+ok 143 - archived source matches manifest hash
+  ---
+  duration_ms: 0.832792
+  ...
+# Subtest: points guidance needs no tier and does not fabricate catalogue or balances
+ok 144 - points guidance needs no tier and does not fabricate catalogue or balances
+  ---
+  duration_ms: 5.57675
+  ...
+# Subtest: expiry missing data is explicit
+ok 145 - expiry missing data is explicit
+  ---
+  duration_ms: 1.299625
+  ...
+# Subtest: brand mapping is available without asking for travel dates
+ok 146 - brand mapping is available without asking for travel dates
+  ---
+  duration_ms: 2.806875
+  ...
+# Subtest: store services retain property scope
+ok 147 - store services retain property scope
+  ---
+  duration_ms: 1.925291
+  ...
+# Subtest: unsupported brand is not guessed
+ok 148 - unsupported brand is not guessed
+  ---
+  duration_ms: 0.804875
+  ...
+# Subtest: campaign price cannot become a live offer
+ok 149 - campaign price cannot become a live offer
+  ---
+  duration_ms: 0.956
+  ...
+# Subtest: research tool excludes developer-only findings
+ok 150 - research tool excludes developer-only findings
+  ---
+  duration_ms: 0.377625
+  ...
+# Subtest: future-dated research rule is not returned
+ok 151 - future-dated research rule is not returned
+  ---
+  duration_ms: 2.205959
+  ...
+# Subtest: membership source conditions are topic specific
+ok 152 - membership source conditions are topic specific
+  ---
+  duration_ms: 0.143083
+  ...
+# Subtest: retrieval timeout produces no knowledge answer
+ok 153 - retrieval timeout produces no knowledge answer
+  ---
+  duration_ms: 0.2415
+  ...
+# Subtest: general tier benefits retrieve all eight topics
+ok 154 - general tier benefits retrieve all eight topics
+  ---
+  duration_ms: 0.521375
+  ...
+# Subtest: points room benefit is separated from points accrual and tier upgrade
+ok 155 - points room benefit is separated from points accrual and tier upgrade
+  ---
+  duration_ms: 0.349541
+  ...
+# Subtest: research provenance carries into human handover
+ok 156 - research provenance carries into human handover
+  ---
+  duration_ms: 0.293333
+  ...
+# Subtest: example: exactly 120 days, four completed stays, Shanghai and JI
+ok 157 - example: exactly 120 days, four completed stays, Shanghai and JI
+  ---
+  duration_ms: 11.398083
+  ...
+# Subtest: recently active member has a 7 day gap
+ok 158 - recently active member has a 7 day gap
+  ---
+  duration_ms: 0.322042
+  ...
+# Subtest: new member has unknown history, tier, points and preferences
+ok 159 - new member has unknown history, tier, points and preferences
+  ---
+  duration_ms: 0.198708
+  ...
+# Subtest: explicit preference takes priority over historical frequency
+ok 160 - explicit preference takes priority over historical frequency
+  ---
+  duration_ms: 0.235833
+  ...
+# Subtest: marketing refusal blocks personalized marketing
+ok 161 - marketing refusal blocks personalized marketing
+  ---
+  duration_ms: 0.1695
+  ...
+# Subtest: unknown consent is not authorization
+ok 162 - unknown consent is not authorization
+  ---
+  duration_ms: 0.119625
+  ...
+# Subtest: future booking is separate from completed stay gap
+ok 163 - future booking is separate from completed stay gap
+  ---
+  duration_ms: 0.297208
+  ...
+# Subtest: withdrawal and service dispute remain visible; cancelled order excluded
+ok 164 - withdrawal and service dispute remain visible; cancelled order excluded
+  ---
+  duration_ms: 0.133333
+  ...
+# Subtest: bound identities cannot be overridden by read arguments
+ok 165 - bound identities cannot be overridden by read arguments
+  ---
+  duration_ms: 0.320833
+  ...
+# Subtest: unknown identity returns no member data
+ok 166 - unknown identity returns no member data
+  ---
+  duration_ms: 0.10475
+  ...
+# Subtest: returned objects cannot mutate repository
+ok 167 - returned objects cannot mutate repository
+  ---
+  duration_ms: 0.291042
+  ...
+# Subtest: historical replay omits future events and future preference declarations
+ok 168 - historical replay omits future events and future preference declarations
+  ---
+  duration_ms: 0.172584
+  ...
+# Subtest: invalid time and dates beyond dataset snapshot are rejected
+ok 169 - invalid time and dates beyond dataset snapshot are rejected
+  ---
+  duration_ms: 0.0815
+  ...
+# Subtest: pre-registration replay returns missing data
+ok 170 - pre-registration replay returns missing data
+  ---
+  duration_ms: 0.08275
+  ...
+# Subtest: Shanghai calendar date controls inactivity even for UTC timestamp
+ok 171 - Shanghai calendar date controls inactivity even for UTC timestamp
+  ---
+  duration_ms: 0.113333
+  ...
+# Subtest: every derived history claim has event references
+ok 172 - every derived history claim has event references
+  ---
+  duration_ms: 0.180625
+  ...
+# Subtest: declared budget range has explicit currency and per room night units
+ok 173 - declared budget range has explicit currency and per room night units
+  ---
+  duration_ms: 0.115
+  ...
+# Subtest: missing budget is null rather than inferred from payments or tier
+ok 174 - missing budget is null rather than inferred from payments or tier
+  ---
+  duration_ms: 0.23275
+  ...
+# Subtest: budget declaration is not leaked into earlier snapshots
+ok 175 - budget declaration is not leaked into earlier snapshots
+  ---
+  duration_ms: 0.109042
+  ...
+# Subtest: empty state produces no summary or invented zero
+ok 176 - empty state produces no summary or invented zero
+  ---
+  duration_ms: 2.894042
+  ...
+# Subtest: partial summary shows only confirmed city and district
+ok 177 - partial summary shows only confirmed city and district
+  ---
+  duration_ms: 0.451625
+  ...
+# Subtest: upper budget is natural and not a zero-based range
+ok 178 - upper budget is natural and not a zero-based range
+  ---
+  duration_ms: 0.328666
+  ...
+# Subtest: budget range and total units preserved
+ok 179 - budget range and total units preserved
+  ---
+  duration_ms: 0.2745
+  ...
+# Subtest: unknown budget is omitted even if default lower bound is zero
+ok 180 - unknown budget is omitted even if default lower bound is zero
+  ---
+  duration_ms: 0.271167
+  ...
+# Subtest: hotel and membership clarification replies do not include booking cards
+ok 181 - hotel and membership clarification replies do not include booking cards
+  ---
+  duration_ms: 0.573916
+  ...
+# Subtest: result replies still show confirmed booking requirements
+ok 182 - result replies still show confirmed booking requirements
+  ---
+  duration_ms: 0.264417
+  ...
+# Subtest: confirmed values remain escaped
+ok 183 - confirmed values remain escaped
+  ---
+  duration_ms: 0.257208
+  ...
+1..183
+# tests 183
+# suites 0
+# pass 183
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 192.069292

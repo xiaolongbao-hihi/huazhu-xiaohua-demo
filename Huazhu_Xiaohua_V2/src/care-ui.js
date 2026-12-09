@@ -1,8 +1,11 @@
 'use strict';
+let careHomeCache=null;
 const beforeCareHome=home;
 home=function(){
  const html=beforeCareHome();
- const result=agentSession.call('get_personalized_care',{surface:'home'});
+ const key=agentSession.context.version+'|'+!!agentSession.careDismissed;
+  if(!careHomeCache||careHomeCache.agent!==agentSession||careHomeCache.key!==key)careHomeCache={agent:agentSession,key,result:agentSession.call('get_personalized_care',{surface:'home'})};
+  const result=careHomeCache.result;
  if(result.status!=='ok'||!result.data.eligible)return html;
  const d=result.data;
  const label=XIAOHUA_DATA.members.members.find(m=>m.member_id===agentSession.memberId)?.display_name||'模拟会员';
@@ -26,7 +29,7 @@ document.addEventListener('click',e=>{
  const el=e.target.closest('[data-action]');if(!el||!['care-open','care-dismiss'].includes(el.dataset.action))return;
  e.preventDefault();e.stopImmediatePropagation();
  if(el.dataset.action==='care-dismiss'){agentSession.careDismissed=true;render();return;}
- openAgent();submit('我想了解首页的出行关怀建议');
+ openAgent();submit(typeof XiaohuaUI!=='undefined'&&XiaohuaUI.locale==='en'?'Get travel advice.':'我想了解首页的出行关怀建议');
 },true);
 const careStyles=document.createElement('style');
 careStyles.textContent='.care-card{margin:0 16px 14px;padding:14px 16px 11px;background:linear-gradient(130deg,#fcfaff,#f0e9f8);border:1px solid #e3d6ee;border-radius:18px;box-shadow:0 6px 18px #73518d0a;color:#3b2c49}.care-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}.care-top>span{display:flex;align-items:center;gap:5px;font-size:11px;color:#8c72a1}.care-top .avatar{width:21px;height:21px;font-size:14px}.care-dismiss{padding:0 4px;font-size:22px;color:#9c89a8;line-height:1}.care-card h3{font-size:16px;line-height:1.5;margin:0 0 5px;font-weight:650}.care-card>p{font-size:12px;line-height:1.75;margin:0 0 9px;color:#786681}.care-cta{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;border-radius:11px;padding:9px 5px;background:#76538f;color:white;font-size:13px;font-weight:550}.care-cta svg{width:14px;height:14px}.care-card>small{display:block;font-size:9px;color:#a38bad;margin-top:7px}.travel-advice h3{font-size:17px;margin:0 0 9px;color:#473653}.travel-advice>p{line-height:1.9;margin:8px 0}.care-question{font-weight:600;color:#71518b}';

@@ -49,7 +49,7 @@ def build():
             if topic=='discount': note += '表下注明移动端提前预订适用；钟点房不享会员折扣。百分比为支付比例，不是减免比例。'
             if topic=='points': note += '须官方渠道、适用酒店且本人入住；倍数不代表人民币兑换比例。'
             if topic=='checkout': note += '左项是保留房间时间，右项是退房时间；不可混用。'
-            if topic=='extra': note += '30%/40% off表示积分房所需积分减免30%/40%；不是现金房价折扣；早入住与升级的保证条件未收录。'
+            if topic=='extra': note += '原文列有积分房兑换优惠，具体兑换比例及基数待确认；不是现金房价折扣；早入住与升级的保证条件未收录。'
             kb.append({'doc_id':'M2-V2','chunk_id':f'v2-{topic}-{col}','topic':topic,'membership_tier':tier,'rule_text':membership['rows'][row][0]+': '+raw,'value':raw,'answer_zh':f'{tier}｜{label}：{raw}。','eligibility':note,'restrictions':'未提供的适用品牌、门店、计分基数、时间窗口不补充推断。','booking_channel':'official' if topic=='points' else None,'applicable_brands_or_properties':None,'source_title':source['title'],'source_url_or_file':source['file'],'source_locator':f"§2.7 / {membership['locator']} / row {row+1} / column {col+1}",'evidence_id':['E34','E35','E36','E37'],'screenshot_ids':['S24','S25','S26','S27'],'collected_at':None,'effective_from':'2026-11-04','effective_to':None,'reported_updated_at':'2026-10-27','version':VERSION,'verification_status':'team_summary_pending_original','verified_by':None,'supersedes':None,'conflict_group':f'{tier}:{topic}'})
     for topic,needle,zh in [
         ('points_posting','Effective Conditions:','团队摘要称：退房后3个工作日入账，海外入住为30个工作日；升级在3个工作日内生效。'),

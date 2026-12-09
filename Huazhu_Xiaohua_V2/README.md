@@ -1,3 +1,18 @@
+# 双语会员服务版 · 2026-12-09
+
+首页和聊天顶部可切换中文 / EN，仅保存语言偏好。历史消息保留原文，当前卡片使用所选语言；原始证据、版本、技术状态可在“演示资料”中查看。核心数据和升级计算两种语言共用。
+
+- 公开副本独立交互入口：`dist/Huazhu_Xiaohua_V2.html`；完整本地项目入口为 `../output/demo/Xiaohua_Demo.html`。
+- 改动、测试和边界：`docs/BILINGUAL_CHANGELOG.md`。
+- 五类页面静态预览（非运行截图）：`docs/BILINGUAL_PREVIEW.html`。
+- 文案对照：`docs/BILINGUAL_COPY.csv`。
+- 新增回归：`tests/bilingual*.test.cjs`；原有回归继续保留。
+- 重建仍用 `organize_project.py`，同时生成独立HTML和静态预览。
+
+当前环境禁止监听端口，真实HTTP和付费模型连接未重新验证。离线英语适配覆盖核心场景，不代表任意英语问法都可识别。积分房优惠基数仍待确认。原始证据逐字校验保持不变。
+
+---
+
 > V2.4当前接入与启用步骤见 docs/DEEPSEEK_INTEGRATION.md。下文保留数据与历史版本导航；实时模型状态以服务API及实际验证为准。
 
 # 小华：当前开发目录
